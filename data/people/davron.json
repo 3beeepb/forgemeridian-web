@@ -1,0 +1,147 @@
+{
+  "id": "davron",
+  "name": "Davron Vakhabov",
+  "givenName": "Davron",
+  "familyName": "Vakhabov",
+  "initials": "DV",
+  "org": "Forge Meridian AI",
+  "email": "director@forge-meridian.com",
+  "phone": "+998931846262",
+  "phoneLabel": "+998 93 184 62 62",
+  "website": "https://forge-meridian.com",
+  "websiteLabel": "forge-meridian.com",
+  "messageUrl": "https://wa.me/998931846262",
+  "telegram": "",
+  "whatsapp": "https://wa.me/998931846262",
+  "linkedin": "",
+  "addressLocality": "Tashkent",
+  "addressCountry": "Uzbekistan",
+  "i18n": {
+    "en": {
+      "name": "Davron Vakhabov",
+      "role": "General Director",
+      "available": "Project enquiries",
+      "quote": "Corporate management, business development, strategic partnerships",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Let’s discuss the task",
+      "contactIntro": "General Director of Forge Meridian AI: company management, relations with customers and partners in Uzbekistan and the region.",
+      "region": "Central Asia / Europe",
+      "regionSmall": "Working internationally",
+      "hours": "Mon-Fri, Tashkent, UTC+5",
+      "hoursSmall": "Typical response within one business day",
+      "emailDetail": "Best for detailed enquiries",
+      "tags": [
+        {
+          "icon": "users",
+          "label": "Corporate management",
+          "accent": true
+        },
+        {
+          "icon": "chart",
+          "label": "Partnerships"
+        },
+        {
+          "icon": "layers",
+          "label": "Business development"
+        }
+      ],
+      "bio": "General Director of Forge Meridian AI. More than 10 years in B2B development for industrial and infrastructure customers: work with large accounts, partner networks and complex commercial negotiations. At Forge Meridian AI he is responsible for the management of the company, its presence in Uzbekistan and its relations with customers and partners.",
+      "highlights": [
+        {
+          "title": "Company management",
+          "meta": "Forge Meridian AI",
+          "text": "Corporate governance, contractual relations and the company's presence in Uzbekistan, including work with IT Park."
+        },
+        {
+          "title": "Strategic accounts and partnerships",
+          "meta": "Industrial and energy customers",
+          "text": "Negotiations and account plans with large customers, partner networks of integrators and technology companies."
+        }
+      ]
+    },
+    "ru": {
+      "name": "Даврон Вахабов",
+      "role": "Генеральный директор",
+      "available": "Контакт по проектам",
+      "quote": "Корпоративное управление, развитие бизнеса, стратегические партнерства",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Давайте обсудим задачу",
+      "contactIntro": "Генеральный директор Forge Meridian AI: управление компанией, отношения с заказчиками и партнерами в Узбекистане и регионе.",
+      "region": "Центральная Азия / Европа",
+      "regionSmall": "Международные проекты",
+      "hours": "Пн-Пт, Ташкент, UTC+5",
+      "hoursSmall": "Обычно отвечаем в течение рабочего дня",
+      "emailDetail": "Для подробных запросов",
+      "tags": [
+        {
+          "icon": "users",
+          "label": "Корпоративное управление",
+          "accent": true
+        },
+        {
+          "icon": "chart",
+          "label": "Партнерства"
+        },
+        {
+          "icon": "layers",
+          "label": "Развитие бизнеса"
+        }
+      ],
+      "bio": "Генеральный директор Forge Meridian AI. Более 10 лет в развитии B2B-направлений для промышленных и инфраструктурных заказчиков: работа с крупными клиентами, партнерские сети и сложные коммерческие переговоры. В Forge Meridian AI отвечает за управление компанией, ее присутствие в Узбекистане и отношения с заказчиками и партнерами.",
+      "highlights": [
+        {
+          "title": "Управление компанией",
+          "meta": "Forge Meridian AI",
+          "text": "Корпоративное управление, договорные отношения и присутствие компании в Узбекистане, включая работу с IT Park."
+        },
+        {
+          "title": "Стратегические клиенты и партнерства",
+          "meta": "Промышленные и энергетические заказчики",
+          "text": "Переговоры и планы работы с крупными заказчиками, партнерские сети интеграторов и технологических компаний."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Davron Vaxabov",
+      "role": "Bosh direktor",
+      "available": "Loyihalar boʻyicha aloqa",
+      "quote": "Korporativ boshqaruv, biznesni rivojlantirish, strategik hamkorliklar",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Vazifani muhokama qilaylik",
+      "contactIntro": "Forge Meridian AI bosh direktori: kompaniyani boshqarish, Oʻzbekiston va mintaqadagi buyurtmachilar hamda hamkorlar bilan munosabatlar.",
+      "region": "Markaziy Osiyo / Yevropa",
+      "regionSmall": "Xalqaro loyihalar",
+      "hours": "Du-Ju, Toshkent, UTC+5",
+      "hoursSmall": "Odatda bir ish kuni ichida javob beradi",
+      "emailDetail": "Batafsil soʻrovlar uchun",
+      "tags": [
+        {
+          "icon": "users",
+          "label": "Korporativ boshqaruv",
+          "accent": true
+        },
+        {
+          "icon": "chart",
+          "label": "Hamkorliklar"
+        },
+        {
+          "icon": "layers",
+          "label": "Biznesni rivojlantirish"
+        }
+      ],
+      "bio": "Forge Meridian AI bosh direktori. Sanoat va infratuzilma buyurtmachilari uchun B2B yoʻnalishlarni rivojlantirishda 10 yildan ortiq tajriba: yirik mijozlar bilan ishlash, hamkorlik tarmoqlari va murakkab tijoriy muzokaralar. Forge Meridian AI da kompaniyani boshqarish, uning Oʻzbekistondagi faoliyati hamda buyurtmachilar va hamkorlar bilan munosabatlar uchun masʼul.",
+      "highlights": [
+        {
+          "title": "Kompaniyani boshqarish",
+          "meta": "Forge Meridian AI",
+          "text": "Korporativ boshqaruv, shartnomaviy munosabatlar va kompaniyaning Oʻzbekistondagi faoliyati, jumladan IT Park bilan ishlash."
+        },
+        {
+          "title": "Strategik mijozlar va hamkorliklar",
+          "meta": "Sanoat va energetika buyurtmachilari",
+          "text": "Yirik buyurtmachilar bilan muzokaralar va ish rejalari, integratorlar va texnologik kompaniyalarning hamkorlik tarmoqlari."
+        }
+      ]
+    }
+  }
+}

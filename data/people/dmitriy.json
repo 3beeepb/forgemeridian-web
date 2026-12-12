@@ -1,0 +1,177 @@
+{
+  "id": "dmitriy",
+  "name": "Dmitry Chernenko",
+  "givenName": "Dmitry",
+  "familyName": "Chernenko",
+  "initials": "DC",
+  "org": "Forge Meridian AI",
+  "email": "ceo@forge-meridian.com",
+  "phone": "+998877465451",
+  "phoneLabel": "+998 87 746 54 51",
+  "website": "https://forge-meridian.com",
+  "websiteLabel": "forge-meridian.com",
+  "messageUrl": "https://wa.me/998877465451",
+  "telegram": "https://t.me/Uz_Rf",
+  "whatsapp": "https://wa.me/998877465451",
+  "linkedin": "",
+  "addressLocality": "Tashkent",
+  "addressCountry": "Uzbekistan",
+  "i18n": {
+    "en": {
+      "name": "Dmitry Chernenko",
+      "role": "Chief Executive Officer (CEO)",
+      "available": "Project enquiries",
+      "quote": "Power engineering, industrial automation, project delivery",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Let’s discuss the task",
+      "contactIntro": "CEO of Forge Meridian AI: strategy, large industrial projects and their delivery from scope and economics to customer acceptance.",
+      "region": "Central Asia / Europe",
+      "regionSmall": "Working internationally",
+      "hours": "Mon-Fri, Tashkent, UTC+5",
+      "hoursSmall": "Typical response within one business day",
+      "emailDetail": "Best for detailed enquiries",
+      "tags": [
+        {
+          "icon": "bolt",
+          "label": "Power and automation",
+          "accent": true
+        },
+        {
+          "icon": "chart",
+          "label": "Project delivery"
+        },
+        {
+          "icon": "layers",
+          "label": "AI infrastructure"
+        }
+      ],
+      "bio": "More than 15 years in industrial automation, power and oil and gas: from cost and schedule estimates to supply, commissioning and handover to the customer. Project manager and head of the automation line at Sputnik Group (2013-2017), COO and project manager at Innovative Solutions (2018-2023), GPU infrastructure and an AI platform at ASG Compute since 2025. PMI CAPM, Lean Six Sigma Green Belt, NVIDIA-Certified Associate: AI Infrastructure and Operations.",
+      "highlights": [
+        {
+          "title": "Captive power plant",
+          "meta": "LUKOIL, Sputnik Group, 2014-2016",
+          "text": "Project leadership from technical solutions to start-up: design institutes, subcontractors, supply, commissioning. The plant was commissioned."
+        },
+        {
+          "title": "Gas turbine power plant equipment",
+          "meta": "UEC-Aviadvigatel, Sputnik Group",
+          "text": "Supply and integration of equipment, gearboxes, packaged units and control systems."
+        },
+        {
+          "title": "Operational dispatch control system",
+          "meta": "LUKOIL-Perm, Sputnik Group",
+          "text": "Development, supply and roll-out of a dispatch control system for an oil field."
+        },
+        {
+          "title": "Analytics platforms",
+          "meta": "CIRO, El Salvador",
+          "text": "Project leadership of analytics platforms for a power company and an agribusiness group on SAP data."
+        }
+      ]
+    },
+    "ru": {
+      "name": "Дмитрий Черненко",
+      "role": "Исполнительный директор (CEO)",
+      "available": "Контакт по проектам",
+      "quote": "Энергетика, промышленная автоматизация, реализация проектов",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Давайте обсудим задачу",
+      "contactIntro": "Исполнительный директор Forge Meridian AI: стратегия, крупные промышленные проекты и их реализация от ТЗ и экономики до сдачи заказчику.",
+      "region": "Центральная Азия / Европа",
+      "regionSmall": "Международные проекты",
+      "hours": "Пн-Пт, Ташкент, UTC+5",
+      "hoursSmall": "Обычно отвечаем в течение рабочего дня",
+      "emailDetail": "Для подробных запросов",
+      "tags": [
+        {
+          "icon": "bolt",
+          "label": "Энергетика и автоматизация",
+          "accent": true
+        },
+        {
+          "icon": "chart",
+          "label": "Реализация проектов"
+        },
+        {
+          "icon": "layers",
+          "label": "ИИ-инфраструктура"
+        }
+      ],
+      "bio": "Более 15 лет в промышленной автоматизации, энергетике и нефтегазе: от оценки стоимости и сроков до поставок, пусконаладки и сдачи заказчику. Проектный менеджер и куратор направления автоматизации в ГП «Спутник» (2013-2017), операционный директор и руководитель проектов в «Инновационных решениях» (2018-2023), с 2025 года - GPU-инфраструктура и платформа для задач ИИ в ASG Compute. PMI CAPM, Lean Six Sigma Green Belt, NVIDIA-Certified Associate: AI Infrastructure and Operations.",
+      "highlights": [
+        {
+          "title": "Энергоцентр собственной генерации",
+          "meta": "ЛУКОЙЛ, ГП «Спутник», 2014-2016",
+          "text": "Руководство проектом от технических решений до пуска: проектные институты, субподрядчики, поставки, пусконаладка. Энергоцентр введен в эксплуатацию."
+        },
+        {
+          "title": "Оборудование для ГТЭС",
+          "meta": "ОДК-Авиадвигатель, ГП «Спутник»",
+          "text": "Поставка и интеграция оборудования, редукторов, блочно-модульных установок и систем управления."
+        },
+        {
+          "title": "АСОДУ ЦИТС «Полазна»",
+          "meta": "ЛУКОЙЛ-Пермь, ГП «Спутник»",
+          "text": "Разработка, поставка и внедрение системы оперативно-диспетчерского управления нефтепромысла."
+        },
+        {
+          "title": "Аналитические платформы",
+          "meta": "CIRO, Сальвадор",
+          "text": "Руководство проектами аналитических платформ для энергокомпании и агрохолдинга на данных SAP."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Dmitriy Chernenko",
+      "role": "Ijrochi direktor (CEO)",
+      "available": "Loyihalar boʻyicha aloqa",
+      "quote": "Energetika, sanoat avtomatlashtirish, loyihalarni amalga oshirish",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Vazifani muhokama qilaylik",
+      "contactIntro": "Forge Meridian AI ijrochi direktori: strategiya, yirik sanoat loyihalari va ularni texnik topshiriq va iqtisodiyotdan buyurtmachiga topshirishgacha amalga oshirish.",
+      "region": "Markaziy Osiyo / Yevropa",
+      "regionSmall": "Xalqaro loyihalar",
+      "hours": "Du-Ju, Toshkent, UTC+5",
+      "hoursSmall": "Odatda bir ish kuni ichida javob beradi",
+      "emailDetail": "Batafsil soʻrovlar uchun",
+      "tags": [
+        {
+          "icon": "bolt",
+          "label": "Energetika va avtomatlashtirish",
+          "accent": true
+        },
+        {
+          "icon": "chart",
+          "label": "Loyihalarni amalga oshirish"
+        },
+        {
+          "icon": "layers",
+          "label": "SI infratuzilmasi"
+        }
+      ],
+      "bio": "Sanoat avtomatlashtirish, energetika va neft-gaz sohasida 15 yildan ortiq: narx va muddatlarni baholashdan yetkazib berish, ishga tushirish-sozlash va buyurtmachiga topshirishgacha. “Sputnik” GP da loyiha menejeri va avtomatlashtirish yoʻnalishi kuratori (2013-2017), “Innovatsion yechimlar” da operatsion direktor va loyihalar rahbari (2018-2023), 2025-yildan ASG Compute da GPU infratuzilmasi va SI vazifalari uchun platforma. PMI CAPM, Lean Six Sigma Green Belt, NVIDIA-Certified Associate: AI Infrastructure and Operations.",
+      "highlights": [
+        {
+          "title": "Xususiy generatsiya energomarkazi",
+          "meta": "LUKOIL, “Sputnik” GP, 2014-2016",
+          "text": "Texnik yechimlardan ishga tushirishgacha loyihaga rahbarlik: loyiha institutlari, subpudratchilar, yetkazib berish, ishga tushirish-sozlash. Energomarkaz ekspluatatsiyaga topshirildi."
+        },
+        {
+          "title": "GTES uchun uskunalar",
+          "meta": "ODK-Aviadvigatel, “Sputnik” GP",
+          "text": "Uskunalar, reduktorlar, blok-modulli qurilmalar va boshqaruv tizimlarini yetkazib berish va integratsiya qilish."
+        },
+        {
+          "title": "“Polazna” operativ dispetcherlik tizimi",
+          "meta": "LUKOIL-Perm, “Sputnik” GP",
+          "text": "Neft konining operativ dispetcherlik boshqaruv tizimini ishlab chiqish, yetkazib berish va joriy etish."
+        },
+        {
+          "title": "Tahliliy platformalar",
+          "meta": "CIRO, Salvador",
+          "text": "Energetika kompaniyasi va agroxolding uchun SAP maʼlumotlaridagi tahliliy platformalar loyihalariga rahbarlik."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "pavel",
+  "name": "Pavel Vladimirov",
+  "givenName": "Pavel",
+  "familyName": "Vladimirov",
+  "initials": "PV",
+  "org": "Forge Meridian AI",
+  "email": "cto@forge-meridian.com",
+  "phone": "+998877465453",
+  "phoneLabel": "+998 87 746 54 53",
+  "website": "https://forge-meridian.com",
+  "websiteLabel": "forge-meridian.com",
+  "messageUrl": "https://wa.me/998877465453",
+  "telegram": "https://t.me/zobox",
+  "whatsapp": "https://wa.me/998877465453",
+  "linkedin": "",
+  "addressLocality": "Tashkent",
+  "addressCountry": "Uzbekistan",
+  "i18n": {
+    "en": {
+      "name": "Pavel Vladimirov",
+      "role": "Chief Technology Officer (CTO)",
+      "available": "Project enquiries",
+      "quote": "Software architecture, system integration, cybersecurity",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Let’s discuss the task",
+      "contactIntro": "CTO of Forge Meridian AI: technical architecture, data models, integrations, security of software systems and engineering delivery.",
+      "region": "Central Asia / Europe",
+      "regionSmall": "Based in Tashkent, working internationally",
+      "hours": "Mon-Fri, Tashkent, UTC+5",
+      "hoursSmall": "Typical response within one business day",
+      "emailDetail": "Best for detailed enquiries",
+      "tags": [
+        {
+          "icon": "layers",
+          "label": "Architecture",
+          "accent": true
+        },
+        {
+          "icon": "gear",
+          "label": "Integrations"
+        },
+        {
+          "icon": "lock",
+          "label": "Security"
+        }
+      ],
+      "bio": "More than 20 years of technical leadership and architecture: server systems, data models, integrations and security. Founder and technical lead of pavit.design (since 2017): MES, integration platforms, AI in existing systems. At WebMoney (2008-2017) he grew from developer to technical lead: payment systems, information security, anti-fraud. Has led standing teams of 5-15 people and project groups of up to 30. Graduate of Kazan State Power Engineering University.",
+      "highlights": [
+        {
+          "title": "Production management system (MES)",
+          "meta": "pavit.design",
+          "text": "Architecture, stack selection, core modules and deployment: shift tasks, material tracking, quality control in one data model."
+        },
+        {
+          "title": "Enterprise integration platform",
+          "meta": "pavit.design",
+          "text": "Solution architect and technical lead: unified data models, APIs, event-driven exchange, message queues."
+        },
+        {
+          "title": "Payment systems and security",
+          "meta": "WebMoney, 2008-2017",
+          "text": "High-load transaction systems, information security and anti-fraud."
+        },
+        {
+          "title": "Analytics and integrations",
+          "meta": "CIRO, ASG Compute",
+          "text": "Connector and integration architecture, data access, API gateway and billing for agent products."
+        }
+      ]
+    },
+    "ru": {
+      "name": "Павел Владимиров",
+      "role": "Технический директор (CTO)",
+      "available": "Контакт по проектам",
+      "quote": "Архитектура ПО, системная интеграция, кибербезопасность",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Давайте обсудим задачу",
+      "contactIntro": "Технический директор Forge Meridian AI: техническая архитектура, модели данных, интеграции, безопасность программных систем и инженерная реализация.",
+      "region": "Центральная Азия / Европа",
+      "regionSmall": "Ташкент, работа с международными проектами",
+      "hours": "Пн-Пт, Ташкент, UTC+5",
+      "hoursSmall": "Обычно отвечаем в течение рабочего дня",
+      "emailDetail": "Для подробных запросов",
+      "tags": [
+        {
+          "icon": "layers",
+          "label": "Архитектура",
+          "accent": true
+        },
+        {
+          "icon": "gear",
+          "label": "Интеграции"
+        },
+        {
+          "icon": "lock",
+          "label": "Безопасность"
+        }
+      ],
+      "bio": "Более 20 лет технического руководства и архитектуры: серверные системы, модели данных, интеграции и безопасность. Основатель и технический руководитель pavit.design (с 2017 года): MES, интеграционные платформы, ИИ в существующих системах. В WebMoney (2008-2017) прошел путь от разработчика до технического руководителя: платежные системы, информационная безопасность, антифрод. Руководил постоянными командами 5-15 человек и проектными группами до 30 человек. Выпускник Казанского государственного энергетического университета.",
+      "highlights": [
+        {
+          "title": "Система управления производством (MES)",
+          "meta": "pavit.design",
+          "text": "Архитектура, выбор стека, основные модули и развертывание: сменные задания, учет материалов, контроль качества в одной модели данных."
+        },
+        {
+          "title": "Корпоративная интеграционная платформа",
+          "meta": "pavit.design",
+          "text": "Архитектор решения и технический руководитель: единые модели данных, API, событийный обмен, очереди сообщений."
+        },
+        {
+          "title": "Платежные системы и безопасность",
+          "meta": "WebMoney, 2008-2017",
+          "text": "Высоконагруженные транзакционные системы, информационная безопасность и антифрод."
+        },
+        {
+          "title": "Аналитика и интеграции",
+          "meta": "CIRO, ASG Compute",
+          "text": "Архитектура коннекторов и интеграций, доступ к данным, API Gateway и биллинг для агентных продуктов."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Pavel Vladimirov",
+      "role": "Texnik direktor (CTO)",
+      "available": "Loyihalar boʻyicha aloqa",
+      "quote": "DT arxitekturasi, tizim integratsiyasi, kiberxavfsizlik",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Vazifani muhokama qilaylik",
+      "contactIntro": "Forge Meridian AI texnik direktori: texnik arxitektura, maʼlumotlar modellari, integratsiyalar, dasturiy tizimlar xavfsizligi va muhandislik ijrosi.",
+      "region": "Markaziy Osiyo / Yevropa",
+      "regionSmall": "Toshkentda, xalqaro miqyosda ishlaydi",
+      "hours": "Du-Ju, Toshkent, UTC+5",
+      "hoursSmall": "Odatda bir ish kuni ichida javob beradi",
+      "emailDetail": "Batafsil soʻrovlar uchun",
+      "tags": [
+        {
+          "icon": "layers",
+          "label": "Arxitektura",
+          "accent": true
+        },
+        {
+          "icon": "gear",
+          "label": "Integratsiyalar"
+        },
+        {
+          "icon": "lock",
+          "label": "Xavfsizlik"
+        }
+      ],
+      "bio": "Texnik rahbarlik va arxitekturada 20 yildan ortiq: server tizimlari, maʼlumotlar modellari, integratsiyalar va xavfsizlik. pavit.design asoschisi va texnik rahbari (2017-yildan): MES, integratsiya platformalari, mavjud tizimlarda SI. WebMoney da (2008-2017) dasturchidan texnik rahbargacha boʻlgan yoʻlni bosib oʻtgan: toʻlov tizimlari, axborot xavfsizligi, antifrod. 5-15 kishilik doimiy jamoalar va 30 kishigacha boʻlgan loyiha guruhlariga rahbarlik qilgan. Qozon davlat energetika universiteti bitiruvchisi.",
+      "highlights": [
+        {
+          "title": "Ishlab chiqarishni boshqarish tizimi (MES)",
+          "meta": "pavit.design",
+          "text": "Arxitektura, stekni tanlash, asosiy modullar va joylashtirish: smena topshiriqlari, materiallar hisobi, sifat nazorati bitta maʼlumotlar modelida."
+        },
+        {
+          "title": "Korporativ integratsiya platformasi",
+          "meta": "pavit.design",
+          "text": "Yechim arxitektori va texnik rahbar: yagona maʼlumotlar modellari, API, hodisaviy almashinuv, xabarlar navbatlari."
+        },
+        {
+          "title": "Toʻlov tizimlari va xavfsizlik",
+          "meta": "WebMoney, 2008-2017",
+          "text": "Yuqori yuklamali tranzaksion tizimlar, axborot xavfsizligi va antifrod."
+        },
+        {
+          "title": "Tahlil va integratsiyalar",
+          "meta": "CIRO, ASG Compute",
+          "text": "Konnektorlar va integratsiyalar arxitekturasi, maʼlumotlarga kirish, agent mahsulotlari uchun API Gateway va billing."
+        }
+      ]
+    }
+  }
+}

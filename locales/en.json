@@ -1,0 +1,1944 @@
+{
+  "dir": "ltr",
+  "ui": {
+    "teamContacts": "Team contacts",
+    "teamContactsNote": "Business contacts and leadership profiles",
+    "personAbout": "Background",
+    "personHighlights": "Selected project experience",
+    "discuss": "Discuss a project",
+    "thermal": "Thermal",
+    "solar": "Solar",
+    "gas": "Gas turbines",
+    "industrial": "Industrial energy",
+    "contactsTitle": "Registered address",
+    "contactsLead": "{address}",
+    "addressLabel": "Address",
+    "openMap": "Open in Google Maps",
+    "hideAddress": "Hide",
+    "showAddress": "Show address",
+    "mapTitle": "Map: {address}",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "security": "Security",
+    "contactLabel": "Contact us",
+    "contactCard": "Open contact card",
+    "formName": "Name",
+    "formEmail": "Work email",
+    "formCompany": "Company",
+    "formArea": "Enquiry type",
+    "areaGeneral": "General enquiry",
+    "sendRequest": "Send enquiry",
+    "getInTouch": "Contact us",
+    "home": "Home",
+    "privacyPolicy": "Privacy Policy",
+    "termsUse": "Terms of Use",
+    "cookiePolicy": "Cookie Policy",
+    "print": "Print",
+    "savePdf": "Save PDF",
+    "bookDemo": "Discuss a project",
+    "peopleContact": "People / Contact",
+    "call": "Call",
+    "callSmall": "Let’s talk directly",
+    "message": "Message",
+    "messageSmall": "Quick question?",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "linkedin": "LinkedIn",
+    "email": "Email",
+    "emailSmall": "Share project details",
+    "saveContact": "Save contact",
+    "saveSmall": "Add to your contacts",
+    "responsibilities": "Key responsibilities",
+    "contactDetails": "Contact details",
+    "companyWebsite": "Company website",
+    "scanSave": "Scan to save contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "close": "Close",
+    "navAria": "Primary",
+    "langAria": "Language",
+    "legalNavAria": "Legal documents",
+    "selectDoc": "Legal document",
+    "copyright": "© {year} {site}",
+    "qrAlt": "QR code to save {name} contact",
+    "personalData": "Personal data",
+    "legalSectionTitle": "Legal details",
+    "legalRegDateLabel": "Registration date",
+    "legalIssuerLabel": "Issued by",
+    "navSolutions": "Solutions",
+    "navIndustries": "Industries",
+    "navTechnology": "Technology",
+    "navApproach": "How we work",
+    "navExperience": "Experience",
+    "navCompany": "Company",
+    "navCareers": "Careers",
+    "navSecurity": "Security",
+    "navContact": "Contact",
+    "cardTagline": "Engineering AI and software for power generation",
+    "companyLead": "The team behind Forge Meridian AI.",
+    "teamKicker": "Forge Meridian AI team",
+    "teamTitle": "Company",
+    "teamLead": "Forge Meridian AI is a Tashkent software company that builds industrial software and engineering AI for power plants and industrial sites.",
+    "eyebrow": "Industrial software and engineering AI",
+    "heroLine1": "Engineering AI and software",
+    "heroLine2": "for power generation",
+    "heroLead": "We build industrial software for plant performance, equipment reliability and engineering decisions. Data stays on site. Engineers make the call.",
+    "seeHow": "How we work",
+    "value1": "Data stays inside the plant",
+    "value2": "Engineers make the decision",
+    "value3": "Results checked on plant data",
+    "liveOperation": "Engineering overview",
+    "generation": "Unit output",
+    "efficiency": "Net efficiency",
+    "forecast": "Expected vs actual",
+    "vsPlan": "last 24 h",
+    "gridLoad": "Expected and actual output, 24 h",
+    "equipment": "Equipment condition",
+    "incident": "Open case",
+    "incidentTitle": "Bearing temperature trend, feed pump B",
+    "incidentTime": "06:40",
+    "opsLabel": "Engineering overview with synthetic figures",
+    "chartLabel": "Expected and actual unit output over 24 hours",
+    "footerText": "Engineering AI and software for power generation and industry.",
+    "formTitle": "Tell us about your plant or task",
+    "formLead": "Describe the site and the task. We will reply within one business day and suggest a first conversation.",
+    "formMessage": "Which plant, process or engineering task should we discuss?",
+    "formConsent": "FORGE MERIDIAN AI LLC, Uzbekistan (STIR 313532439) will process my name, work email, company name, enquiry type and message to respond to my enquiry and handle follow-up, and will store them on REG.RU servers in the Russian Federation for 24 months from my last message. I have read the Privacy Policy.",
+    "consentBefore": "FORGE MERIDIAN AI LLC, Uzbekistan (STIR 313532439) will process my name, work email, company name, enquiry type and message to respond to my enquiry and handle follow-up, and will store them on REG.RU servers in the Russian Federation for 24 months from my last message. I have read the",
+    "legalEntity": "STIR 313 532 439, registration No. 3435582",
+    "legalAddress": "Tashkent, Mirobod district, Afrosiyob street, 12/1, 119",
+    "legalName": "FORGE MERIDIAN AI LLC, Uzbekistan",
+    "legalNameFull": "FORGE MERIDIAN AI LLC, Uzbekistan",
+    "autoreplySubject": "Forge Meridian AI: enquiry received",
+    "areaSoftware": "Software development",
+    "teamTitleShort": "Team",
+    "teamOpen": "Open profile",
+    "teamNote": "Contact details are used only for business communication.",
+    "autoreplyBody": "Thank you for your enquiry to Forge Meridian AI. We have received it and will reply within one business day.\n\nHow we process the data from the form: {privacy_url}\n\nForge Meridian AI"
+  },
+  "demo": {
+    "live": "Now",
+    "h24": "24h",
+    "d7": "7d",
+    "incidentCount": "1",
+    "plant": "Unit 2",
+    "gen": "412.6 MW",
+    "genDelta": "load 86%",
+    "eff": "57.9%",
+    "effDelta": "↓ 0.2 pp vs norm",
+    "forecastValue": "-1.8 MW",
+    "equip1": "Gas turbine",
+    "equip2": "HRSG",
+    "equip3": "Feed pump B",
+    "equip4": "Steam turbine",
+    "incidentLevel": "P2"
+  },
+  "toasts": {
+    "emailOpened": "Email draft opened",
+    "formSent": "Request sent. We will reply within one business day.",
+    "formErrorName": "Enter your name",
+    "formErrorEmail": "Enter a work email",
+    "formErrorCompany": "Enter the company name",
+    "formErrorMessage": "Describe the task",
+    "formErrorRate": "Too many requests. Try again later.",
+    "formErrorSend": "Could not send the request. Email us instead.",
+    "pdf": "Choose “Save as PDF” in the print dialog",
+    "contactSaved": "Contact card downloaded",
+    "incident": "Incident details opened",
+    "mailSubject": "Forge Meridian AI enquiry: {company}",
+    "formErrorConsent": "Confirm that you have read the Privacy Policy",
+    "formErrorExpired": "The form has been open too long. Refresh the page and send the enquiry again."
+  },
+  "error": {
+    "kicker": "Page not found",
+    "title": "This page does not exist",
+    "text": "The link is outdated or the address was mistyped. Return to the Forge Meridian AI home page.",
+    "home": "Back home",
+    "contact": "Contact"
+  },
+  "legal": {
+    "updated": "Updated 11 December 2026",
+    "docs": {
+      "privacy": {
+        "title": "Privacy Policy",
+        "intro": "This policy explains who processes personal data on this website, what is collected, where it is stored and what rights you have. It is written in accordance with the Law of the Republic of Uzbekistan \"On Personal Data\" No. ZRU-547 of 2 July 2019, as amended. This document is available in several languages. Mandatory requirements of the law of the Republic of Uzbekistan apply in all cases.",
+        "sections": [
+          {
+            "title": "Who processes your data",
+            "body": "The owner and operator of the database of personal data collected through this website is “FORGE MERIDIAN AI” MAS’ULIYATI CHEKLANGAN JAMIYAT (FORGE MERIDIAN AI LLC (Uzbekistan)), a limited liability company registered in the Republic of Uzbekistan, state registration No. 3435582, taxpayer identification number (STIR) 313532439, registered address: Tashkent, Mirobod district, Afrosiyob street, 12/1, 119. We trade as {site}. Questions about this policy and requests about your data go to hello@forge-meridian.com."
+          },
+          {
+            "title": "What we collect",
+            "body": "From the enquiry form: your name, work email, company name, the enquiry category you select and the text of your message. From your use of the site: the language you choose, stored in a cookie named forge-lang for twelve months, and standard server log data, such as IP address, request time, requested page and browser identification. We do not ask for identity documents, payment details, biometric or genetic data, and the site has no fields for them. The site is intended for business users and is not directed at children."
+          },
+          {
+            "title": "Why we collect it",
+            "body": "To answer your enquiry and handle the follow-up it leads to. To keep a record of business correspondence, so that a later discussion starts from facts rather than memory, and to protect our legitimate interests related to the enquiry. To keep the site working and protect it from abuse. To meet obligations the law places on us as an operator. We do not use your data for advertising and we do not sell it."
+          },
+          {
+            "title": "On what basis we process it",
+            "body": "We process the data from the enquiry form to respond to your request and to take the steps you ask for before a possible contract, and in our legitimate interest in handling business enquiries, provided your rights are not violated. Before sending, you confirm that you have read this policy; the form does not send without that confirmation. Server logs are processed in our legitimate interest in keeping the site secure and working and preventing abuse, provided your rights are not violated. If we need your consent for any other processing, such as a newsletter, we will ask for it separately. If you no longer want us to keep your enquiry, write to hello@forge-meridian.com and we will destroy it unless the law requires us to keep it."
+          },
+          {
+            "title": "Who else sees it",
+            "body": "REG.RU provides the hosting and email infrastructure used by the site: the server that receives the form and the mailbox that receives the message. Inside our company, only the people who handle enquiries have access. We do not pass your data to anyone else, except where the law requires it."
+          },
+          {
+            "title": "Where your data is stored",
+            "body": "The server and the mailbox are operated by REG.RU in the Russian Federation, so your data is processed outside Uzbekistan. This is permitted: Article 27-1 of the Law \"On Personal Data\", in the wording of Law No. ZRU-1125, allows personal data other than the categories listed in its part two to be stored and processed abroad where one of the conditions it sets is met. The condition relied on here is that the Russian Federation is included in the List of Foreign States Providing Adequate Protection of Personal Data, approved by Resolution of the Cabinet of Ministers of the Republic of Uzbekistan No. 415 of 29 July 2026. The categories subject to mandatory storage in Uzbekistan, namely biometric data, genetic data and data of telecommunications subscribers, are not collected by this site."
+          },
+          {
+            "title": "How long we keep it",
+            "body": "Enquiries are kept for 24 months from your last message, the period in which a business enquiry usually leads to follow-up or a contract, and are then destroyed, unless the enquiry led to a contract, in which case the contract record is kept for the period set by accounting and tax legislation. Server logs are kept for 90 days. The language cookie expires twelve months after it is set and can be removed from your browser at any time."
+          },
+          {
+            "title": "Your rights",
+            "body": "You have the right to know whether we process your personal data and to receive the information about its processing provided for by law. You may require us to correct inaccurate data and, where processing is based on your consent, withdraw that consent. In the cases provided for by law, you may require us to suspend the processing temporarily or to destroy the data. We do not make decisions about you based solely on automated processing."
+          },
+          {
+            "title": "How to make a request",
+            "body": "Write to hello@forge-meridian.com from the address you used in the form, or from another address with enough detail for us to find your record. We may ask you to confirm that the data relates to you before acting on the request. We will confirm receipt and aim to reply in writing within 5 working days, and in any case within the periods set by law. If we cannot carry out a request, we will tell you in writing which part we cannot carry out and on what legal ground."
+          },
+          {
+            "title": "How we protect it",
+            "body": "We take organisational and technical measures to protect personal data against unauthorised access, loss, alteration and disclosure. Access to enquiries is limited to the people who handle them, the connection to the site is encrypted, and the form is protected against automated submission. If a breach affects your data, we will inform you and the authorised state body as the law requires."
+          },
+          {
+            "title": "If you are not satisfied",
+            "body": "Write to us first at hello@forge-meridian.com. If our answer does not satisfy you, you may complain to the authorised state body for personal data protection of the Republic of Uzbekistan, or go to court. Nothing in this policy limits that right."
+          },
+          {
+            "title": "Changes to this policy",
+            "body": "We update this policy when our processing of personal data or the applicable law changes. The date of the current version is shown at the top of the page. Where a change affects how we use data you have already given us, we will say so in the policy and, where the law requires it, ask for your consent again."
+          }
+        ]
+      },
+      "personal-data": {
+        "title": "Personal Data",
+        "intro": "This notice describes, in a structured form, how Forge Meridian AI processes personal data under the laws of the Republic of Uzbekistan. The Privacy Policy explains the same processing in plainer language. This document is available in several languages. Mandatory requirements of the law of the Republic of Uzbekistan apply in all cases.",
+        "sections": [
+          {
+            "title": "Owner and operator of the database",
+            "body": "“FORGE MERIDIAN AI” MAS’ULIYATI CHEKLANGAN JAMIYAT (FORGE MERIDIAN AI LLC (Uzbekistan)), limited liability company, state registration No. 3435582, taxpayer identification number (STIR) 313532439, registered address: Tashkent, Mirobod district, Afrosiyob street, 12/1, 119. Contact for personal data matters: hello@forge-meridian.com."
+          },
+          {
+            "title": "Categories of data subjects and data",
+            "body": "Data subjects: visitors who submit the enquiry form, and visitors whose requests appear in server logs. Categories of data: name, work email, company name, enquiry category, message text, chosen interface language, IP address and technical request data. Special categories, biometric data and genetic data are not collected."
+          },
+          {
+            "title": "Purposes and legal grounds",
+            "body": "Replying to enquiries, handling the follow-up, keeping a record of business correspondence and protecting the operator's legitimate interests related to the enquiry: processing at the subject's request before a possible contract, and the operator's legitimate interest in handling business enquiries, provided the subject's rights are not violated. Maintaining the availability and security of the website (server logs): the operator's legitimate interest, provided the subject's rights are not violated. Compliance with obligations placed on the operator by law."
+          },
+          {
+            "title": "Cross-border transfer",
+            "body": "Personal data collected through this website is processed on the infrastructure of REG.RU, a provider located in the Russian Federation. The ground is the inclusion of that state in the List of Foreign States Providing Adequate Protection of Personal Data, approved by Resolution of the Cabinet of Ministers of the Republic of Uzbekistan No. 415 of 29 July 2026, adopted pursuant to part four of Article 27-1 of the Law \"On Personal Data\". The operator applies measures against leakage and, in the event of a leak during cross-border transfer, fulfils the duties set by that Resolution."
+          },
+          {
+            "title": "Storage periods and destruction",
+            "body": "Enquiries: 24 months from the last message, then destruction. Records that became part of a contract: for the period set by accounting and tax legislation. Server logs: 90 days. Backup copies held by the hosting provider are overwritten in its regular backup cycle."
+          },
+          {
+            "title": "Rights of the data subject",
+            "body": "The right to know whether personal data is processed and to receive the information about its processing provided for by law; the right to require correction of inaccurate data; the right to withdraw consent where processing is based on consent; in the cases provided for by law, the right to require temporary suspension of processing or destruction of data; the right to appeal to the authorised state body or to a court. Requests are made to hello@forge-meridian.com. We aim to answer within 5 working days and in any case within the periods set by law."
+          },
+          {
+            "title": "Security measures",
+            "body": "Organisational and technical measures against unauthorised access, loss, alteration and disclosure, including: access to enquiry data limited to the people who handle it, an encrypted connection to the site, protection of the form against automated submission, and notification of the data subject and the authorised state body in the event of a breach, as required by law."
+          }
+        ]
+      },
+      "terms": {
+        "title": "Terms of Use",
+        "intro": "These terms govern the use of the {site} website. By using the site you accept them. If you do not accept them, do not use the site. This document is available in several languages. Mandatory requirements of the law of the Republic of Uzbekistan apply in all cases.",
+        "sections": [
+          {
+            "title": "Who operates the site",
+            "body": "The site is operated by “FORGE MERIDIAN AI” MAS’ULIYATI CHEKLANGAN JAMIYAT (FORGE MERIDIAN AI LLC (Uzbekistan)), a limited liability company registered in the Republic of Uzbekistan, state registration No. 3435582, taxpayer identification number (STIR) 313532439, registered address: Tashkent, Mirobod district, Afrosiyob street, 12/1, 119. Questions about these terms go to hello@forge-meridian.com."
+          },
+          {
+            "title": "What the site is for",
+            "body": "The site describes our services and lets you contact us. It is information and an invitation to talk. Nothing on it is a public offer, a price quotation, or a commitment to deliver a particular result."
+          },
+          {
+            "title": "Acceptable use",
+            "body": "Use the site lawfully. Do not attempt to gain access to parts of it that are not public, to disrupt its operation, to extract data automatically at a rate that burdens it, or to reverse engineer the systems behind it. Do not submit other people's personal data through the form without their consent or another lawful basis."
+          },
+          {
+            "title": "Accuracy and availability",
+            "body": "We keep the content current and correct errors when we find them, but we do not warrant that every statement is complete or up to date at the moment you read it. Technical descriptions, integration lists and project timelines on the site are indicative and are confirmed for a specific facility only after an assessment. Demonstration screens use synthetic data. Examples, AI-generated outputs and technical materials on the site are not an engineering opinion or approval, operating instructions or safety advice for any facility. We may change, suspend or withdraw any part of the site."
+          },
+          {
+            "title": "Case materials",
+            "body": "Project descriptions on the site describe the professional experience of our specialists, including work done before Forge Meridian AI was established. Each description names the organisation that delivered the project and the role our specialists played in it. A description of one project does not entitle a reader to assume the same result elsewhere."
+          },
+          {
+            "title": "Intellectual property",
+            "body": "The site, its text, design, graphics and brand marks, including the Forge Meridian AI name and logo, are owned by Forge Meridian AI or used by us with the necessary rights. Names of other organisations are used only to identify where a project was delivered. You may quote the content with a link to the source. You may not republish it as your own or use our marks in your own materials without our written permission."
+          },
+          {
+            "title": "Third-party services and links",
+            "body": "The site may link to external resources we do not control. We are not responsible for their content or their handling of your data. Follow such links at your own discretion."
+          },
+          {
+            "title": "Liability",
+            "body": "We are not liable for decisions you take on the basis of information published on the site, nor for losses arising from its unavailability. Nothing in these terms excludes liability that cannot be excluded under the law of the Republic of Uzbekistan."
+          },
+          {
+            "title": "Governing law and disputes",
+            "body": "These terms are governed by the law of the Republic of Uzbekistan. Disputes are resolved by negotiation first, and failing that by the competent court of the Republic of Uzbekistan in accordance with the applicable procedural rules."
+          },
+          {
+            "title": "Changes",
+            "body": "We may change these terms. The date of the current version is shown at the top of the page, and a new version applies from the date of its publication on the site."
+          }
+        ]
+      },
+      "cookies": {
+        "title": "Cookie Policy",
+        "intro": "This policy lists what this site stores in your browser, why, and how to remove it. We keep the list specific rather than general, so that you can check it against what your browser actually holds. This document is available in several languages. Mandatory requirements of the law of the Republic of Uzbekistan apply in all cases.",
+        "sections": [
+          {
+            "title": "What we store",
+            "body": "One cookie: forge-lang. It records the interface language you selected, so the site opens in that language next time. It expires twelve months after it is set, is marked Secure and SameSite=Lax, and contains nothing but a language code."
+          },
+          {
+            "title": "Why it is essential",
+            "body": "Without it the site cannot remember your language between visits and would open in the default language every time. It is set only after you choose a language. It is not used to identify you, to track you across sites, or to build a profile."
+          },
+          {
+            "title": "Analytics",
+            "body": "This site does not use analytics, tag managers or any third-party measurement tools. If that changes, this page will be updated before they go live."
+          },
+          {
+            "title": "What we do not do",
+            "body": "We do not use advertising cookies, cross-site trackers, fingerprinting, or social network pixels. We do not sell browsing data or share it with third parties for their own purposes. There is no consent banner because the only cookie is the language cookie, which is set when you choose a language."
+          },
+          {
+            "title": "Server logs",
+            "body": "Separately from cookies, our server keeps standard request logs containing IP address, time, requested page and browser identification. These are not cookies and cannot be removed from your browser. They are covered by the Privacy Policy."
+          },
+          {
+            "title": "How to remove or block it",
+            "body": "Any browser can delete cookies for a single site and block new ones, usually under privacy or site settings. Blocking the language cookie does not break the site: it will simply open in the default language each time."
+          },
+          {
+            "title": "Changes",
+            "body": "If we add anything to browser storage, this page changes before the addition goes live, and the date at the top of the page changes with it."
+          }
+        ]
+      }
+    }
+  },
+  "meta": {
+    "homeTitle": "Forge Meridian AI | Engineering AI and software for power generation",
+    "homeDescription": "Forge Meridian AI develops industrial software and engineering AI for power plants: plant performance, equipment reliability, outage readiness and engineering decisions. Tashkent, Uzbekistan."
+  },
+  "demoDisclaimer": {
+    "eyebrow": "Illustration",
+    "text": "Synthetic data on an imaginary unit. Shown to illustrate the type of interface."
+  },
+  "home": {
+    "industriesAria": "Industries",
+    "ind1": "Thermal and combined cycle",
+    "ind1Text": "Gas turbines, combined-cycle and steam units: output, heat rate, reliability and outages.",
+    "ind2": "Solar, wind and storage",
+    "ind2Text": "Generation against expected yield, availability, field work and battery health.",
+    "ind3": "Industrial energy and utilities",
+    "ind3Text": "Captive power plants, boilers, compressed air, water and process utilities.",
+    "lossKicker": "Where plants lose value",
+    "lossTitle": "Small losses that add up over a year",
+    "lossLead": "Most plants already have control systems, a historian and a maintenance system. Value is lost between them: in late analysis, repeat work and manual hand-offs.",
+    "loss": [
+      [
+        "Lost generation",
+        "Deviations from expected output are noticed late and analysed by hand, one event at a time."
+      ],
+      [
+        "Fuel and heat rate",
+        "A drift of a tenth of a percent in heat rate turns into a large fuel bill at plant scale."
+      ],
+      [
+        "Repeat failures",
+        "The same equipment returns to the work queue because the cause was never confirmed."
+      ],
+      [
+        "Outage readiness",
+        "Spare parts with long lead times are requested too late for the next outage window."
+      ],
+      [
+        "Manual reporting",
+        "Shift and daily reports are copied by hand from control systems into spreadsheets."
+      ],
+      [
+        "Scattered knowledge",
+        "Manuals, manufacturer recommendations and past investigations sit in folders and mailboxes."
+      ]
+    ],
+    "lossCta": "See our solutions",
+    "chainKicker": "Our approach",
+    "chainTitle": "From signal to verified result",
+    "chainLead": "We connect what the plant already measures and records, and carry each signal through to completed work and a result checked on data.",
+    "chain": [
+      [
+        "Signal",
+        "Deviation in a trend, an alarm, a manufacturer recommendation or an engineer's request."
+      ],
+      [
+        "Context",
+        "Process data, work history, documents and operating mode brought onto one timeline."
+      ],
+      [
+        "Analysis",
+        "Cause hypotheses with evidence for and against, calculated by verifiable methods."
+      ],
+      [
+        "Decision",
+        "Made by the plant engineer. The system records who decided what and why."
+      ],
+      [
+        "Result",
+        "Work completed, effect checked on data, the case kept as plant experience."
+      ]
+    ],
+    "platformKicker": "Technology",
+    "platformTitle": "Engineering intelligence platform",
+    "platformLead": "We are developing an industrial software platform that brings operational data, engineering knowledge and AI-assisted analysis into one environment for power generation and industrial operations.",
+    "platformStatus": "In development",
+    "platformPoints": [
+      "Designed to run inside the customer's infrastructure, read-only",
+      "Calculations by verifiable code, not by a language model",
+      "Every answer must refer to plant data and documents",
+      "Local language models, no external AI services"
+    ],
+    "platformMore": "About the technology",
+    "approachKicker": "How we work",
+    "approachTitle": "Survey first, then software",
+    "approachLead": "A project starts with an assessment, on site or remotely from data and documents. Where the customer already has a specification, we start by reviewing it. What will be measured is agreed before development begins.",
+    "approach": [
+      [
+        "Site assessment",
+        "Interviews with plant teams, review of data and systems, priorities and scope."
+      ],
+      [
+        "Solution engineering",
+        "Architecture, requirements, acceptance criteria and a test programme."
+      ],
+      [
+        "Development and integration",
+        "Staged releases in a closed development environment, then connection to plant systems."
+      ],
+      [
+        "Validation and deployment",
+        "Tests against the agreed programme, user training, handover."
+      ],
+      [
+        "Support and development",
+        "Warranty period, then support and new functions as the plant needs them."
+      ]
+    ],
+    "approachMore": "How we work",
+    "securityKicker": "Security",
+    "securityTitle": "Built for the rules of a power plant",
+    "securityLead": "Our systems are designed with the plant's IT and OT security teams from the first day.",
+    "security": [
+      [
+        "Read-only",
+        "No commands to the control system, no changes to set points or protections."
+      ],
+      [
+        "Inside the plant",
+        "Servers, data and models stay in the customer's environment."
+      ],
+      [
+        "Local AI",
+        "Language models run on site. No data goes to external AI services."
+      ],
+      [
+        "Access and audit",
+        "Role-based access, single sign-on, a log of every action."
+      ]
+    ],
+    "securityMore": "Security principles",
+    "expKicker": "Experience",
+    "expTitle": "Project experience of our specialists",
+    "expLead": "Power plants, industrial equipment and enterprise software delivered by our specialists for the organisations named in each case.",
+    "expMore": "All project experience",
+    "featured": [
+      "captive-power-plant",
+      "dispatch-control-system",
+      "power-company-analytics",
+      "lithium-process-ai",
+      "sap-analytics-layer",
+      "mes-production-system"
+    ],
+    "teamKicker": "Team",
+    "teamTitle": "Core team",
+    "teamLead": "Company management, project delivery, applied AI, software architecture, compute infrastructure, power and industrial engineering.",
+    "teamMore": "About the company",
+    "ctaKicker": "Start with one plant and one task",
+    "ctaTitle": "Tell us where your plant loses time or output",
+    "compMore": "Related projects",
+    "compKicker": "Competence",
+    "compTitle": "Power engineering, industrial software and applied AI in one team",
+    "compLead": "The team combines commissioning of power and industrial facilities, development of industrial software and the use of AI on real process data.",
+    "comp": [
+      {
+        "t": "Power and industrial engineering",
+        "p": "Commissioning and handover of a captive power plant, gas turbine plant equipment, boiler automation and a 10 MW solar plant. Design of auxiliary systems for 10-110 MW gas compressor and gas turbine units.",
+        "facts": [
+          "15+ years on power facilities",
+          "Units of 10-110 MW",
+          "Design documentation and test programmes"
+        ],
+        "link": "/experience#power"
+      },
+      {
+        "t": "Industrial software",
+        "p": "A dispatch control system for an oil field, MES, enterprise integration platforms, analytics layers on SAP data. High-load payment systems with information security and anti-fraud.",
+        "facts": [
+          "20+ years of architecture",
+          "SAP and enterprise integration",
+          "Security of software systems"
+        ],
+        "link": "/experience#software"
+      },
+      {
+        "t": "Applied AI",
+        "p": "AI analysis of commissioning data at a process plant, forecasting and anomaly detection on SAP data, enterprise AI platforms with agent control, GPU infrastructure for AI workloads.",
+        "facts": [
+          "Local language models",
+          "Quality checked with specialists",
+          "Own GPU expertise"
+        ],
+        "link": "/experience/lithium-process-ai"
+      }
+    ],
+    "valueKicker": "For the asset owner",
+    "valueTitle": "What the owner of power assets gets",
+    "valueLead": "Beyond the result at one plant, the system builds lasting value for the company that owns it.",
+    "value": [
+      [
+        "Engineering knowledge stays with the company",
+        "Investigations, decisions and confirmed cases build up in the owner's system instead of in mailboxes and contractor reports."
+      ],
+      [
+        "Infrastructure under the owner's control",
+        "Servers, data, models and access sit in the owner's environment and are managed by its rules."
+      ],
+      [
+        "Reuse across plants",
+        "Configurations, models and rules built for one plant serve the next plant of the same type, so each new site starts from a working base."
+      ],
+      [
+        "One picture of the fleet",
+        "A common data model lets the owner compare units and plants of the same type on the same indicators."
+      ],
+      [
+        "Rights set by contract",
+        "Use of the platform and rights to results created for the plant are agreed in the contract: from a licence to the transfer of specific results."
+      ]
+    ]
+  },
+  "pages": {
+    "solutions": {
+      "metaTitle": "Solutions",
+      "hero": {
+        "kicker": "Solutions",
+        "title": "Software for the work of a power plant",
+        "lead": "Six areas where industrial software and engineering AI help a plant produce more, repeat less work and go into outages prepared."
+      },
+      "listKicker": "Six areas",
+      "listTitle": "What we build",
+      "listLead": "Each area can start on its own. Together they share one data model, one event timeline and one way of checking results.",
+      "items": [
+        {
+          "t": "Performance and fuel",
+          "p": "Deviations from expected output and heat rate are found late and analysed by hand.",
+          "w": [
+            "Expected output from manufacturer curves and actual conditions",
+            "Normalised heat rate by operating mode",
+            "Deviation analysis with likely causes",
+            "Comparison of operating modes over time"
+          ],
+          "d": "Control system and historian data, manufacturer curves, fuel metering",
+          "c": "Normalised indicators before and after, on comparable conditions"
+        },
+        {
+          "t": "Reliability and maintenance",
+          "p": "The same items return to the work queue, and the full history of an asset is hard to collect.",
+          "w": [
+            "Repeat work by equipment item, Pareto of corrective work",
+            "Work and diagnostics history per item",
+            "Support for cause analysis",
+            "Proposals for maintenance plan changes"
+          ],
+          "d": "Maintenance system (for example SAP PM), historian, inspection and diagnostics reports",
+          "c": "Repeat corrective orders and forced outage hours against the baseline"
+        },
+        {
+          "t": "Outages and spare parts",
+          "p": "Parts with long lead times are requested too late, and outage scope is assembled from several sources.",
+          "w": [
+            "Requisition deadlines from the outage plan and lead times",
+            "Outage scope and readiness in one view",
+            "Tracking of manufacturer recommendations",
+            "Stock checks against planned work"
+          ],
+          "d": "Outage plan, materials management (for example SAP MM), manufacturer recommendations",
+          "c": "Requisitions on time, urgent purchases and outage hours"
+        },
+        {
+          "t": "Operational reporting",
+          "p": "Shift, daily and management reports are copied by hand from control systems.",
+          "w": [
+            "Shift and daily reports prepared from plant data",
+            "Morning meeting summary with links to sources",
+            "Shift handover notes",
+            "Checks of data quality and gaps"
+          ],
+          "d": "Control system, historian, operating logs",
+          "c": "Engineer hours spent on reports and errors found in reports"
+        },
+        {
+          "t": "Event analysis",
+          "p": "After a trip, each team analyses the event on its own data, and the picture comes together slowly.",
+          "w": [
+            "One event timeline for operations, mechanical, electrical and control teams",
+            "Cause hypotheses with evidence for and against",
+            "Links to trends, alarms, sequence of events and work orders",
+            "Actions and their completion tracked"
+          ],
+          "d": "Sequence of events records, alarms, trends, work orders, documents",
+          "c": "Time to an agreed cause and repeat events"
+        },
+        {
+          "t": "Engineering knowledge",
+          "p": "Manuals, procedures and past investigations exist, but finding the right page takes time.",
+          "w": [
+            "Search across manuals, procedures and investigations",
+            "Answers with references to the source page",
+            "Confirmed cases kept as plant experience",
+            "Local language models inside the plant"
+          ],
+          "d": "Technical documentation, manufacturer documents, internal procedures, case records",
+          "c": "Answer quality on a reference set of plant questions"
+        }
+      ],
+      "labelProblem": "Problem",
+      "labelWhat": "What we build",
+      "labelData": "Data used",
+      "labelCheck": "How the result is checked",
+      "intKicker": "Integration",
+      "intTitle": "We work with the systems the plant already has",
+      "intLead": "We connect through agreed interfaces in read-only mode. Compatibility, access method and network rules are confirmed during the assessment.",
+      "integrations": [
+        [
+          "Process data",
+          "Control systems and SCADA, historians, sequence of events and alarm records"
+        ],
+        [
+          "Maintenance and materials",
+          "Maintenance and asset systems, materials management, work orders and stock (for example SAP PM and SAP MM)"
+        ],
+        [
+          "Documents and knowledge",
+          "Technical documentation, manufacturer recommendations, procedures, operating logs and email"
+        ]
+      ],
+      "ctaKicker": "Pick one area to start",
+      "ctaTitle": "Tell us which task matters most at your plant"
+    },
+    "technology": {
+      "metaTitle": "Technology",
+      "hero": {
+        "kicker": "Technology and development",
+        "title": "Engineering intelligence platform",
+        "lead": "Our own industrial software platform in development: operational data, engineering knowledge and AI-assisted analysis in one environment for power plants and industrial sites."
+      },
+      "statusKicker": "In development",
+      "statusTitle": "What the platform brings together",
+      "statusText": "The platform is being developed as the common technology base for our projects. Each project will add the plant's own configurations, models and rules on top of it. Rights to use the platform and to results created for the plant are set out in the contract.",
+      "diagram": {
+        "aria": "Concept diagram of the platform",
+        "inputs": [
+          "Process data",
+          "Assets and work history",
+          "Documents and knowledge"
+        ],
+        "coreKicker": "Platform",
+        "core": "Engineering intelligence",
+        "coreItems": "Integration, calculations, AI, context",
+        "outputs": [
+          "Analysis",
+          "Engineer decision",
+          "Verified result"
+        ],
+        "note": "General concept, not the architecture of a specific project."
+      },
+      "principlesKicker": "Principles",
+      "principlesTitle": "Platform requirements",
+      "principles": [
+        [
+          "Verifiable calculations",
+          "Engineering indicators are calculated by tested code with known formulas. The language model explains and searches, it does not calculate."
+        ],
+        [
+          "Answers with sources",
+          "Every answer and conclusion must refer to the data, trend or document page it relies on."
+        ],
+        [
+          "The engineer decides",
+          "The system prepares data and hypotheses. Decisions, approvals and work orders stay with plant staff."
+        ],
+        [
+          "Local models",
+          "Language models run on the customer's servers. No data is sent to external AI services."
+        ],
+        [
+          "Modular",
+          "A plant starts with one area and adds others on the same core and data model."
+        ],
+        [
+          "Audit trail",
+          "Every action, answer and change is logged and can be traced afterwards."
+        ]
+      ],
+      "aiKicker": "AI quality",
+      "aiTitle": "How we check the AI",
+      "aiLead": "An engineering answer is only useful if it is right. Quality is measured before release and watched in operation.",
+      "ai": [
+        [
+          "Reference tasks",
+          "A set of plant questions with answers agreed with plant engineers. Every model version is tested on it."
+        ],
+        [
+          "Second check",
+          "Engineering conclusions are checked by a second model and by a specialist before they reach users."
+        ],
+        [
+          "Controlled updates",
+          "Models change only through testing, approval and release, with the option to roll back. No uncontrolled self-learning."
+        ]
+      ],
+      "stackKicker": "Stack",
+      "stackTitle": "Technologies we use",
+      "stack": [
+        [
+          "Data and integration",
+          "Python, relational databases and time-series storage, APIs, industrial and enterprise connectors"
+        ],
+        [
+          "Applications",
+          "TypeScript and React for engineering workspaces on desktop and tablet"
+        ],
+        [
+          "AI",
+          "Local language models, retrieval over documents, machine learning for time series"
+        ],
+        [
+          "Infrastructure",
+          "Containers, on-premises GPU servers, monitoring and backups"
+        ]
+      ],
+      "ctaKicker": "Platform in development",
+      "ctaTitle": "Discuss how it could work at your plant",
+      "areasKicker": "Functional areas",
+      "areasTitle": "What the platform is built from",
+      "areasLead": "General structure of the platform in development. The composition for a specific plant is agreed in the project.",
+      "areas": [
+        [
+          "Data integration",
+          "Read-only connectors to historians, maintenance and materials systems and documents, with data quality checks."
+        ],
+        [
+          "Engineering calculations",
+          "Expected output, heat rate and other indicators by tested code with known formulas."
+        ],
+        [
+          "Event timeline",
+          "Signals, alarms, work orders and decisions on one timeline for each piece of equipment."
+        ],
+        [
+          "Knowledge search",
+          "Answers from manuals, procedures and past cases with a reference to the source page."
+        ],
+        [
+          "Decisions and work",
+          "From a recommendation to an approved decision and a completed work order, with a log of who decided what."
+        ],
+        [
+          "Result check",
+          "Comparison against the baseline on comparable conditions, kept with the case."
+        ]
+      ],
+      "deployKicker": "Deployment",
+      "deployTitle": "Where the platform will run",
+      "deploy": [
+        [
+          "At the plant",
+          "Servers in the plant's network, separated from the OT network."
+        ],
+        [
+          "In the owner's data centre",
+          "One installation serving several plants of the owner."
+        ],
+        [
+          "Mixed",
+          "Plant-level data processing with fleet-level analytics in the owner's data centre."
+        ]
+      ]
+    },
+    "approach": {
+      "metaTitle": "How we work",
+      "hero": {
+        "kicker": "How we work",
+        "title": "From site survey to verified result",
+        "lead": "We start with the plant, not with a product. Scope, acceptance and the way results are measured are agreed before development begins."
+      },
+      "stepsKicker": "Five stages",
+      "stepsTitle": "The route of a project",
+      "steps": [
+        [
+          "Site assessment",
+          "We visit the plant or work remotely: interviews with operations, maintenance, engineering and procurement, and a review of data and systems. Where a specification already exists, we review it and fill the gaps. The result is a map of processes and data, priorities and a proposed scope.",
+          [
+            "Interviews",
+            "Data review",
+            "Priorities"
+          ]
+        ],
+        [
+          "Solution engineering",
+          "Architecture, integrations, requirements and acceptance criteria are agreed with the plant and its IT and OT security teams. A test programme is written before development starts.",
+          [
+            "Architecture",
+            "Acceptance criteria",
+            "Test programme"
+          ]
+        ],
+        [
+          "Development and integration",
+          "We build in stages in a closed development environment, on synthetic data or agreed exports, then connect to plant systems through approved interfaces.",
+          [
+            "Staged releases",
+            "Read-only integration"
+          ]
+        ],
+        [
+          "Validation and deployment",
+          "Functions are tested against the programme, users are trained, and the system is handed over with documentation.",
+          [
+            "Testing",
+            "Training",
+            "Handover"
+          ]
+        ],
+        [
+          "Support and development",
+          "A warranty period after acceptance, then support by request, a quarterly service or a subscription, and new functions under separate tasks.",
+          [
+            "Warranty",
+            "Support options"
+          ]
+        ]
+      ],
+      "pilotTitle": "A pilot is an option, not a rule",
+      "pilotText": "If the plant wants to see a result on one task first, we agree a limited pilot. If the scope is already clear, we go straight to the project.",
+      "measureKicker": "Measuring the effect",
+      "measureTitle": "Results are checked on plant data",
+      "measure": [
+        [
+          "Baseline",
+          "Indicators are measured in the first months after data access, before changes take effect."
+        ],
+        [
+          "Like for like",
+          "Comparisons account for load, weather, outages and manufacturer curves."
+        ],
+        [
+          "Checks at 3, 6 and 12 months",
+          "A joint working group reviews the indicators and the chain from recommendation to result."
+        ],
+        [
+          "Each effect counted once",
+          "Where several systems contribute, the contribution is separated along the chain of actions."
+        ]
+      ],
+      "needKicker": "What we need from the plant",
+      "needTitle": "Before the project starts",
+      "need": [
+        "A responsible person on the plant side",
+        "Access to agreed data sources and exports",
+        "Time with operations, maintenance and engineering for interviews",
+        "Agreement with IT and OT security on the deployment model"
+      ],
+      "ctaKicker": "Start with an assessment",
+      "ctaTitle": "Discuss a site assessment for your plant"
+    },
+    "security": {
+      "metaTitle": "Security",
+      "hero": {
+        "kicker": "Security",
+        "title": "Built for the rules of critical infrastructure",
+        "lead": "Our systems work next to control systems and maintenance data. We design them with the plant's IT and OT security teams from the first day."
+      },
+      "principlesKicker": "Principles",
+      "principlesTitle": "Design and security principles",
+      "principles": [
+        [
+          "Read-only integration",
+          "Connectors read data through agreed interfaces. The system sends no commands to control systems and changes no set points, protections or records in maintenance systems."
+        ],
+        [
+          "Customer environment",
+          "Production systems run on the customer's servers inside its network. Data, models and backups stay there."
+        ],
+        [
+          "No external AI services",
+          "Language models run locally. Plant data is not sent to cloud AI providers."
+        ],
+        [
+          "Segmentation",
+          "The analytics layer is separated from the OT network. Data moves through agreed one-way paths and buffers."
+        ],
+        [
+          "Access and identity",
+          "Individual accounts, roles, single sign-on and multi-factor authentication. Access is reviewed and removed when a person leaves the project."
+        ],
+        [
+          "Audit and backups",
+          "Every action and answer is logged. Backups and recovery are agreed with plant IT."
+        ]
+      ],
+      "devKicker": "Development",
+      "devTitle": "How we handle data in development",
+      "dev": [
+        [
+          "Synthetic data first",
+          "Until the plant servers are in place, development runs on synthetic data. Real exports are used only with the customer's written permission."
+        ],
+        [
+          "Minimum data",
+          "We ask for the minimum data a task requires and prefer anonymised samples where they are enough."
+        ],
+        [
+          "Closed environment",
+          "Development runs in a protected office environment with individual accounts and logged access."
+        ]
+      ],
+      "standardsTitle": "Standards and law",
+      "standardsText": "We follow the principles of IEC 62443 for industrial systems and good practice of ISO/IEC 27001 in our own work, and the personal data law of the Republic of Uzbekistan. The final architecture is agreed with the customer's security teams.",
+      "reportTitle": "Report a vulnerability",
+      "reportText": "If you find a security issue on this site or in our software, write to {security_email}. We confirm receipt within two business days and keep you informed until it is fixed.",
+      "ctaKicker": "Security questions",
+      "ctaTitle": "Discuss the deployment model with our team"
+    },
+    "company": {
+      "metaTitle": "Company",
+      "aboutKicker": "About us",
+      "aboutTitle": "A software company for power and industry",
+      "aboutText": "Forge Meridian AI was founded in Tashkent in 2026 to build industrial software and engineering AI for power plants. The team brings together specialists in power plant commissioning, industrial automation, enterprise software and AI infrastructure, with experience on projects in Central Asia, Europe, the Middle East and Latin America.",
+      "facts": [
+        [
+          "Founded",
+          "2026, Tashkent"
+        ],
+        [
+          "Focus",
+          "Power generation and industry"
+        ],
+        [
+          "Model",
+          "Development, integration, support"
+        ],
+        [
+          "Markets",
+          "Central Asia and the Middle East"
+        ]
+      ],
+      "valuesKicker": "Principles",
+      "valuesTitle": "How we work",
+      "values": [
+        [
+          "Facts before promises",
+          "We state what is measured and how. Targets are agreed on a baseline, not announced in advance."
+        ],
+        [
+          "The plant decides",
+          "Our software supports engineers. Decisions and responsibility stay with the plant."
+        ],
+        [
+          "What is built for the plant stays with the plant",
+          "Plant data and results developed for a site belong to the customer."
+        ]
+      ],
+      "group": {
+        "executive": "Executive leadership",
+        "executiveLead": "Company management, operations and technology",
+        "engineering": "Engineering and technology leadership",
+        "engineeringLead": "AI infrastructure, power and industrial engineering"
+      },
+      "teamKicker": "Team",
+      "teamTitle": "Key specialists",
+      "teamLead": "The core of the company: executive leadership and the heads of key engineering lines. Project teams are put together for each site.",
+      "legalKicker": "Legal details",
+      "compKicker": "Competence",
+      "compTitle": "Three disciplines"
+    },
+    "careers": {
+      "metaTitle": "Careers",
+      "hero": {
+        "kicker": "Careers",
+        "title": "Build software for power plants",
+        "lead": "We are forming an engineering team in Tashkent: developers, data and AI specialists, integration engineers and people who know how plants work."
+      },
+      "whyKicker": "Why join",
+      "whyTitle": "Software for real power plants",
+      "why": [
+        [
+          "Real industrial projects",
+          "Software used by plant engineers, tested on real data and checked against results."
+        ],
+        [
+          "Office in Tashkent",
+          "A protected development environment, modern workstations and site visits for integration and acceptance."
+        ],
+        [
+          "Strong team",
+          "Engineers with commissioning experience next to software architects and AI specialists."
+        ]
+      ],
+      "rolesKicker": "Directions",
+      "rolesTitle": "Roles we hire for",
+      "rolesLead": "We open positions as projects start. Send your CV in advance and we will contact you when a suitable role opens.",
+      "roles": [
+        [
+          "Software engineering",
+          "Backend Engineer",
+          "Core services, APIs, databases, event processing."
+        ],
+        [
+          "Software engineering",
+          "Frontend and full-stack engineer",
+          "Engineering workspaces, dashboards, trends and process diagrams."
+        ],
+        [
+          "Integration",
+          "Industrial integration engineer",
+          "Connectors to historians, maintenance and materials systems, data exchange and access control."
+        ],
+        [
+          "AI and data",
+          "AI and LLM engineer",
+          "Local language models, retrieval over documents, agents and answer quality."
+        ],
+        [
+          "AI and data",
+          "ML and data engineer",
+          "Time-series processing, data quality, datasets and reproducible experiments."
+        ],
+        [
+          "Operations",
+          "DevOps and MLOps engineer",
+          "Closed environments, CI/CD, containers, model versioning, monitoring and backups."
+        ],
+        [
+          "Quality",
+          "QA and test automation engineer",
+          "API, UI and integration tests, regression of AI and calculation modules."
+        ],
+        [
+          "Domain",
+          "Power and industrial engineering expert",
+          "Plant processes, calculation methods, validation of engineering conclusions."
+        ],
+        [
+          "Management",
+          "Project manager",
+          "Schedules, risks, coordination with plant teams, testing and handover."
+        ],
+        [
+          "Documentation",
+          "Technical documentation and compliance specialist",
+          "Technical and operating documentation, requirements traceability, test records."
+        ]
+      ],
+      "apply": "Send CV",
+      "applyTitle": "Send your CV",
+      "applyText": "Write to {careers_email} with the role in the subject line."
+    },
+    "experience": {
+      "metaTitle": "Experience",
+      "hero": {
+        "kicker": "Experience",
+        "title": "Project experience of our specialists",
+        "lead": "Power plants, industrial equipment and enterprise software. Each case names the organisation that delivered it and the role our specialists played."
+      },
+      "note": "Forge Meridian AI was founded in 2026. The projects below were delivered by the organisations named in each case. Our specialists took part as employees, project managers or external experts."
+    }
+  },
+  "experience": {
+    "common": {
+      "open": "View case",
+      "back": "All experience",
+      "objective": "Objective",
+      "work": "Work performed",
+      "result": "Result and stage",
+      "people": "Our specialists",
+      "org": "Organisation",
+      "client": "Customer",
+      "period": "Period",
+      "stage": "Stage",
+      "attribution": "The project was delivered by the organisation named above. Forge Meridian AI specialists took part in the roles listed.",
+      "relevance": "Why it matters",
+      "scheme": "Diagram",
+      "illustration": "Illustrative image, not a project site"
+    },
+    "groups": [
+      [
+        "power",
+        "Power generation",
+        "Power plants, gas turbines, boilers and solar"
+      ],
+      [
+        "industry",
+        "Process industry and AI",
+        "AI on the process data of an industrial plant"
+      ],
+      [
+        "software",
+        "Data and software platforms",
+        "Enterprise analytics, production systems and integration"
+      ],
+      [
+        "infra",
+        "AI infrastructure",
+        "Compute for AI workloads"
+      ]
+    ],
+    "order": [
+      "captive-power-plant",
+      "gas-turbine-equipment",
+      "steam-boiler-automation",
+      "dispatch-control-system",
+      "solar-plant-10mw",
+      "gas-turbine-auxiliary-systems",
+      "lithium-process-ai",
+      "power-company-analytics",
+      "sap-analytics-layer",
+      "mes-production-system",
+      "integration-platform",
+      "gpu-infrastructure"
+    ],
+    "items": {
+      "captive-power-plant": {
+        "n": "03",
+        "group": "power",
+        "sector": "Power generation",
+        "title": "Captive power plant",
+        "summary": "Automation and infrastructure for the captive power plant of an industrial site, from technical solutions to start-up.",
+        "org": "Sputnik Group",
+        "client": "LUKOIL",
+        "period": "2014-2016",
+        "stage": "Commissioned",
+        "objective": "Build the automation and infrastructure of a captive power plant for an industrial site and bring it into operation.",
+        "work": [
+          "Technical solutions agreed with the customer and design institutes",
+          "Cost and schedule estimates",
+          "Management of subcontractors and supplies",
+          "Site works, commissioning and start-up"
+        ],
+        "result": "The power plant was commissioned.",
+        "people": [
+          [
+            "Dmitry Chernenko",
+            "Project leadership, technical solutions, supplies and subcontractors"
+          ],
+          [
+            "Evgeny Lyamin",
+            "On-site delivery, control of scope and quality, commissioning"
+          ],
+          [
+            "Danil Ivanov",
+            "Project coordination and client liaison"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "assets/images/industry-thermal.webp",
+          "icon": "bolt"
+        },
+        "scheme": {
+          "type": "chain",
+          "title": "Project route",
+          "items": [
+            "Technical solutions",
+            "Estimates and schedule",
+            "Supply and subcontractors",
+            "Site works",
+            "Commissioning",
+            "In operation"
+          ]
+        },
+        "relevance": "Full cycle of a generating facility: the team knows how a power plant is built, started and handed over."
+      },
+      "gas-turbine-equipment": {
+        "n": "05",
+        "group": "power",
+        "sector": "Gas turbines",
+        "title": "Gas turbine power plant equipment",
+        "summary": "Supply and integration of equipment, gearboxes, packaged units and control systems for gas turbine power plants.",
+        "org": "Sputnik Group",
+        "client": "UEC-Aviadvigatel",
+        "period": "2015-2017",
+        "stage": "Supply and integration",
+        "objective": "Supply and integrate equipment and control systems for gas turbine power plants.",
+        "work": [
+          "Agreement of design decisions",
+          "Supply of equipment, gearboxes and packaged units",
+          "Integration of control systems",
+          "Coordination of supply and on-site integration"
+        ],
+        "result": "Equipment supplied and integrated.",
+        "people": [
+          [
+            "Dmitry Chernenko",
+            "Project leadership, design decisions, supply"
+          ],
+          [
+            "Evgeny Lyamin",
+            "On-site delivery and integration"
+          ],
+          [
+            "Danil Ivanov",
+            "Project coordination"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "assets/images/industry-gas-turbines.webp",
+          "icon": "turbine"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Scope of supply",
+          "in": [
+            "Design decisions",
+            "Equipment and gearboxes",
+            "Packaged units"
+          ],
+          "core": "Control system integration",
+          "out": [
+            "Gas turbine power plants"
+          ]
+        },
+        "relevance": "Gas turbine plant equipment and control systems from the supplier's side."
+      },
+      "steam-boiler-automation": {
+        "n": "04",
+        "group": "power",
+        "sector": "Boilers",
+        "title": "Steam boiler automation system",
+        "summary": "Design of a steam boiler automation system, equipment supply, performance testing and commissioning.",
+        "org": "Sputnik Group",
+        "client": "LUKOIL-Energoseti",
+        "period": "2017",
+        "stage": "Commissioning completed",
+        "objective": "Automate a steam boiler and confirm its performance.",
+        "work": [
+          "Design of the automation system",
+          "Equipment supply",
+          "Boiler performance testing",
+          "Commissioning"
+        ],
+        "result": "Commissioning completed.",
+        "people": [
+          [
+            "Dmitry Chernenko",
+            "Project leadership, design and supply"
+          ],
+          [
+            "Evgeny Lyamin",
+            "Performance testing and commissioning"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "assets/images/industry-thermal.webp",
+          "icon": "gauge"
+        },
+        "scheme": {
+          "type": "chain",
+          "title": "Project route",
+          "items": [
+            "Automation design",
+            "Equipment supply",
+            "Performance testing",
+            "Commissioning"
+          ]
+        },
+        "relevance": "Boiler automation and performance testing: the basis for calculating and checking operating modes."
+      },
+      "dispatch-control-system": {
+        "n": "06",
+        "group": "power",
+        "sector": "Operational systems",
+        "title": "Operational dispatch control system",
+        "summary": "Development, supply and roll-out of a dispatch control system for the central engineering and process control service of an oil field.",
+        "org": "Sputnik Group",
+        "client": "LUKOIL-Perm, Polazna",
+        "period": "2016-2017",
+        "stage": "Deployed",
+        "objective": "Give the central engineering and process control service one operational dispatch system.",
+        "work": [
+          "Requirements agreed with operations",
+          "Development and equipment supply",
+          "Roll-out of the system",
+          "Staff working procedures set up around the system"
+        ],
+        "result": "The system was deployed and used by the dispatch service.",
+        "people": [
+          [
+            "Dmitry Chernenko",
+            "Project leadership, development and supply"
+          ],
+          [
+            "Danil Ivanov",
+            "Implementation coordination and alignment of operational processes"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "assets/images/industry-industrial-energy.webp",
+          "icon": "monitor"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "How the system works",
+          "in": [
+            "Field facilities",
+            "Process data",
+            "Operational events"
+          ],
+          "core": "Dispatch control system",
+          "out": [
+            "Central dispatch service",
+            "Operational decisions"
+          ]
+        },
+        "relevance": "An operational system used daily by a dispatch service: requirements, roll-out, staff procedures."
+      },
+      "solar-plant-10mw": {
+        "n": "07",
+        "group": "power",
+        "sector": "Solar",
+        "title": "Buribaevskaya solar power plant, 10 MW",
+        "summary": "Equipment supply for a solar power plant, coordination of deliveries and installation.",
+        "org": "Sputnik Group",
+        "client": "Avelar Solar Technology",
+        "period": "2015",
+        "stage": "Supply and installation",
+        "objective": "Deliver and install equipment for a 10 MW solar power plant.",
+        "work": [
+          "Equipment supply",
+          "Coordination of deliveries",
+          "On-site installation coordination"
+        ],
+        "result": "Equipment supplied and installed.",
+        "people": [
+          [
+            "Dmitry Chernenko",
+            "Project leadership"
+          ],
+          [
+            "Evgeny Lyamin",
+            "On-site coordination of deliveries and installation"
+          ]
+        ],
+        "facts": [
+          [
+            "10 MW",
+            "installed capacity"
+          ]
+        ],
+        "visual": {
+          "image": "assets/images/industry-solar.webp",
+          "icon": "sun"
+        },
+        "scheme": {
+          "type": "chain",
+          "title": "Project route",
+          "items": [
+            "Equipment supply",
+            "Delivery coordination",
+            "Installation",
+            "10 MW plant"
+          ]
+        },
+        "relevance": "Delivery of a utility-scale solar plant."
+      },
+      "gas-turbine-auxiliary-systems": {
+        "n": "02",
+        "group": "power",
+        "sector": "Gas turbines",
+        "title": "Gas compressor and gas turbine plant auxiliary systems",
+        "summary": "Design of auxiliary systems for gas compressor units and gas turbine power plants of 10-110 MW.",
+        "org": "NOVUS-PROM",
+        "client": "Pipeline and power projects",
+        "period": "",
+        "stage": "Design and manufacture",
+        "objective": "Design auxiliary systems and equipment for gas compressor units and gas turbine power plants. The gas turbine itself was outside the scope.",
+        "work": [
+          "Cooling systems for gas turbines, transmissions and generators",
+          "Fuel gas systems",
+          "Air intake with inlet air heating, exhaust systems",
+          "Enclosures with HVAC, air heaters",
+          "Casings, service platforms, control and auxiliary modules"
+        ],
+        "result": "Systems designed and manufactured; design and operating documentation delivered.",
+        "people": [
+          [
+            "Alexander Ponomarev",
+            "System and equipment design, documentation, manufacturing support"
+          ]
+        ],
+        "facts": [
+          [
+            "10-110 MW",
+            "capacity of units served"
+          ]
+        ],
+        "visual": {
+          "image": "assets/images/industry-gas-turbines.webp",
+          "icon": "gear"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Systems designed",
+          "in": [
+            "Cooling",
+            "Fuel gas",
+            "Air intake and exhaust",
+            "Enclosures and HVAC"
+          ],
+          "core": "Gas compressor and gas turbine units, 10-110 MW",
+          "out": [
+            "Design documentation",
+            "Operating documentation"
+          ]
+        },
+        "relevance": "Design of gas turbine plant auxiliary systems: cooling, fuel gas, air intake and enclosures."
+      },
+      "lithium-process-ai": {
+        "n": "01",
+        "group": "industry",
+        "sector": "AI in a process plant",
+        "title": "AI-assisted optimisation of lithium extraction",
+        "summary": "Process and operational optimisation with AI tools during commissioning of a plant extracting lithium from produced water.",
+        "org": "Saneg",
+        "client": "Severny Urtabulak field, Uzbekistan",
+        "period": "",
+        "stage": "Commissioning; project suspended",
+        "objective": "Improve the process of a plant extracting lithium from oilfield produced water during commissioning.",
+        "work": [
+          "Reagent selection, dosing and mixing calculations systematised",
+          "Eluate concentration and precipitation modes optimised",
+          "Spare parts assessed and missing parts procured before start of operation",
+          "Maintenance planning improved",
+          "AI analysis of commissioning data on dosing, concentration and precipitation"
+        ],
+        "result": "Optimisation was carried out with AI tools during commissioning. The project was then suspended, so the long-term effect in operation was not assessed.",
+        "people": [
+          [
+            "Alexander Ponomarev",
+            "Process technology, commissioning support"
+          ],
+          [
+            "Dmitry Chernenko",
+            "Project coordination, reagent supply and spare parts"
+          ],
+          [
+            "Danil Ivanov",
+            "Analysis of commissioning data, optimisation of modes"
+          ],
+          [
+            "Pavel Vladimirov",
+            "Process data collection and processing, maintenance and spares records"
+          ]
+        ],
+        "facts": [
+          [
+            "2,000 m³/day",
+            "design feedwater throughput"
+          ]
+        ],
+        "visual": {
+          "image": "assets/images/industry-industrial-energy.webp",
+          "icon": "sliders"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Where AI was applied",
+          "in": [
+            "Commissioning data",
+            "Reagent dosing",
+            "Eluate concentration"
+          ],
+          "core": "AI analysis of process modes",
+          "out": [
+            "Precipitation modes",
+            "Maintenance plan",
+            "Spare parts before start-up"
+          ]
+        },
+        "relevance": "AI used on real process data of a plant in commissioning, with engineers checking the results."
+      },
+      "power-company-analytics": {
+        "n": "17",
+        "group": "software",
+        "sector": "Power company",
+        "title": "Analytics for a power company",
+        "summary": "Analytics platform, mobile app and connectors to the data sources of a power company in El Salvador.",
+        "org": "CIRO",
+        "client": "EIS Power Technologies, El Salvador",
+        "period": "2025",
+        "stage": "Platform deployment",
+        "objective": "Consolidate business data and give management prompt access to analytical indicators.",
+        "work": [
+          "Analytics platform and mobile app",
+          "Connectors to the customer's data sources",
+          "Management indicator model",
+          "Indicator consistency checks"
+        ],
+        "result": "Platform deployed; partnership announced in June 2025.",
+        "people": [
+          [
+            "Dmitry Chernenko",
+            "Project leadership"
+          ],
+          [
+            "Danil Ivanov",
+            "Management indicator model"
+          ],
+          [
+            "Pavel Vladimirov",
+            "Connector architecture, consistency checks"
+          ],
+          [
+            "Aidar Sabirov",
+            "Compute infrastructure for AI workloads"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "chart"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Solution architecture",
+          "in": [
+            "Customer data sources",
+            "Connectors"
+          ],
+          "core": "Analytics platform",
+          "out": [
+            "Management indicators",
+            "Mobile app"
+          ]
+        },
+        "relevance": "Analytics on the data of a power company: connectors, indicator model, consistency checks."
+      },
+      "sap-analytics-layer": {
+        "n": "16",
+        "group": "software",
+        "sector": "SAP data",
+        "title": "Analytics layer on top of SAP",
+        "summary": "SAP ERP data and divisional indicators of an agribusiness group brought into one analytics layer for management.",
+        "org": "CIRO",
+        "client": "Grupo Campestre, El Salvador",
+        "period": "",
+        "stage": "Platform deployment",
+        "objective": "Bring SAP ERP data and divisional operating indicators together in one analytics layer for senior management.",
+        "work": [
+          "SAP data extraction and synchronisation",
+          "Alignment of master data and indicators across group companies",
+          "Design of the consolidated analytics layer and access control"
+        ],
+        "result": "Analytics layer deployed within the project scope.",
+        "people": [
+          [
+            "Dmitry Chernenko",
+            "Project leadership"
+          ],
+          [
+            "Danil Ivanov",
+            "SAP integration, data model, forecasting and anomaly detection"
+          ],
+          [
+            "Pavel Vladimirov",
+            "Integration and analytics architecture, data access"
+          ],
+          [
+            "Aidar Sabirov",
+            "Compute infrastructure for AI workloads"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "layers"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Solution architecture",
+          "in": [
+            "SAP ERP",
+            "Divisional indicators",
+            "Master data"
+          ],
+          "core": "Consolidated analytics layer",
+          "out": [
+            "Senior management",
+            "Forecasts and anomalies"
+          ]
+        },
+        "relevance": "Working with SAP data, the source of maintenance and materials records at most large plants."
+      },
+      "mes-production-system": {
+        "n": "20",
+        "group": "software",
+        "sector": "Manufacturing",
+        "title": "Production management system (MES)",
+        "summary": "Production planning, shift tasks and quality control on the shop floor in one system.",
+        "org": "pavit.design",
+        "client": "Manufacturing company",
+        "period": "",
+        "stage": "Delivered",
+        "objective": "A system for production planning, shift task assignment and quality control on the shop floor.",
+        "work": [
+          "Shift tasks and production stages",
+          "Material tracking and operation progress",
+          "Mobile workstations, measurements and photo reports",
+          "Quality control, defect and deviation recording",
+          "Notifications and reporting"
+        ],
+        "result": "Planning, execution, quality control and actual output managed in one system with a shared data model.",
+        "people": [
+          [
+            "Pavel Vladimirov",
+            "Architecture, stack selection, core modules, deployment"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "factory"
+        },
+        "scheme": {
+          "type": "chain",
+          "title": "Production cycle in one system",
+          "items": [
+            "Production plan",
+            "Shift tasks",
+            "Operations and materials",
+            "Quality control",
+            "Actual output"
+          ]
+        },
+        "relevance": "A production system with planning, execution and quality in one data model."
+      },
+      "integration-platform": {
+        "n": "21",
+        "group": "software",
+        "sector": "Integration",
+        "title": "Enterprise integration platform",
+        "summary": "An integration layer through which corporate systems exchange data without replacing existing software.",
+        "org": "pavit.design",
+        "client": "Corporate customer",
+        "period": "",
+        "stage": "Delivered",
+        "objective": "Connect corporate applications and data sources that previously worked separately.",
+        "work": [
+          "Server architecture and unified data models",
+          "APIs, event-driven exchange, message queues",
+          "Background processes for exchange between systems"
+        ],
+        "result": "Corporate systems exchange data through one integration layer.",
+        "people": [
+          [
+            "Pavel Vladimirov",
+            "Solution architect and technical lead"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "share"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Solution architecture",
+          "in": [
+            "Corporate applications",
+            "Data sources"
+          ],
+          "core": "Integration layer: APIs, events, queues",
+          "out": [
+            "Unified data models",
+            "Exchange without replacing software"
+          ]
+        },
+        "relevance": "Integration of existing systems without replacing them."
+      },
+      "gpu-infrastructure": {
+        "n": "27",
+        "group": "infra",
+        "sector": "AI infrastructure",
+        "title": "GPU infrastructure for AI workloads",
+        "summary": "Compute infrastructure and capacity for AI workloads, used in the team's projects.",
+        "org": "ASG Compute",
+        "client": "",
+        "period": "",
+        "stage": "Active business line",
+        "objective": "Provide and scale GPU capacity for AI workloads.",
+        "work": [
+          "GPU capacity planning and scaling",
+          "Infrastructure for model inference and training",
+          "Technology partnerships"
+        ],
+        "result": "An active business line of ASG Compute; compute for AI workloads in the team's projects.",
+        "people": [
+          [
+            "Aidar Sabirov",
+            "Co-Founder and CEO of ASG Compute"
+          ],
+          [
+            "Dmitry Chernenko",
+            "GPU infrastructure and AI platform"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "monitor"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Infrastructure",
+          "in": [
+            "NVIDIA H200, B200, B300",
+            "HGX, NVLink, InfiniBand"
+          ],
+          "core": "GPU infrastructure",
+          "out": [
+            "Training",
+            "Inference",
+            "Workload orchestration"
+          ]
+        },
+        "relevance": "Compute for local AI models, sized for the workload."
+      }
+    }
+  },
+  "industry": {
+    "common": {
+      "back": "All industries",
+      "kicker": "Industries",
+      "overviewKicker": "Priorities",
+      "solutionsKicker": "What we build",
+      "solutionsTitle": "Software for the work of the site",
+      "solutionsLead": "We connect data, decisions and work in one workflow and choose functions for the needs of the site.",
+      "deliveryKicker": "Deployment",
+      "deliveryTitle": "We work within the site's rules",
+      "deliveryLead": "We connect agreed data sources and define access, infrastructure, support and acceptance criteria.",
+      "step1": "Assess data and workflows",
+      "step1Text": "We identify data sources, roles, constraints and the target scenario.",
+      "step2": "Agree scope and acceptance",
+      "step2Text": "We check data quality and agree the scope, order of work and acceptance criteria with your engineers.",
+      "step3": "Build and deploy in stages",
+      "step3Text": "We develop, test and hand over function by function, with results checked on site data.",
+      "ctaKicker": "Discuss your site"
+    },
+    "thermal": {
+      "title": "Thermal and combined cycle",
+      "lead": "Software and engineering AI for gas turbine, combined-cycle and steam power plants: output, heat rate, reliability and outages.",
+      "overviewTitle": "From a deviation in a trend to completed work",
+      "overviewText": "We bring control system data, maintenance history and manufacturer documentation into one place, so engineers find causes faster and the plant repeats less work.",
+      "cta": "Discuss a task at your power plant",
+      "o1": "Output",
+      "o1Text": "Expected against actual, deviations and causes",
+      "o2": "Heat rate",
+      "o2Text": "Fuel by operating mode and equipment",
+      "o3": "Reliability",
+      "o3Text": "Repeat failures and outage readiness",
+      "s1": "Performance and fuel",
+      "s1Text": "Expected output from manufacturer curves, normalised heat rate, deviation analysis.",
+      "s2": "Reliability and maintenance",
+      "s2Text": "Repeat work by item, work and diagnostics history, support for cause analysis.",
+      "s3": "Outages and spare parts",
+      "s3Text": "Requisition deadlines from the outage plan and lead times, readiness of outage scope.",
+      "s4": "Event analysis",
+      "s4Text": "One event timeline for operations, mechanical, electrical and control teams."
+    },
+    "renewables": {
+      "title": "Solar, wind and storage",
+      "lead": "Software for solar and wind plants and battery storage: generation against expected yield, availability, field work and battery health.",
+      "overviewTitle": "Every lost megawatt-hour has a reason",
+      "overviewText": "We compare actual generation with expected yield, find the equipment and periods where it is lost, and connect findings to field work.",
+      "cta": "Discuss a task at your renewable plant",
+      "o1": "Generation",
+      "o1Text": "Actual against expected, by section and period",
+      "o2": "Availability",
+      "o2Text": "Inverters, trackers, turbines and their repair",
+      "o3": "Storage",
+      "o3Text": "Battery health and execution of dispatch commands",
+      "s1": "Losses by cause",
+      "s1Text": "Separation of losses into soiling, equipment, curtailment and data gaps.",
+      "s2": "Field work priorities",
+      "s2Text": "Repair and cleaning tasks ranked by lost energy, with completion tracked.",
+      "s3": "Wind turbine performance",
+      "s3Text": "Deviation from the power curve and repeat failures of main components.",
+      "s4": "Battery storage",
+      "s4Text": "State of health, availability and execution of dispatcher commands."
+    },
+    "industrial": {
+      "title": "Industrial energy and utilities",
+      "lead": "Software for captive power plants, boilers, compressed air, water and other utilities of industrial sites.",
+      "overviewTitle": "Energy and utilities tied to production",
+      "overviewText": "We connect utility data with production plans and maintenance, so energy losses and equipment problems are visible in time.",
+      "cta": "Discuss a task at your site",
+      "o1": "Energy",
+      "o1Text": "Steam, power and compressed air balances",
+      "o2": "Equipment",
+      "o2Text": "Condition, repeat work and maintenance",
+      "o3": "Processes",
+      "o3Text": "Operating modes and process data",
+      "s1": "Energy balances",
+      "s1Text": "Balances of steam, electricity, water and compressed air against the production plan.",
+      "s2": "Equipment condition",
+      "s2Text": "Monitoring, early signs of degradation and maintenance coordination.",
+      "s3": "Process data",
+      "s3Text": "Process and laboratory data in one view for engineers and operators.",
+      "s4": "Operational reporting",
+      "s4Text": "Reports and summaries prepared from site data instead of manual copying."
+    }
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/energy-region.webp",
+      "alt": "Power generation region with thermal and hydro infrastructure"
+    },
+    "proof": {
+      "src": "assets/images/contact-valley.webp",
+      "alt": "Energy infrastructure in a mountain valley at dusk"
+    },
+    "profile": {
+      "src": "assets/images/contact-valley.webp",
+      "alt": "Energy infrastructure in a mountain valley at dusk"
+    },
+    "logo": {
+      "src": "assets/brand/forge-meridian-ai-primary-horizontal-2048.png",
+      "alt": "Forge Meridian AI"
+    },
+    "logoDark": {
+      "src": "assets/brand/forge-meridian-ai-primary-horizontal-4096-on-dark.png",
+      "alt": "Forge Meridian AI"
+    },
+    "mark": {
+      "src": "assets/brand/forge-meridian-mark-64.png",
+      "alt": "Forge Meridian AI"
+    }
+  },
+  "companyShort": "Forge Meridian AI develops industrial software and engineering AI for power plants and industrial sites.",
+  "p3d": {
+    "s": [
+      "Signal",
+      "Bearing temperature rising",
+      "The boiler feed pump shows a deviation in its trend. The system records the signal and opens a case.",
+      "Context",
+      "Data from the whole unit",
+      "Trends, work history, documents and operating mode come together on one timeline.",
+      "Analysis",
+      "Cause hypotheses",
+      "Tested code does the calculations, AI matches the data and looks for similar cases.",
+      "Decision",
+      "The engineer decides",
+      "The engineer sees the evidence for and against and approves the work. The work order goes to the equipment, and the system records who decided and why.",
+      "Result",
+      "Effect verified on data",
+      "After the work, pump data is compared with the baseline. The case returns to the platform as plant experience.",
+      "Drag with your finger to rotate",
+      "-",
+      "Pause",
+      "Play",
+      "Maintenance and work history",
+      "Stores and procurement",
+      "Laboratory and analyses",
+      "Documentation and procedures",
+      "Manufacturer recommendations",
+      "Gas turbine",
+      "Generator",
+      "HRSG",
+      "Steam turbine",
+      "Feed pump",
+      "Platform core",
+      "Engineer decision",
+      "Verified result",
+      "Plant experience",
+      "Integration",
+      "Calculations",
+      "AI",
+      "Maintenance",
+      "Stores",
+      "Laboratory",
+      "Documents",
+      "Manufacturer",
+      "Output",
+      "265 MW",
+      "Exhaust",
+      "GT generator",
+      "Load",
+      "Winding",
+      "HP steam",
+      "124 bar, 565 °C",
+      "Stack gas",
+      "148 MW",
+      "Vacuum",
+      "0.08 bar",
+      "ST generator",
+      "Bearing",
+      "Vibration",
+      "4.6 mm/s",
+      "Work orders",
+      "for every item",
+      "Diagnostics",
+      "reports and measurements",
+      "Spare parts",
+      "stock and lead times",
+      "Requisitions",
+      "delivery status",
+      "Procedures",
+      "operating",
+      "Logs",
+      "shift",
+      "Oil",
+      "sample analysis",
+      "Water and steam",
+      "chemistry",
+      "Bulletins",
+      "service",
+      "Curves",
+      "performance",
+      "<em>Illustrative values</em>",
+      "Work order done",
+      "81 °C, rising",
+      "63 °C, normal"
+    ],
+    "hint": "Drag to rotate. Scroll to zoom.",
+    "note": "Generic diagram of a combined-cycle unit, not a specific plant.",
+    "aria": "Generic 3D diagram of a combined-cycle unit and the platform",
+    "static": "Generic diagram of a combined-cycle unit and the engineering intelligence platform"
+  }
+}

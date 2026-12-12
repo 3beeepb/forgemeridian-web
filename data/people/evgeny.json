@@ -1,0 +1,172 @@
+{
+  "id": "evgeny",
+  "name": "Evgeny Lyamin",
+  "givenName": "Evgeny",
+  "familyName": "Lyamin",
+  "initials": "EL",
+  "org": "Forge Meridian AI",
+  "email": "engineering@forge-meridian.com",
+  "website": "https://forge-meridian.com",
+  "websiteLabel": "forge-meridian.com",
+  "addressLocality": "Tashkent",
+  "addressCountry": "Uzbekistan",
+  "i18n": {
+    "en": {
+      "name": "Evgeny Lyamin",
+      "role": "Head of Power Engineering & Commissioning",
+      "available": "Project enquiries",
+      "quote": "Power engineering, commissioning, industrial automation",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Let’s discuss the task",
+      "contactIntro": "At Forge Meridian AI he brings the site side: power equipment, commissioning, acceptance and how a solution fits real plant work.",
+      "region": "Central Asia / Europe",
+      "regionSmall": "Working internationally",
+      "hours": "Mon-Fri, Tashkent, UTC+5",
+      "hoursSmall": "Typical response within one business day",
+      "emailDetail": "Best for detailed enquiries",
+      "tags": [
+        {
+          "icon": "bolt",
+          "label": "Power engineering",
+          "accent": true
+        },
+        {
+          "icon": "check",
+          "label": "Commissioning"
+        },
+        {
+          "icon": "gear",
+          "label": "Automation"
+        }
+      ],
+      "bio": "More than 15 years on power and industrial facilities: from commissioning of electrical equipment to putting facilities into operation and handing them over. Commissioning engineer at NIPO (2010-2012): installation, testing, protection checks, start-up. Project manager at Sputnik Group (2012-2024): full cycle from design to handover. Since 2024 at Oxtron Technologies: 1C:ERP implementation and a three-tier support service. Graduate of the electrical engineering faculty of Perm National Research Polytechnic University, Automation and Control.",
+      "highlights": [
+        {
+          "title": "Captive power plant",
+          "meta": "LUKOIL, Sputnik Group",
+          "text": "On-site delivery, control of scope and quality, commissioning. The plant was commissioned."
+        },
+        {
+          "title": "Steam boiler automation",
+          "meta": "LUKOIL-Energoseti, Sputnik Group",
+          "text": "Boiler performance testing and commissioning."
+        },
+        {
+          "title": "Gas turbine power plant equipment",
+          "meta": "UEC-Aviadvigatel, Sputnik Group",
+          "text": "On-site delivery and integration."
+        },
+        {
+          "title": "Buribaevskaya solar power plant, 10 MW",
+          "meta": "Sputnik Group",
+          "text": "On-site coordination of deliveries and installation."
+        }
+      ]
+    },
+    "ru": {
+      "name": "Евгений Лямин",
+      "role": "Руководитель энергетического инжиниринга и пусконаладки",
+      "available": "Контакт по проектам",
+      "quote": "Энергетика, пусконаладка, промышленная автоматизация",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Давайте обсудим задачу",
+      "contactIntro": "В Forge Meridian AI отвечает за объектную сторону: энергетическое оборудование, пусконаладку, приемку и то, как решение встраивается в реальную работу станции.",
+      "region": "Центральная Азия / Европа",
+      "regionSmall": "Международные проекты",
+      "hours": "Пн-Пт, Ташкент, UTC+5",
+      "hoursSmall": "Обычно отвечаем в течение рабочего дня",
+      "emailDetail": "Для подробных запросов",
+      "tags": [
+        {
+          "icon": "bolt",
+          "label": "Энергетика",
+          "accent": true
+        },
+        {
+          "icon": "check",
+          "label": "Пусконаладка"
+        },
+        {
+          "icon": "gear",
+          "label": "Автоматизация"
+        }
+      ],
+      "bio": "Более 15 лет на энергетических и промышленных объектах: от наладки электрооборудования до ввода в эксплуатацию и сдачи объектов. Наладчик в ЗАО «НИПО» (2010-2012): монтаж, испытания, проверка защит, пуск. Руководитель проектов в ГП «Спутник» (2012-2024): полный цикл от проектирования до сдачи. С 2024 года в «Окстрон технологии»: внедрение 1С:ERP и трехуровневой службы поддержки. Выпускник электротехнического факультета ПНИПУ, «Автоматизация и управление».",
+      "highlights": [
+        {
+          "title": "Энергоцентр собственной генерации",
+          "meta": "ЛУКОЙЛ, ГП «Спутник»",
+          "text": "Реализация на площадке, контроль объема и качества, пусконаладка. Энергоцентр введен в эксплуатацию."
+        },
+        {
+          "title": "Автоматизация паровых котлов",
+          "meta": "ЛУКОЙЛ-Энергосети, ГП «Спутник»",
+          "text": "Режимно-наладочные испытания котла и пусконаладка."
+        },
+        {
+          "title": "Оборудование для ГТЭС",
+          "meta": "ОДК-Авиадвигатель, ГП «Спутник»",
+          "text": "Реализация и интеграция на площадке."
+        },
+        {
+          "title": "Бурибаевская СЭС, 10 МВт",
+          "meta": "ГП «Спутник»",
+          "text": "Координация поставок и монтажа на площадке."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Yevgeniy Lyamin",
+      "role": "Energetika injiniringi va ishga tushirish-sozlash rahbari",
+      "available": "Loyihalar boʻyicha aloqa",
+      "quote": "Energetika, ishga tushirish-sozlash, sanoat avtomatlashtirish",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Vazifani muhokama qilaylik",
+      "contactIntro": "Forge Meridian AI da obyekt tomoni uchun masʼul: energetika uskunalari, ishga tushirish-sozlash, qabul qilish va yechimning stansiyaning haqiqiy ishiga qanday kirishi.",
+      "region": "Markaziy Osiyo / Yevropa",
+      "regionSmall": "Xalqaro loyihalar",
+      "hours": "Du-Ju, Toshkent, UTC+5",
+      "hoursSmall": "Odatda bir ish kuni ichida javob beradi",
+      "emailDetail": "Batafsil soʻrovlar uchun",
+      "tags": [
+        {
+          "icon": "bolt",
+          "label": "Energetika",
+          "accent": true
+        },
+        {
+          "icon": "check",
+          "label": "Ishga tushirish-sozlash"
+        },
+        {
+          "icon": "gear",
+          "label": "Avtomatlashtirish"
+        }
+      ],
+      "bio": "Energetika va sanoat obyektlarida 15 yildan ortiq: elektr uskunalarini sozlashdan obyektlarni ekspluatatsiyaga topshirishgacha. “NIPO” YoAJ da sozlovchi (2010-2012): montaj, sinovlar, himoyalarni tekshirish, ishga tushirish. “Sputnik” GP da loyihalar rahbari (2012-2024): loyihalashdan topshirishgacha toʻliq sikl. 2024-yildan “Okstron texnologiyalari” da: 1C:ERP va uch darajali qoʻllab-quvvatlash xizmatini joriy etish. Perm milliy tadqiqot politexnika universitetining elektrotexnika fakulteti bitiruvchisi, “Avtomatlashtirish va boshqaruv”.",
+      "highlights": [
+        {
+          "title": "Xususiy generatsiya energomarkazi",
+          "meta": "LUKOIL, “Sputnik” GP",
+          "text": "Maydonchada amalga oshirish, hajm va sifat nazorati, ishga tushirish-sozlash. Energomarkaz ekspluatatsiyaga topshirildi."
+        },
+        {
+          "title": "Bugʻ qozonlarini avtomatlashtirish",
+          "meta": "LUKOIL-Energoseti, “Sputnik” GP",
+          "text": "Qozonning rejim-sozlash sinovlari va ishga tushirish-sozlash."
+        },
+        {
+          "title": "GTES uchun uskunalar",
+          "meta": "ODK-Aviadvigatel, “Sputnik” GP",
+          "text": "Maydonchada amalga oshirish va integratsiya."
+        },
+        {
+          "title": "Buribay QES, 10 MVt",
+          "meta": "“Sputnik” GP",
+          "text": "Maydonchada yetkazib berish va montajni muvofiqlashtirish."
+        }
+      ]
+    }
+  },
+  "linkedin": ""
+}

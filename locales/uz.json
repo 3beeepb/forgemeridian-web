@@ -1,0 +1,1944 @@
+{
+  "dir": "ltr",
+  "ui": {
+    "teamContacts": "Jamoa kontaktlari",
+    "teamContactsNote": "Ish yuzasidan aloqalar va rahbarlar profillari",
+    "personAbout": "Profil",
+    "personHighlights": "Loyiha tajribasi",
+    "discuss": "Loyihani muhokama qilish",
+    "thermal": "Issiqlik energetikasi",
+    "solar": "Quyosh energetikasi",
+    "gas": "Gaz turbinalari",
+    "industrial": "Sanoat energetikasi",
+    "contactsTitle": "Yuridik manzil",
+    "contactsLead": "{address}",
+    "addressLabel": "Manzil",
+    "openMap": "Google Xaritada ochish",
+    "hideAddress": "Yashirish",
+    "showAddress": "Manzilni koʻrsatish",
+    "mapTitle": "Xarita: {address}",
+    "legal": "Huquqiy",
+    "privacy": "Maxfiylik",
+    "terms": "Shartlar",
+    "security": "Xavfsizlik",
+    "contactLabel": "Bogʻlanish",
+    "contactCard": "Kontakt kartasini ochish",
+    "formName": "Ism",
+    "formEmail": "Ish elektron pochtasi",
+    "formCompany": "Kompaniya",
+    "formArea": "Murojaat turi",
+    "areaGeneral": "Umumiy savol",
+    "sendRequest": "Soʻrov yuborish",
+    "getInTouch": "Bogʻlanish",
+    "home": "Bosh sahifa",
+    "privacyPolicy": "Maxfiylik siyosati",
+    "termsUse": "Foydalanish shartlari",
+    "cookiePolicy": "Cookie siyosati",
+    "print": "Chop etish",
+    "savePdf": "PDF saqlash",
+    "bookDemo": "Loyihani muhokama qilish",
+    "peopleContact": "Jamoa / Aloqa",
+    "call": "Qoʻngʻiroq",
+    "callSmall": "Bevosita gaplashamiz",
+    "message": "Xabar",
+    "messageSmall": "Qisqa savol?",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "linkedin": "LinkedIn",
+    "email": "Elektron pochta",
+    "emailSmall": "Loyiha tafsilotlarini yuboring",
+    "saveContact": "Kontaktni saqlash",
+    "saveSmall": "Kontaktlarga qoʻshish",
+    "responsibilities": "Masʼuliyat yoʻnalishlari",
+    "contactDetails": "Aloqa maʼlumotlari",
+    "companyWebsite": "Kompaniya sayti",
+    "scanSave": "Kontaktni saqlash uchun skanerlang",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "close": "Yopish",
+    "navAria": "Asosiy menyu",
+    "langAria": "Til",
+    "legalNavAria": "Huquqiy hujjatlar",
+    "selectDoc": "Hujjat",
+    "copyright": "© {year} {site}",
+    "qrAlt": "{name} kontaktini saqlash uchun QR-kod",
+    "personalData": "Shaxsiy maʼlumotlar",
+    "legalSectionTitle": "Yuridik maʼlumotlar",
+    "legalRegDateLabel": "Roʻyxatdan oʻtgan sana",
+    "legalIssuerLabel": "Bergan organ",
+    "navSolutions": "Yechimlar",
+    "navIndustries": "Tarmoqlar",
+    "navTechnology": "Texnologiyalar",
+    "navApproach": "Qanday ishlaymiz",
+    "navExperience": "Tajriba",
+    "navCompany": "Kompaniya",
+    "navCareers": "Karyera",
+    "navSecurity": "Xavfsizlik",
+    "navContact": "Aloqa",
+    "cardTagline": "Energetika uchun muhandislik sunʼiy intellekti va dasturiy taʼminot",
+    "companyLead": "Forge Meridian AI jamoasi.",
+    "teamKicker": "Forge Meridian AI jamoasi",
+    "teamTitle": "Kompaniya",
+    "teamLead": "Forge Meridian AI - elektr stansiyalari va sanoat obyektlari uchun sanoat dasturiy taʼminoti va muhandislik sunʼiy intellektini yaratuvchi Toshkent kompaniyasi.",
+    "eyebrow": "Sanoat dasturiy taʼminoti va muhandislik sunʼiy intellekti",
+    "heroLine1": "Muhandislik sunʼiy intellekti va dasturiy taʼminot",
+    "heroLine2": "energetika uchun",
+    "heroLead": "Stansiya samaradorligi, uskunalar ishonchliligi va muhandislik qarorlari uchun sanoat dasturiy taʼminotini yaratamiz. Maʼlumotlar obyektda qoladi. Qarorni muhandis qabul qiladi.",
+    "seeHow": "Qanday ishlaymiz",
+    "value1": "Maʼlumotlar stansiya ichida qoladi",
+    "value2": "Qarorni muhandis qabul qiladi",
+    "value3": "Natija stansiya maʼlumotlarida tekshiriladi",
+    "liveOperation": "Muhandislik sharhi",
+    "generation": "Blok quvvati",
+    "efficiency": "Netto FIK",
+    "forecast": "Kutilgan va haqiqiy",
+    "vsPlan": "24 soat uchun",
+    "gridLoad": "Kutilgan va haqiqiy quvvat, 24 soat",
+    "equipment": "Uskunalar holati",
+    "incident": "Ochiq holat",
+    "incidentTitle": "Podshipnik harorati oshishi, B taʼminot nasosi",
+    "incidentTime": "06:40",
+    "opsLabel": "Shartli raqamlar bilan muhandislik sharhi",
+    "chartLabel": "Blokning 24 soatlik kutilgan va haqiqiy quvvati",
+    "footerText": "Energetika va sanoat uchun muhandislik sunʼiy intellekti va dasturiy taʼminot.",
+    "formTitle": "Stansiya yoki vazifa haqida yozing",
+    "formLead": "Obyekt va vazifani tavsiflang. Bir ish kuni ichida javob beramiz va birinchi uchrashuvni taklif qilamiz.",
+    "formMessage": "Qaysi stansiya, jarayon yoki muhandislik vazifasini muhokama qilamiz?",
+    "formConsent": "“FORGE MERIDIAN AI” MChJ (Oʻzbekiston, STIR 313532439) soʻrovimga javob berish va muloqotni davom ettirish uchun ismim, ish e-pochtam, kompaniya nomi, soʻrov turi va xabarimni qayta ishlaydi hamda ularni Rossiya Federatsiyasidagi REG.RU serverlarida oxirgi xabarimdan boshlab 24 oy saqlaydi. Maxfiylik siyosati bilan tanishdim.",
+    "consentBefore": "“FORGE MERIDIAN AI” MChJ (Oʻzbekiston, STIR 313532439) soʻrovimga javob berish va muloqotni davom ettirish uchun ismim, ish e-pochtam, kompaniya nomi, soʻrov turi va xabarimni qayta ishlaydi hamda ularni Rossiya Federatsiyasidagi REG.RU serverlarida oxirgi xabarimdan boshlab 24 oy saqlaydi. Quyidagi hujjat bilan tanishdim:",
+    "legalEntity": "STIR 313 532 439, roʻyxatdan oʻtish raqami 3435582",
+    "legalAddress": "Toshkent shahri, Mirobod tumani, Afrosiyob koʻchasi, 12/1, 119",
+    "legalName": "“FORGE MERIDIAN AI” MChJ, Oʻzbekiston",
+    "legalNameFull": "“FORGE MERIDIAN AI” MASʼULIYATI CHEKLANGAN JAMIYAT",
+    "autoreplySubject": "Forge Meridian AI: soʻrov qabul qilindi",
+    "autoreplyBody": "Forge Meridian AI ga murojaat qilganingiz uchun rahmat. Soʻrovingiz qabul qilindi, bir ish kuni ichida javob beramiz.\n\nForma maʼlumotlarini qanday qayta ishlashimiz: {privacy_url}\n\nForge Meridian AI",
+    "areaSoftware": "Dasturiy taʼminot ishlab chiqish",
+    "teamTitleShort": "Jamoa",
+    "teamOpen": "Profilni ochish",
+    "teamNote": "Kontaktlar faqat ish yozishmalari uchun ishlatiladi."
+  },
+  "demo": {
+    "live": "Hozir",
+    "h24": "24 soat",
+    "d7": "7 kun",
+    "incidentCount": "1",
+    "plant": "2-blok",
+    "gen": "412,6 MVt",
+    "genDelta": "yuklama 86%",
+    "eff": "57,9%",
+    "effDelta": "↓ meʼyordan 0,2 p.p.",
+    "forecastValue": "-1,8 MVt",
+    "equip1": "Gaz turbinasi",
+    "equip2": "Utilizator qozon",
+    "equip3": "B taʼminot nasosi",
+    "equip4": "Bugʻ turbinasi",
+    "incidentLevel": "P2"
+  },
+  "toasts": {
+    "emailOpened": "Xat qoralamasi ochildi",
+    "formSent": "Soʻrov yuborildi. Bir ish kuni ichida javob beramiz.",
+    "formErrorName": "Ismingizni kiriting",
+    "formErrorEmail": "Ish pochtingizni kiriting",
+    "formErrorCompany": "Kompaniya nomini kiriting",
+    "formErrorMessage": "Vazifani yozing",
+    "formErrorRate": "Soʻrovlar juda koʻp. Keyinroq urinib koʻring.",
+    "formErrorSend": "Soʻrov yuborilmadi. Pochta orqali yozing.",
+    "pdf": "Chop etish oynasida «PDF sifatida saqlash»ni tanlang",
+    "contactSaved": "Kontakt fayli yuklab olindi",
+    "incident": "Hodisa tafsilotlari ochildi",
+    "mailSubject": "Forge Meridian AI soʻrovi: {company}",
+    "formErrorConsent": "Maxfiylik siyosati bilan tanishganingizni tasdiqlang",
+    "formErrorExpired": "Forma juda uzoq ochiq turdi. Sahifani yangilang va soʻrovni qayta yuboring."
+  },
+  "error": {
+    "kicker": "Sahifa topilmadi",
+    "title": "Bunday sahifa yoʻq",
+    "text": "Havola eskirgan yoki manzil xato kiritilgan. Forge Meridian AI bosh sahifasiga qayting.",
+    "home": "Bosh sahifa",
+    "contact": "Aloqa"
+  },
+  "legal": {
+    "updated": "Yangilangan 2026-yil 11-dekabr",
+    "docs": {
+      "privacy": {
+        "title": "Maxfiylik siyosati",
+        "intro": "Ushbu siyosat bu veb-saytda shaxsiy maʼlumotlarni kim qayta ishlashini, nima yigʻilishini, qayerda saqlanishini va sizda qanday huquqlar borligini tushuntiradi. U Oʻzbekiston Respublikasining 2019-yil 2-iyuldagi “Shaxsga doir maʼlumotlar toʻgʻrisida”gi ZRU-547-son Qonuniga (oʻzgartirishlari bilan) muvofiq yozilgan. Hujjat bir necha tilda mavjud. Oʻzbekiston Respublikasi qonunchiligining majburiy talablari har qanday holatda qoʻllaniladi.",
+        "sections": [
+          {
+            "title": "Maʼlumotlaringizni kim qayta ishlaydi",
+            "body": "Ushbu veb-sayt orqali yigʻiladigan shaxsiy maʼlumotlar bazasining egasi va operatori - “FORGE MERIDIAN AI” MASʼULIYATI CHEKLANGAN JAMIYAT (“FORGE MERIDIAN AI” MChJ), Oʻzbekiston Respublikasida roʻyxatdan oʻtgan masʼuliyati cheklangan jamiyat, davlat roʻyxatidan oʻtkazish raqami 3435582, soliq toʻlovchining identifikatsiya raqami (STIR) 313532439, roʻyxatdan oʻtgan manzil: Oʻzbekiston Respublikasi, Toshkent shahri, Mirobod tumani, Afrosiyob koʻchasi, 12/1-uy, 119. Biz {site} nomi ostida faoliyat yuritamiz. Ushbu siyosat boʻyicha savollar va maʼlumotlaringizga oid soʻrovlar hello@forge-meridian.com manziliga yuboriladi."
+          },
+          {
+            "title": "Biz nima yigʻamiz",
+            "body": "Soʻrov shaklidan: ismingiz, ish e-pochtangiz, kompaniya nomi, siz tanlagan soʻrov toifasi va xabaringiz matni. Saytdan foydalanishingizdan: siz tanlagan til, u forge-lang nomli cookieʼda oʻn ikki oy saqlanadi, hamda standart server jurnali maʼlumotlari: IP-manzil, soʻrov vaqti, soʻralgan sahifa va brauzer identifikatori. Biz shaxsni tasdiqlovchi hujjatlarni, toʻlov rekvizitlarini, biometrik va genetik maʼlumotlarni soʻramaymiz, saytda ular uchun maydonlar ham yoʻq. Sayt biznes foydalanuvchilari uchun moʻljallangan va bolalarga qaratilmagan."
+          },
+          {
+            "title": "Nima uchun yigʻamiz",
+            "body": "Soʻrovingizga javob berish va undan kelib chiqadigan keyingi muloqotni olib borish uchun. Ishbilarmonlik yozishmalari yozuvini saqlash uchun, keyingi muhokama xotiradan emas, faktlardan boshlanishi uchun, hamda soʻrov bilan bogʻliq qonuniy manfaatlarimizni himoya qilish uchun. Sayt ishlashi va suiisteʼmoldan himoyalanishi uchun. Qonun operator sifatida bizga yuklagan majburiyatlarni bajarish uchun. Biz maʼlumotlaringizni reklama uchun ishlatmaymiz va sotmaymiz."
+          },
+          {
+            "title": "Qanday asosda qayta ishlaymiz",
+            "body": "Soʻrov shaklidagi maʼlumotlarni sizning soʻrovingizga javob berish va mumkin boʻlgan shartnomadan oldin siz soʻragan qadamlarni qoʻyish uchun, shuningdek ishbilarmonlik soʻrovlarini koʻrib chiqishdagi qonuniy manfaatimiz asosida, sizning huquqlaringiz buzilmagan holda qayta ishlaymiz. Yuborishdan oldin siz ushbu siyosat bilan tanishganingizni tasdiqlaysiz; bu tasdiqsiz shakl yuborilmaydi. Server jurnallari saytning xavfsizligi, ishlashi va suiisteʼmolning oldini olishdagi qonuniy manfaatimiz asosida, sizning huquqlaringiz buzilmagan holda qayta ishlanadi. Agar boshqa qayta ishlash uchun, masalan axborot xabarnomasi uchun, roziligingiz kerak boʻlsa, biz uni alohida soʻraymiz. Agar soʻrovingizni saqlashimizni istamasangiz, hello@forge-meridian.com manziliga yozing, biz uni yoʻq qilamiz, qonun saqlashni talab qilmasa."
+          },
+          {
+            "title": "Yana kim koʻradi",
+            "body": "REG.RU sayt foydalanadigan xosting va pochta infratuzilmasini taqdim etadi: shaklni qabul qiladigan server va xabarni qabul qiladigan pochta qutisi. Kompaniya ichida faqat soʻrovlar bilan ishlaydigan xodimlarda ruxsat bor. Maʼlumotlaringizni boshqa hech kimga bermaymiz, qonun talab qiladigan hollar bundan mustasno."
+          },
+          {
+            "title": "Maʼlumotlaringiz qayerda saqlanadi",
+            "body": "Server va pochta qutisini Rossiya Federatsiyasida REG.RU boshqaradi, shuning uchun maʼlumotlaringiz Oʻzbekistondan tashqarida qayta ishlanadi. Bunga yoʻl qoʻyiladi: “Shaxsga doir maʼlumotlar toʻgʻrisida”gi Qonunning ZRU-1125-son Qonun tahriridagi 27-1-moddasi uning ikkinchi qismida sanab oʻtilgan toifalardan boshqa shaxsiy maʼlumotlarni, belgilangan shartlardan biri bajarilganda, chet elda saqlash va qayta ishlashga ruxsat beradi. Bu yerda tayanilgan shart - Rossiya Federatsiyasining Oʻzbekiston Respublikasi Vazirlar Mahkamasining 2026-yil 29-iyuldagi 415-son qarori bilan tasdiqlangan Shaxsga doir maʼlumotlarning yetarli himoyasini taʼminlovchi chet davlatlar roʻyxatiga kiritilganligi. Oʻzbekistonda majburiy saqlanishi lozim boʻlgan toifalar, yaʼni biometrik maʼlumotlar, genetik maʼlumotlar va aloqa abonentlari maʼlumotlari, bu sayt tomonidan yigʻilmaydi."
+          },
+          {
+            "title": "Qancha vaqt saqlaymiz",
+            "body": "Soʻrovlar oxirgi xabaringizdan boshlab 24 oy saqlanadi - bu muddat ichida ishbilarmonlik soʻrovi odatda keyingi muloqotga yoki shartnomaga olib keladi - soʻngra yoʻq qilinadi, agar soʻrov shartnomaga olib kelmagan boʻlsa; olib kelgan boʻlsa, shartnoma yozuvi buxgalteriya va soliq qonunchiligi belgilagan muddat davomida saqlanadi. Server jurnallari 90 kun saqlanadi. Til cookieʼsi oʻrnatilganidan keyin oʻn ikki oyda muddati tugaydi va uni brauzerdan istalgan vaqtda oʻchirish mumkin."
+          },
+          {
+            "title": "Sizning huquqlaringiz",
+            "body": "Siz shaxsiy maʼlumotlaringiz qayta ishlanayotgani yoki yoʻqligini bilish va uning qayta ishlanishi haqida qonunda nazarda tutilgan maʼlumotni olish huquqiga egasiz. Notoʻgʻri maʼlumotlarni tuzatishni talab qilishingiz mumkin, qayta ishlash roziligingizga asoslangan hollarda esa bu rozilikni qaytarib olishingiz mumkin. Qonunda nazarda tutilgan hollarda qayta ishlashni vaqtincha toʻxtatishni yoki maʼlumotlarni yoʻq qilishni talab qilishingiz mumkin. Biz siz haqingizda faqat avtomatlashtirilgan qayta ishlash asosida qaror qabul qilmaymiz."
+          },
+          {
+            "title": "Soʻrovni qanday yuborish kerak",
+            "body": "hello@forge-meridian.com manziliga shaklda koʻrsatgan manzilingizdan yoki boshqa manzildan, lekin yozuvingizni topishimiz uchun yetarli tafsilotlar bilan yozing. Soʻrov boʻyicha harakat qilishdan oldin maʼlumotlar sizga tegishli ekanini tasdiqlashingizni soʻrashimiz mumkin. Biz qabul qilganimizni tasdiqlaymiz va 5 ish kuni ichida, har qanday holatda qonun belgilagan muddatlarda yozma javob berishga intilamiz. Agar soʻrovni bajara olmasak, qaysi qismini bajara olmasligimizni va qanday huquqiy asosda ekanini yozma bildiramiz."
+          },
+          {
+            "title": "Qanday himoya qilamiz",
+            "body": "Biz shaxsiy maʼlumotlarni ruxsatsiz kirish, yoʻqotish, oʻzgartirish va oshkor qilishdan himoya qilish uchun tashkiliy va texnik choralar koʻramiz. Soʻrovlarga kirish ular bilan ishlaydigan xodimlar bilan cheklangan, saytga ulanish shifrlangan, shakl avtomatik yuborishdan himoyalangan. Agar buzilish maʼlumotlaringizga taʼsir qilsa, biz sizni va vakolatli davlat organini qonun talab qilganidek xabardor qilamiz."
+          },
+          {
+            "title": "Agar qoniqmagan boʻlsangiz",
+            "body": "Avval bizga hello@forge-meridian.com manziliga yozing. Agar javobimiz sizni qoniqtirmasa, Oʻzbekiston Respublikasining shaxsiy maʼlumotlarni himoya qilish boʻyicha vakolatli davlat organiga shikoyat qilishingiz yoki sudga murojaat qilishingiz mumkin. Ushbu siyosatda bu huquqni cheklaydigan hech narsa yoʻq."
+          },
+          {
+            "title": "Siyosatdagi oʻzgarishlar",
+            "body": "Biz shaxsiy maʼlumotlarni qayta ishlashimiz yoki amaldagi qonunchilik oʻzgarganda ushbu siyosatni yangilaymiz. Amaldagi tahrir sanasi sahifaning yuqorisida koʻrsatiladi. Agar oʻzgarish siz bergan maʼlumotlardan foydalanishimizga taʼsir qilsa, biz bu haqda siyosatda aytamiz va qonun talab qilgan hollarda roziligingizni qaytadan soʻraymiz."
+          }
+        ]
+      },
+      "personal-data": {
+        "title": "Shaxsiy maʼlumotlar",
+        "intro": "Ushbu bildirishnoma Forge Meridian AI Oʻzbekiston Respublikasi qonunchiligiga muvofiq shaxsiy maʼlumotlarni qanday qayta ishlashini tuzilgan shaklda bayon qiladi. Maxfiylik siyosati oʻsha qayta ishlashni soddaroq tilda tushuntiradi. Hujjat bir necha tilda mavjud. Oʻzbekiston Respublikasi qonunchiligining majburiy talablari har qanday holatda qoʻllaniladi.",
+        "sections": [
+          {
+            "title": "Maʼlumotlar bazasining egasi va operatori",
+            "body": "“FORGE MERIDIAN AI” MASʼULIYATI CHEKLANGAN JAMIYAT (“FORGE MERIDIAN AI” MChJ), masʼuliyati cheklangan jamiyat, davlat roʻyxatidan oʻtkazish raqami 3435582, soliq toʻlovchining identifikatsiya raqami (STIR) 313532439, roʻyxatdan oʻtgan manzil: Oʻzbekiston Respublikasi, Toshkent shahri, Mirobod tumani, Afrosiyob koʻchasi, 12/1-uy, 119. Shaxsiy maʼlumotlar masalalari boʻyicha aloqa: hello@forge-meridian.com."
+          },
+          {
+            "title": "Maʼlumotlar subyektlari va maʼlumotlar toifalari",
+            "body": "Maʼlumotlar subyektlari: soʻrov shaklini yuborgan tashrifchilar va soʻrovlari server jurnaliga tushgan tashrifchilar. Maʼlumotlar toifalari: ism, ish e-pochtasi, kompaniya nomi, soʻrov toifasi, xabar matni, tanlangan interfeys tili, IP-manzil va soʻrovning texnik maʼlumotlari. Alohida toifalar, biometrik va genetik maʼlumotlar yigʻilmaydi."
+          },
+          {
+            "title": "Maqsadlar va huquqiy asoslar",
+            "body": "Soʻrovlarga javob berish, keyingi muloqotni olib borish, ishbilarmonlik yozishmalari yozuvini saqlash va operatorning soʻrov bilan bogʻliq qonuniy manfaatlarini himoya qilish: mumkin boʻlgan shartnomadan oldin subyekt soʻrovi boʻyicha qayta ishlash hamda operatorning ishbilarmonlik soʻrovlarini koʻrib chiqishdagi qonuniy manfaati, subyekt huquqlari buzilmagan holda. Veb-saytning ishlashi va xavfsizligini taʼminlash (server jurnallari): operatorning qonuniy manfaati, subyekt huquqlari buzilmagan holda. Qonun operatorga yuklagan majburiyatlarni bajarish."
+          },
+          {
+            "title": "Transchegaraviy uzatish",
+            "body": "Ushbu veb-sayt orqali yigʻilgan shaxsiy maʼlumotlar Rossiya Federatsiyasida joylashgan REG.RU provayderi infratuzilmasida qayta ishlanadi. Asos - bu davlatning Oʻzbekiston Respublikasi Vazirlar Mahkamasining 2026-yil 29-iyuldagi 415-son qarori bilan tasdiqlangan, “Shaxsga doir maʼlumotlar toʻgʻrisida”gi Qonunning 27-1-moddasi toʻrtinchi qismiga muvofiq qabul qilingan Shaxsga doir maʼlumotlarning yetarli himoyasini taʼminlovchi chet davlatlar roʻyxatiga kiritilganligi. Operator sizib chiqishga qarshi choralar koʻradi va transchegaraviy uzatish chogʻida sizib chiqish yuz berganda ushbu qaror belgilagan majburiyatlarni bajaradi."
+          },
+          {
+            "title": "Saqlash muddatlari va yoʻq qilish",
+            "body": "Soʻrovlar: oxirgi xabardan boshlab 24 oy, soʻngra yoʻq qilish. Shartnoma tarkibiga kirgan yozuvlar: buxgalteriya va soliq qonunchiligi belgilagan muddat davomida. Server jurnallari: 90 kun. Xosting provayderidagi zaxira nusxalari uning muntazam zaxiralash siklida qayta yoziladi."
+          },
+          {
+            "title": "Maʼlumotlar subyektining huquqlari",
+            "body": "Shaxsiy maʼlumotlar qayta ishlanayotgani yoki yoʻqligini bilish va uning qayta ishlanishi haqida qonunda nazarda tutilgan maʼlumotni olish huquqi; notoʻgʻri maʼlumotlarni tuzatishni talab qilish huquqi; qayta ishlash rozilikka asoslangan hollarda rozilikni qaytarib olish huquqi; qonunda nazarda tutilgan hollarda qayta ishlashni vaqtincha toʻxtatishni yoki maʼlumotlarni yoʻq qilishni talab qilish huquqi; vakolatli davlat organiga yoki sudga murojaat qilish huquqi. Soʻrovlar hello@forge-meridian.com manziliga yuboriladi. Biz 5 ish kuni ichida va har qanday holatda qonun belgilagan muddatlarda javob berishga intilamiz."
+          },
+          {
+            "title": "Xavfsizlik choralari",
+            "body": "Ruxsatsiz kirish, yoʻqotish, oʻzgartirish va oshkor qilishga qarshi tashkiliy va texnik choralar, jumladan: soʻrov maʼlumotlariga kirish ular bilan ishlaydigan xodimlar bilan cheklanishi, saytga shifrlangan ulanish, shaklning avtomatik yuborishdan himoyalanishi, hamda buzilish yuz berganda maʼlumotlar subyekti va vakolatli davlat organini qonun talab qilganidek xabardor qilish."
+          }
+        ]
+      },
+      "terms": {
+        "title": "Foydalanish shartlari",
+        "intro": "Ushbu shartlar {site} veb-saytidan foydalanishni tartibga soladi. Saytdan foydalanib, siz ularni qabul qilasiz. Agar qabul qilmasangiz, saytdan foydalanmang. Hujjat bir necha tilda mavjud. Oʻzbekiston Respublikasi qonunchiligining majburiy talablari har qanday holatda qoʻllaniladi.",
+        "sections": [
+          {
+            "title": "Saytni kim boshqaradi",
+            "body": "Saytni “FORGE MERIDIAN AI” MASʼULIYATI CHEKLANGAN JAMIYAT (“FORGE MERIDIAN AI” MChJ), Oʻzbekiston Respublikasida roʻyxatdan oʻtgan masʼuliyati cheklangan jamiyat boshqaradi, davlat roʻyxatidan oʻtkazish raqami 3435582, soliq toʻlovchining identifikatsiya raqami (STIR) 313532439, roʻyxatdan oʻtgan manzil: Oʻzbekiston Respublikasi, Toshkent shahri, Mirobod tumani, Afrosiyob koʻchasi, 12/1-uy, 119. Ushbu shartlar boʻyicha savollar hello@forge-meridian.com manziliga yuboriladi."
+          },
+          {
+            "title": "Sayt nima uchun",
+            "body": "Sayt bizning xizmatlarimizni tavsiflaydi va biz bilan bogʻlanish imkonini beradi. Bu axborot va suhbatga taklif. Undagi hech narsa ommaviy oferta, narx taklifi yoki maʼlum bir natijani yetkazib berish majburiyati emas."
+          },
+          {
+            "title": "Maqbul foydalanish",
+            "body": "Saytdan qonuniy foydalaning. Uning ommaviy boʻlmagan qismlariga kirishga, ishini buzishga, unga yuk tushiradigan tezlikda maʼlumotlarni avtomatik yigʻishga yoki ortidagi tizimlarni teskari muhandislik qilishga urinmang. Boshqa shaxslarning shaxsiy maʼlumotlarini ularning roziligisiz yoki boshqa qonuniy asossiz shakl orqali yubormang."
+          },
+          {
+            "title": "Aniqlik va mavjudlik",
+            "body": "Biz kontentni dolzarb tutamiz va xatolarni topganimizda tuzatamiz, lekin siz oʻqiyotgan paytda har bir bayonot toʻliq yoki dolzarb ekanini kafolatlamaymiz. Saytdagi texnik tavsiflar, integratsiyalar roʻyxati va loyiha muddatlari taxminiy boʻlib, aniq obyekt uchun faqat tekshiruvdan soʻng tasdiqlanadi. Namoyish ekranlarida sintetik maʼlumotlar ishlatiladi. Saytdagi misollar, sunʼiy intellekt natijalari va texnik materiallar hech bir obyekt uchun muhandislik xulosasi yoki maʼqullovi, ekspluatatsiya yoʻriqnomasi yoxud xavfsizlik boʻyicha tavsiya emas. Biz saytning istalgan qismini oʻzgartirishimiz, toʻxtatib turishimiz yoki olib tashlashimiz mumkin."
+          },
+          {
+            "title": "Loyihalar boʻyicha materiallar",
+            "body": "Saytdagi loyiha tavsiflari mutaxassislarimizning professional tajribasi, jumladan Forge Meridian AI tashkil etilgunga qadar bajarilgan ishlar haqida hikoya qiladi. Har bir tavsifda loyihani bajargan tashkilot va mutaxassislarimizning roli koʻrsatilgan. Bitta loyiha tavsifi oʻquvchiga boshqa joyda ham xuddi shunday natijani kutish huquqini bermaydi."
+          },
+          {
+            "title": "Intellektual mulk",
+            "body": "Sayt, uning matnlari, dizayni, grafikasi va tovar belgilari, jumladan Forge Meridian AI nomi va logotipi Forge Meridian AI ga tegishli yoki biz tomonidan zarur huquqlar asosida foydalaniladi. Boshqa tashkilotlarning nomlari faqat loyiha qayerda bajarilganini koʻrsatish uchun keltiriladi. Mazmundan manbaga havola bilan iqtibos keltirishingiz mumkin. Mazmunni oʻz nomingizdan eʼlon qilish va belgilarimizdan oʻz materiallaringizda foydalanish faqat yozma ruxsatimiz bilan amalga oshiriladi."
+          },
+          {
+            "title": "Uchinchi tomon xizmatlari va havolalar",
+            "body": "Sayt biz nazorat qilmaydigan tashqi resurslarga havola qilishi mumkin. Biz ularning mazmuni va maʼlumotlaringiz bilan ishlashi uchun javob bermaymiz. Bunday havolalarga oʻz xohishingiz bilan oʻting."
+          },
+          {
+            "title": "Javobgarlik",
+            "body": "Biz saytda eʼlon qilingan axborot asosida qabul qilgan qarorlaringiz uchun, shuningdek uning mavjud boʻlmaganidan kelib chiqqan zararlar uchun javobgar emasmiz. Ushbu shartlarda Oʻzbekiston Respublikasi qonunchiligiga koʻra istisno qilib boʻlmaydigan javobgarlikni istisno qiladigan hech narsa yoʻq."
+          },
+          {
+            "title": "Qoʻllaniladigan huquq va nizolar",
+            "body": "Ushbu shartlar Oʻzbekiston Respublikasi qonunchiligi bilan tartibga solinadi. Nizolar avval muzokaralar yoʻli bilan, bu natija bermasa, amaldagi protsessual qoidalarga muvofiq Oʻzbekiston Respublikasining vakolatli sudi tomonidan hal etiladi."
+          },
+          {
+            "title": "Oʻzgarishlar",
+            "body": "Biz ushbu shartlarni oʻzgartirishimiz mumkin. Amaldagi tahrir sanasi sahifaning yuqorisida koʻrsatiladi, yangi tahrir esa saytda eʼlon qilingan sanadan amal qiladi."
+          }
+        ]
+      },
+      "cookies": {
+        "title": "Cookie siyosati",
+        "intro": "Ushbu siyosat bu sayt brauzeringizda nimani saqlashini, nega va qanday oʻchirishni sanab oʻtadi. Roʻyxatni umumiy emas, aniq tutamiz, toki siz uni brauzeringizda haqiqatan bor narsalar bilan solishtira olasiz. Hujjat bir necha tilda mavjud. Oʻzbekiston Respublikasi qonunchiligining majburiy talablari har qanday holatda qoʻllaniladi.",
+        "sections": [
+          {
+            "title": "Biz nimani saqlaymiz",
+            "body": "Bitta cookie: forge-lang. U siz tanlagan interfeys tilini yozib qoʻyadi, shunda sayt keyingi safar oʻsha tilda ochiladi. U oʻrnatilganidan keyin oʻn ikki oyda muddati tugaydi, Secure va SameSite=Lax belgilari bilan keladi va til kodidan boshqa hech narsa saqlamaydi."
+          },
+          {
+            "title": "Nega u zarur",
+            "body": "Usiz sayt tashriflar orasida tilingizni eslab qola olmaydi va har safar sukut boʻyicha tilda ochilaveradi. U faqat siz tilni tanlaganingizdan keyin oʻrnatiladi. U sizni tanib olish, saytlar boʻylab kuzatish yoki profil tuzish uchun ishlatilmaydi."
+          },
+          {
+            "title": "Analitika",
+            "body": "Bu sayt analitika, teg menejerlari va uchinchi tomonning hech qanday oʻlchov vositalaridan foydalanmaydi. Agar bu oʻzgarsa, ular ishga tushishidan oldin ushbu sahifa yangilanadi."
+          },
+          {
+            "title": "Biz nima qilmaymiz",
+            "body": "Biz reklama cookieʼlaridan, saytlararo kuzatuvchilardan, brauzer izini olishdan va ijtimoiy tarmoq piksellaridan foydalanmaymiz. Koʻrish maʼlumotlarini sotmaymiz va uchinchi tomonlarga ularning maqsadlari uchun bermaymiz. Cookie boʻyicha rozilik oynasi yoʻq, chunki yagona cookie - bu til cookieʼsi, va u siz tilni tanlaganingizda oʻrnatiladi."
+          },
+          {
+            "title": "Server jurnallari",
+            "body": "Cookieʼlardan alohida, serverimiz IP-manzil, vaqt, soʻralgan sahifa va brauzer identifikatorini oʻz ichiga olgan standart soʻrov jurnallarini yuritadi. Bular cookie emas va ularni brauzerdan oʻchirib boʻlmaydi. Ular Maxfiylik siyosatida qamrab olingan."
+          },
+          {
+            "title": "Qanday oʻchirish yoki bloklash",
+            "body": "Har qanday brauzer bitta sayt uchun cookieʼlarni oʻchirishi va yangilarini bloklashi mumkin, odatda maxfiylik yoki sayt sozlamalarida. Til cookieʼsini bloklash saytni buzmaydi: u shunchaki har safar sukut boʻyicha tilda ochiladi."
+          },
+          {
+            "title": "Oʻzgarishlar",
+            "body": "Agar brauzer xotirasiga biror narsa qoʻshsak, bu sahifa qoʻshimcha ishga tushishidan oldin oʻzgaradi, va sahifaning yuqorisidagi sana u bilan birga oʻzgaradi."
+          }
+        ]
+      }
+    }
+  },
+  "meta": {
+    "homeTitle": "Forge Meridian AI | Energetika uchun muhandislik sunʼiy intellekti va dasturiy taʼminot",
+    "homeDescription": "Forge Meridian AI elektr stansiyalari uchun sanoat dasturiy taʼminoti va muhandislik sunʼiy intellektini ishlab chiqadi: stansiya samaradorligi, uskunalar ishonchliligi, taʼmirlashga tayyorgarlik va muhandislik qarorlari. Toshkent, Oʻzbekiston."
+  },
+  "demoDisclaimer": {
+    "eyebrow": "Tasvir",
+    "text": "Xayoliy blokning shartli maʼlumotlari. Interfeys turini koʻrsatish uchun berilgan."
+  },
+  "home": {
+    "industriesAria": "Tarmoqlar",
+    "ind1": "Issiqlik energetikasi va BGQ",
+    "ind1Text": "Gaz turbinalari, bugʻ-gaz va bugʻ-kuch bloklari: quvvat, solishtirma sarf, ishonchlilik, taʼmirlash.",
+    "ind2": "Quyosh, shamol va akkumulyatorlar",
+    "ind2Text": "Kutilganga nisbatan ishlab chiqarish, uskunalar tayyorligi, dala ishlari, batareyalar holati.",
+    "ind3": "Sanoat energetikasi",
+    "ind3Text": "Xususiy generatsiya, qozonxonalar, siqilgan havo, suv va texnologik tizimlar.",
+    "lossKicker": "Stansiya qayerda yoʻqotadi",
+    "lossTitle": "Bir yil davomida yigʻiladigan kichik yoʻqotishlar",
+    "lossLead": "Aksariyat stansiyalarda boshqaruv tizimi, maʼlumotlar arxivi va texnik xizmat tizimi allaqachon bor. Yoʻqotishlar ular orasida yuzaga keladi: kechikkan tahlilda, takroriy ishlarda va maʼlumotlarni qoʻlda uzatishda.",
+    "loss": [
+      [
+        "Yoʻqotilgan ishlab chiqarish",
+        "Kutilgan quvvatdan ogʻishlar kech payqaladi va har bir hodisa alohida, qoʻlda tahlil qilinadi."
+      ],
+      [
+        "Yoqilgʻi va solishtirma sarf",
+        "Solishtirma sarfning foizning oʻndan bir qismiga siljishi stansiya miqyosida katta yoqilgʻi xarajatiga aylanadi."
+      ],
+      [
+        "Takroriy nosozliklar",
+        "Bir xil uskuna qayta-qayta ishga qaytadi, chunki sabab tasdiqlanmay qolgan."
+      ],
+      [
+        "Taʼmirlashga tayyorgarlik",
+        "Yetkazib berish muddati uzoq ehtiyot qismlar navbatdagi taʼmirlash oynasi uchun juda kech buyurtma qilinadi."
+      ],
+      [
+        "Qoʻlda hisobot",
+        "Smena va sutkalik hisobotlar boshqaruv tizimidan jadvallarga qoʻlda koʻchiriladi."
+      ],
+      [
+        "Tarqoq bilimlar",
+        "Qoʻllanmalar, ishlab chiqaruvchi tavsiyalari va oʻtgan tekshiruvlar papkalar va pochtada yotadi."
+      ]
+    ],
+    "lossCta": "Yechimlarimiz",
+    "chainKicker": "Yondashuvimiz",
+    "chainTitle": "Signaldan tekshirilgan natijagacha",
+    "chainLead": "Stansiya allaqachon oʻlchaydigan va yozib boradigan maʼlumotlarni bogʻlaymiz va har bir signalni bajarilgan ishgacha va maʼlumotlarda tekshirilgan natijagacha olib boramiz.",
+    "chain": [
+      [
+        "Signal",
+        "Trenddagi ogʻish, signalizatsiya, ishlab chiqaruvchi tavsiyasi yoki muhandis soʻrovi."
+      ],
+      [
+        "Kontekst",
+        "Texnologik maʼlumotlar, ishlar tarixi, hujjatlar va ish rejimi bitta vaqt shkalasida."
+      ],
+      [
+        "Tahlil",
+        "Sabab gipotezalari, ularning foydasiga va qarshi dalillar, tekshiriladigan usullar bilan hisob-kitob."
+      ],
+      [
+        "Qaror",
+        "Stansiya muhandisi qabul qiladi. Tizim kim qanday qaror qabul qilganini va nima uchunligini qayd etadi."
+      ],
+      [
+        "Natija",
+        "Ish bajarildi, samara maʼlumotlarda tekshirildi, holat stansiya tajribasi sifatida saqlandi."
+      ]
+    ],
+    "platformKicker": "Texnologiyalar",
+    "platformTitle": "Muhandislik tahlili platformasi",
+    "platformLead": "Energetika va sanoat uchun ekspluatatsiya maʼlumotlari, muhandislik bilimlari va sunʼiy intellekt yordamidagi tahlilni bitta muhitga birlashtiradigan sanoat dasturiy platformasini ishlab chiqmoqdamiz.",
+    "platformStatus": "Ishlab chiqilmoqda",
+    "platformPoints": [
+      "Buyurtmachi infratuzilmasi ichida ishlashga moʻljallangan, faqat oʻqish rejimi",
+      "Hisob-kitoblarni tekshirilgan kod bajaradi, til modeli tushuntiradi",
+      "Har bir javob stansiya maʼlumotlari va hujjatlariga havola qilishi kerak",
+      "Mahalliy til modellari, tashqi sunʼiy intellekt xizmatlarisiz"
+    ],
+    "platformMore": "Texnologiyalar haqida",
+    "approachKicker": "Qanday ishlaymiz",
+    "approachTitle": "Avval tekshiruv, keyin dasturlar",
+    "approachLead": "Loyiha tekshiruvdan boshlanadi: obyektda yoki masofadan, maʼlumotlar va hujjatlar asosida. Buyurtmachida tayyor texnik topshiriq boʻlsa, uni tahlil qilishdan boshlaymiz. Nimani oʻlchashimizni ishlab chiqish boshlanishidan oldin kelishib olamiz.",
+    "approach": [
+      [
+        "Obyektni tekshirish",
+        "Xodimlar bilan suhbatlar, maʼlumotlar va tizimlarni koʻrib chiqish, ustuvorliklar va ish hajmi."
+      ],
+      [
+        "Yechimni loyihalash",
+        "Arxitektura, talablar, qabul qilish mezonlari va sinov dasturi."
+      ],
+      [
+        "Ishlab chiqish va integratsiya",
+        "Yopiq ishlab chiqish muhitida bosqichma-bosqich versiyalar, keyin stansiya tizimlariga ulanish."
+      ],
+      [
+        "Sinov va joriy etish",
+        "Kelishilgan dastur boʻyicha sinov, foydalanuvchilarni oʻqitish, ekspluatatsiyaga topshirish."
+      ],
+      [
+        "Kuzatib borish va rivojlantirish",
+        "Kafolat muddati, soʻngra stansiya ehtiyojiga koʻra qoʻllab-quvvatlash va yangi funksiyalar."
+      ]
+    ],
+    "approachMore": "Qanday ishlaymiz",
+    "securityKicker": "Xavfsizlik",
+    "securityTitle": "Elektr stansiyasi qoidalari asosida",
+    "securityLead": "Tizimlarimiz birinchi kundan stansiyaning IT va texnologik boshqaruv xavfsizligi xizmatlari bilan birga loyihalanadi.",
+    "security": [
+      [
+        "Faqat oʻqish",
+        "Boshqaruv tizimiga buyruqlar yuborilmaydi, sozlamalar va himoyalar oʻzgartirilmaydi."
+      ],
+      [
+        "Stansiya ichida",
+        "Serverlar, maʼlumotlar va modellar buyurtmachi muhitida qoladi."
+      ],
+      [
+        "Mahalliy SI",
+        "Til modellari obyektda ishlaydi. Maʼlumotlarni tashqi SI xizmatlariga uzatish istisno qilingan."
+      ],
+      [
+        "Kirish va audit",
+        "Rolga asoslangan kirish, yagona kirish, har bir harakat jurnali."
+      ]
+    ],
+    "securityMore": "Xavfsizlik tamoyillari",
+    "expKicker": "Tajriba",
+    "expTitle": "Mutaxassislarimizning loyiha tajribasi",
+    "expLead": "Mutaxassislarimiz har bir holatda koʻrsatilgan tashkilotlarda bajargan elektr stansiyalari, sanoat uskunalari va korporativ dasturiy taʼminot loyihalari.",
+    "expMore": "Barcha loyiha tajribasi",
+    "featured": [
+      "captive-power-plant",
+      "dispatch-control-system",
+      "power-company-analytics",
+      "lithium-process-ai",
+      "sap-analytics-layer",
+      "mes-production-system"
+    ],
+    "teamKicker": "Jamoa",
+    "teamTitle": "Jamoa yadrosi",
+    "teamLead": "Korporativ boshqaruv, loyihalarni amalga oshirish, amaliy SI, DT arxitekturasi, hisoblash infratuzilmasi, energetika va sanoat injiniringi.",
+    "teamMore": "Kompaniya haqida",
+    "ctaKicker": "Bitta stansiya va bitta vazifadan boshlaymiz",
+    "ctaTitle": "Stansiya qayerda vaqt yoki ishlab chiqarishni yoʻqotayotganini yozing",
+    "compMore": "Yoʻnalish boʻyicha loyihalar",
+    "compKicker": "Kompetensiyalar",
+    "compTitle": "Energetika injiniringi, sanoat dasturiy taʼminoti va amaliy SI bitta jamoada",
+    "compLead": "Jamoada energetika va sanoat obyektlarini ishga tushirish-sozlash, sanoat dasturiy taʼminotini ishlab chiqish va real texnologik maʼlumotlarda SI qoʻllash tajribasi birlashgan.",
+    "comp": [
+      {
+        "t": "Energetika va sanoat injiniringi",
+        "p": "Xususiy generatsiya energomarkazini, GTES uskunalarini, qozonlar avtomatlashtirilishini va 10 MVt quyosh stansiyasini ishga tushirish va topshirish. 10-110 MVt gaz haydash agregatlari va GTES uchun yordamchi tizimlarni ishlab chiqish.",
+        "facts": [
+          "Energetika obyektlarida 15 yildan ortiq",
+          "10-110 MVt agregatlar",
+          "Konstruktorlik hujjatlari va sinov dasturlari"
+        ],
+        "link": "/experience#power"
+      },
+      {
+        "t": "Sanoat dasturiy taʼminoti",
+        "p": "Neft konining operativ dispetcherlik boshqaruv tizimi, MES, korporativ integratsiya platformalari, SAP maʼlumotlari ustidagi tahliliy qatlamlar. Axborot xavfsizligi va antifrodga ega yuqori yuklamali toʻlov tizimlari.",
+        "facts": [
+          "Arxitekturada 20 yildan ortiq",
+          "SAP va korporativ integratsiya",
+          "Dasturiy tizimlar xavfsizligi"
+        ],
+        "link": "/experience#software"
+      },
+      {
+        "t": "Amaliy SI",
+        "p": "Texnologik qurilmani ishga tushirish-sozlash maʼlumotlarini SI yordamida tahlil qilish, SAP maʼlumotlarida prognozlash va anomaliyalarni aniqlash, agentlar nazorati bilan korporativ SI platformalari, SI vazifalari uchun GPU infratuzilmasi.",
+        "facts": [
+          "Mahalliy til modellari",
+          "Sifat mutaxassislar bilan tekshiriladi",
+          "GPU boʻyicha oʻz ekspertizamiz"
+        ],
+        "link": "/experience/lithium-process-ai"
+      }
+    ],
+    "valueKicker": "Mulkdor uchun",
+    "valueTitle": "Energetika aktivlari mulkdori nimaga ega boʻladi",
+    "valueLead": "Bitta stansiyadagi natijadan tashqari tizim mulkdor kompaniya uchun uzoq muddatli qiymat yaratadi.",
+    "value": [
+      [
+        "Muhandislik bilimlari kompaniyada qoladi",
+        "Tekshiruvlar, qarorlar va tasdiqlangan holatlar pochta va pudratchilar hisobotlari oʻrniga mulkdor tizimida toʻplanadi."
+      ],
+      [
+        "Infratuzilma mulkdor nazoratida",
+        "Serverlar, maʼlumotlar, modellar va kirish huquqlari mulkdor muhitida joylashgan va uning qoidalari boʻyicha boshqariladi."
+      ],
+      [
+        "Qayta foydalanish",
+        "Bitta stansiya uchun yaratilgan sozlamalar, modellar va qoidalar xuddi shu turdagi keyingi stansiyaga xizmat qiladi: yangi obyekt tayyor asosdan boshlanadi."
+      ],
+      [
+        "Aktivlar boʻyicha yagona manzara",
+        "Umumiy maʼlumotlar modeli bir turdagi bloklar va stansiyalarni bir xil koʻrsatkichlar boʻyicha solishtirish imkonini beradi."
+      ],
+      [
+        "Huquqlar shartnoma boʻyicha",
+        "Platformadan foydalanish va stansiya uchun yaratilgan natijalarga huquqlar shartnomada belgilanadi: litsenziyadan aniq natijalarni topshirishgacha."
+      ]
+    ]
+  },
+  "pages": {
+    "solutions": {
+      "metaTitle": "Yechimlar",
+      "hero": {
+        "kicker": "Yechimlar",
+        "title": "Elektr stansiyasi ishi uchun dasturlar",
+        "lead": "Sanoat dasturiy taʼminoti va muhandislik SI stansiyaga koʻproq ishlab chiqarish, ishlarni kamroq takrorlash va taʼmirlashga tayyor holda kirishda yordam beradigan oltita yoʻnalish."
+      },
+      "listKicker": "Oltita yoʻnalish",
+      "listTitle": "Nimalarni yaratamiz",
+      "listLead": "Har bir yoʻnalishni alohida boshlash mumkin. Birgalikda ular bitta maʼlumotlar modeli, bitta hodisalar shkalasi va natijani tekshirishning bitta usulidan foydalanadi.",
+      "items": [
+        {
+          "t": "Samaradorlik va yoqilgʻi",
+          "p": "Kutilgan quvvat va solishtirma sarfdan ogʻishlar kech aniqlanadi va qoʻlda tahlil qilinadi.",
+          "w": [
+            "Ishlab chiqaruvchi egri chiziqlari va haqiqiy sharoitlar boʻyicha kutilgan quvvat",
+            "Rejimga keltirilgan solishtirma sarf",
+            "Ehtimoliy sabablar bilan ogʻishlar tahlili",
+            "Ish rejimlarini vaqt boʻyicha solishtirish"
+          ],
+          "d": "Boshqaruv tizimi va arxiv maʼlumotlari, ishlab chiqaruvchi egri chiziqlari, yoqilgʻi hisobi",
+          "c": "Taqqoslanadigan sharoitlarda oldin va keyingi keltirilgan koʻrsatkichlar"
+        },
+        {
+          "t": "Ishonchlilik va texnik xizmat",
+          "p": "Bir xil pozitsiyalar qayta-qayta ishga qaytadi, uskunaning toʻliq tarixini yigʻish qiyin.",
+          "w": [
+            "Pozitsiyalar boʻyicha takroriy ishlar, avariya ishlari Pareto tahlili",
+            "Har bir pozitsiya boʻyicha ishlar va diagnostika tarixi",
+            "Sabablarni tahlil qilishda yordam",
+            "Texnik xizmat rejasini oʻzgartirish boʻyicha takliflar"
+          ],
+          "d": "Texnik xizmat tizimi (masalan, SAP PM), maʼlumotlar arxivi, koʻrik va diagnostika hisobotlari",
+          "c": "Bazaga nisbatan takroriy avariya buyurtmalari va majburiy toʻxtash soatlari"
+        },
+        {
+          "t": "Taʼmirlash va ehtiyot qismlar",
+          "p": "Yetkazib berish muddati uzoq qismlar kech buyurtma qilinadi, taʼmirlash hajmi bir necha manbadan yigʻiladi.",
+          "w": [
+            "Taʼmirlash rejasi va yetkazib berish muddatlari boʻyicha buyurtma muddatlari",
+            "Taʼmirlash hajmi va tayyorligi bitta oynada",
+            "Ishlab chiqaruvchi tavsiyalarini hisobga olish",
+            "Rejali ishlar uchun omborni tekshirish"
+          ],
+          "d": "Taʼmirlash rejasi, moddiy-texnik taʼminot tizimi (masalan, SAP MM), ishlab chiqaruvchi tavsiyalari",
+          "c": "Oʻz vaqtidagi buyurtmalar, shoshilinch xaridlar va taʼmirlash davomiyligi"
+        },
+        {
+          "t": "Operativ hisobot",
+          "p": "Smena, sutkalik va boshqaruv hisobotlari boshqaruv tizimidan qoʻlda koʻchiriladi.",
+          "w": [
+            "Stansiya maʼlumotlaridan smena va sutkalik hisobotlar",
+            "Manbalarga havolalar bilan ertalabki yigʻilish uchun sharh",
+            "Smena topshirishdagi yozuvlar",
+            "Maʼlumotlar sifati va boʻshliqlarini tekshirish"
+          ],
+          "d": "Boshqaruv tizimi, maʼlumotlar arxivi, operativ jurnallar",
+          "c": "Muhandislarning hisobotlarga sarflagan soatlari va hisobotlarda topilgan xatolar"
+        },
+        {
+          "t": "Hodisalarni tahlil qilish",
+          "p": "Toʻxtashdan keyin har bir xizmat hodisani oʻz maʼlumotlari boʻyicha tahlil qiladi, umumiy manzara sekin shakllanadi.",
+          "w": [
+            "Ekspluatatsiya, mexaniklar, elektriklar va boshqaruv tizimi xizmati uchun yagona hodisalar shkalasi",
+            "Foydasiga va qarshi dalillar bilan sabab gipotezalari",
+            "Trendlar, signalizatsiyalar, hodisalar registratori va naryadlarga havolalar",
+            "Chora-tadbirlar va ularning bajarilishini nazorat qilish"
+          ],
+          "d": "Hodisalar registratori, signalizatsiyalar, trendlar, naryadlar, hujjatlar",
+          "c": "Kelishilgan sababgacha boʻlgan vaqt va takroriy hodisalar"
+        },
+        {
+          "t": "Muhandislik bilimlari",
+          "p": "Qoʻllanmalar, yoʻriqnomalar va oʻtgan tekshiruvlar bor, lekin kerakli sahifani topish vaqt oladi.",
+          "w": [
+            "Qoʻllanmalar, yoʻriqnomalar va tekshiruvlar boʻyicha qidiruv",
+            "Manba sahifasiga havola bilan javoblar",
+            "Tasdiqlangan holatlar stansiya tajribasi sifatida saqlanadi",
+            "Stansiya ichidagi mahalliy til modellari"
+          ],
+          "d": "Texnik hujjatlar, ishlab chiqaruvchi hujjatlari, ichki yoʻriqnomalar, holatlar arxivi",
+          "c": "Stansiya savollarining etalon toʻplamidagi javoblar sifati"
+        }
+      ],
+      "labelProblem": "Muammo",
+      "labelWhat": "Nima yaratamiz",
+      "labelData": "Qaysi maʼlumotlar",
+      "labelCheck": "Natija qanday tekshiriladi",
+      "intKicker": "Integratsiya",
+      "intTitle": "Stansiyada allaqachon mavjud tizimlar bilan ishlaymiz",
+      "intLead": "Kelishilgan interfeyslar orqali faqat oʻqish rejimida ulanamiz. Moslik, kirish usuli va tarmoq qoidalari tekshiruv vaqtida tasdiqlanadi.",
+      "integrations": [
+        [
+          "Texnologik maʼlumotlar",
+          "Boshqaruv tizimlari va SCADA, maʼlumotlar arxivlari, hodisalar va signalizatsiyalar registratorlari"
+        ],
+        [
+          "Texnik xizmat va taʼminot",
+          "Texnik xizmat va aktivlarni boshqarish tizimlari, moddiy-texnik taʼminot, naryadlar va ombor (masalan, SAP PM va SAP MM)"
+        ],
+        [
+          "Hujjatlar va bilimlar",
+          "Texnik hujjatlar, ishlab chiqaruvchi tavsiyalari, yoʻriqnomalar, operativ jurnallar va pochta"
+        ]
+      ],
+      "ctaKicker": "Boshlash uchun yoʻnalishni tanlang",
+      "ctaTitle": "Stansiyada qaysi vazifa eng muhimligini yozing"
+    },
+    "technology": {
+      "metaTitle": "Texnologiyalar",
+      "hero": {
+        "kicker": "Texnologiyalar va ishlab chiqish",
+        "title": "Muhandislik tahlili platformasi",
+        "lead": "Ishlab chiqilayotgan oʻz sanoat dasturiy platformamiz: elektr stansiyalari va sanoat obyektlari uchun ekspluatatsiya maʼlumotlari, muhandislik bilimlari va SI yordamidagi tahlil bitta muhitda."
+      },
+      "statusKicker": "Ishlab chiqilmoqda",
+      "statusTitle": "Platforma nimalarni birlashtiradi",
+      "statusText": "Platforma loyihalarimizning umumiy texnologik asosi sifatida ishlab chiqilmoqda. Har bir loyiha unga aniq stansiyaning sozlamalari, modellari va qoidalarini qoʻshib boradi. Platformadan foydalanish huquqlari va stansiya uchun yaratilgan natijalarga huquqlar shartnoma bilan belgilanadi.",
+      "diagram": {
+        "aria": "Platformaning konseptual sxemasi",
+        "inputs": [
+          "Texnologik maʼlumotlar",
+          "Aktivlar va ishlar tarixi",
+          "Hujjatlar va bilimlar"
+        ],
+        "coreKicker": "Platforma",
+        "core": "Muhandislik tahlili",
+        "coreItems": "Integratsiya, hisob-kitoblar, SI, kontekst",
+        "outputs": [
+          "Tahlil",
+          "Muhandis qarori",
+          "Tekshirilgan natija"
+        ],
+        "note": "Umumiy konsepsiya, aniq loyiha arxitekturasiga bogʻlanmagan."
+      },
+      "principlesKicker": "Tamoyillar",
+      "principlesTitle": "Platformaga qoʻyiladigan talablar",
+      "principles": [
+        [
+          "Tekshiriladigan hisob-kitoblar",
+          "Muhandislik koʻrsatkichlarini maʼlum formulalar boʻyicha tekshirilgan kod hisoblaydi. Til modeli tushuntiradi va qidiradi, hisob-kitob kodda qoladi."
+        ],
+        [
+          "Manbali javoblar",
+          "Har bir javob va xulosa oʻzi tayanadigan maʼlumotlar, trend yoki hujjat sahifasiga havola qilishi kerak."
+        ],
+        [
+          "Muhandis qaror qiladi",
+          "Tizim maʼlumotlar va gipotezalarni tayyorlaydi. Qarorlar, kelishuvlar va naryadlar stansiya xodimlarida qoladi."
+        ],
+        [
+          "Mahalliy modellar",
+          "Til modellari buyurtmachi serverlarida ishlaydi. Maʼlumotlarni tashqi SI xizmatlariga uzatish istisno qilingan."
+        ],
+        [
+          "Modullilik",
+          "Stansiya bitta yoʻnalishdan boshlaydi va boshqalarini oʻsha yadro va maʼlumotlar modelida qoʻshadi."
+        ],
+        [
+          "Harakatlar jurnali",
+          "Har bir harakat, javob va oʻzgarish yozib boriladi va keyinchalik kuzatilishi mumkin."
+        ]
+      ],
+      "aiKicker": "SI sifati",
+      "aiTitle": "SIni qanday tekshiramiz",
+      "aiLead": "Muhandislik javobi faqat toʻgʻri boʻlgandagina foydali. Sifat chiqarishdan oldin oʻlchanadi va ishlash davomida nazorat qilinadi.",
+      "ai": [
+        [
+          "Etalon vazifalar",
+          "Stansiya muhandislari bilan kelishilgan javoblarga ega stansiya savollari toʻplami. Modelning har bir versiyasi unda tekshiriladi."
+        ],
+        [
+          "Ikkinchi tekshiruv",
+          "Muhandislik xulosalarini foydalanuvchilarga yetib borishidan oldin ikkinchi model va mutaxassis tekshiradi."
+        ],
+        [
+          "Boshqariladigan yangilanishlar",
+          "Modellar faqat sinov, kelishuv va chiqarish orqali, orqaga qaytarish imkoniyati bilan oʻzgaradi. Nazoratsiz oʻz-oʻzini oʻqitish istisno qilingan."
+        ]
+      ],
+      "stackKicker": "Stek",
+      "stackTitle": "Biz foydalanadigan texnologiyalar",
+      "stack": [
+        [
+          "Maʼlumotlar va integratsiya",
+          "Python, relyatsion bazalar va vaqt qatorlari omborlari, API, sanoat va korporativ konnektorlar"
+        ],
+        [
+          "Ilovalar",
+          "Kompyuter va planshetdagi muhandislik ish joylari uchun TypeScript va React"
+        ],
+        [
+          "SI",
+          "Mahalliy til modellari, hujjatlar boʻyicha qidiruv, vaqt qatorlari uchun mashinali oʻqitish"
+        ],
+        [
+          "Infratuzilma",
+          "Konteynerlar, oʻz GPU serverlari, monitoring va zaxira nusxalar"
+        ]
+      ],
+      "ctaKicker": "Platforma ishlab chiqilmoqda",
+      "ctaTitle": "U stansiyangizda qanday ishlashi mumkinligini muhokama qilamiz",
+      "areasKicker": "Funksional sohalar",
+      "areasTitle": "Platforma nimalardan iborat",
+      "areasLead": "Ishlab chiqilayotgan platformaning umumiy tuzilishi. Aniq stansiya uchun tarkib loyihada kelishiladi.",
+      "areas": [
+        [
+          "Maʼlumotlar integratsiyasi",
+          "Maʼlumotlar arxivlari, texnik xizmat va taʼminot tizimlari hamda hujjatlarga faqat oʻqish rejimidagi konnektorlar, maʼlumotlar sifatini tekshirish bilan."
+        ],
+        [
+          "Muhandislik hisob-kitoblari",
+          "Kutilgan quvvat, solishtirma sarf va boshqa koʻrsatkichlar - maʼlum formulalar boʻyicha tekshirilgan kod bilan."
+        ],
+        [
+          "Hodisalar shkalasi",
+          "Har bir uskuna uchun signallar, signalizatsiyalar, naryadlar va qarorlar bitta vaqt shkalasida."
+        ],
+        [
+          "Bilimlar boʻyicha qidiruv",
+          "Qoʻllanmalar, yoʻriqnomalar va oʻtgan holatlar boʻyicha manba sahifasiga havolali javoblar."
+        ],
+        [
+          "Qarorlar va ishlar",
+          "Tavsiyadan kelishilgan qarorgacha va yopilgan naryadgacha, kim nimani hal qilgani jurnali bilan."
+        ],
+        [
+          "Natijani tekshirish",
+          "Taqqoslanadigan sharoitlarda bazaga nisbatan solishtirish, natija holat bilan birga saqlanadi."
+        ]
+      ],
+      "deployKicker": "Joylashtirish",
+      "deployTitle": "Platforma qayerda ishlashi mumkin",
+      "deploy": [
+        [
+          "Stansiyada",
+          "Stansiya tarmogʻidagi, boshqaruv tizimi tarmogʻidan ajratilgan serverlar."
+        ],
+        [
+          "Mulkdorning maʼlumotlar markazida",
+          "Bitta oʻrnatma mulkdorning bir nechta stansiyasiga xizmat koʻrsatadi."
+        ],
+        [
+          "Aralash",
+          "Maʼlumotlarni stansiya darajasida qayta ishlash, aktivlar boʻyicha tahlil mulkdorning maʼlumotlar markazida."
+        ]
+      ]
+    },
+    "approach": {
+      "metaTitle": "Qanday ishlaymiz",
+      "hero": {
+        "kicker": "Qanday ishlaymiz",
+        "title": "Tekshiruvdan tekshirilgan natijagacha",
+        "lead": "Biz stansiyadan boshlaymiz va mahsulotni unga moslab tanlaymiz. Ish hajmi, qabul qilish va natijani oʻlchash usuli ishlab chiqish boshlanishidan oldin kelishiladi."
+      },
+      "stepsKicker": "Besh bosqich",
+      "stepsTitle": "Loyiha yoʻli",
+      "steps": [
+        [
+          "Obyektni tekshirish",
+          "Stansiyaga boramiz yoki masofadan ishlaymiz: ekspluatatsiya, taʼmirlash, muhandislik xizmatlari va taʼminot bilan suhbatlar, maʼlumotlar va tizimlarni oʻrganish. Texnik topshiriq tayyor boʻlsa, uni tahlil qilamiz va yetishmayotganini aniqlashtiramiz. Natija - jarayonlar va maʼlumotlar xaritasi, ustuvorliklar va taklif etilgan ish hajmi.",
+          [
+            "Suhbatlar",
+            "Maʼlumotlarni koʻrib chiqish",
+            "Ustuvorliklar"
+          ]
+        ],
+        [
+          "Yechimni loyihalash",
+          "Arxitektura, integratsiyalar, talablar va qabul qilish mezonlari stansiya hamda uning IT va boshqaruv tizimi xavfsizligi xizmatlari bilan kelishiladi. Sinov dasturi ishlab chiqish boshlanishidan oldin yoziladi.",
+          [
+            "Arxitektura",
+            "Qabul qilish mezonlari",
+            "Sinov dasturi"
+          ]
+        ],
+        [
+          "Ishlab chiqish va integratsiya",
+          "Yopiq muhitda bosqichma-bosqich, shartli maʼlumotlar yoki kelishilgan eksportlar asosida ishlab chiqamiz, soʻngra tasdiqlangan interfeyslar orqali stansiya tizimlariga ulanamiz.",
+          [
+            "Bosqichli versiyalar",
+            "Faqat oʻqish rejimidagi integratsiya"
+          ]
+        ],
+        [
+          "Sinov va joriy etish",
+          "Funksiyalar dastur boʻyicha tekshiriladi, foydalanuvchilar oʻqitiladi, tizim hujjatlar bilan topshiriladi.",
+          [
+            "Sinovlar",
+            "Oʻqitish",
+            "Topshirish"
+          ]
+        ],
+        [
+          "Kuzatib borish va rivojlantirish",
+          "Qabul qilingandan keyin kafolat muddati, soʻngra soʻrov boʻyicha qoʻllab-quvvatlash, choraklik xizmat yoki obuna, yangi funksiyalar - alohida vazifalar sifatida.",
+          [
+            "Kafolat",
+            "Qoʻllab-quvvatlash variantlari"
+          ]
+        ]
+      ],
+      "pilotTitle": "Pilot - stansiya xohishiga koʻra",
+      "pilotText": "Agar stansiya avval bitta vazifada natijani koʻrmoqchi boʻlsa, cheklangan pilotni kelishamiz. Ish hajmi allaqachon aniq boʻlsa, toʻgʻridan-toʻgʻri loyihaga oʻtamiz.",
+      "measureKicker": "Samarani oʻlchash",
+      "measureTitle": "Natija stansiya maʼlumotlarida tekshiriladi",
+      "measure": [
+        [
+          "Baza",
+          "Koʻrsatkichlar maʼlumotlarga kirish berilgandan keyingi birinchi oylarda, oʻzgarishlar samara berishidan oldin oʻlchanadi."
+        ],
+        [
+          "Taqqoslanadigan sharoitlar",
+          "Solishtirish yuklama, ob-havo, taʼmirlash va ishlab chiqaruvchi egri chiziqlarini hisobga oladi."
+        ],
+        [
+          "3, 6 va 12 oydan keyin tekshiruvlar",
+          "Qoʻshma ishchi guruh koʻrsatkichlarni va tavsiyadan natijagacha boʻlgan zanjirni koʻrib chiqadi."
+        ],
+        [
+          "Har bir samara bir marta hisoblanadi",
+          "Natijaga bir nechta tizim hissa qoʻshganda, hissa harakatlar zanjiri boʻyicha ajratiladi."
+        ]
+      ],
+      "needKicker": "Stansiyadan nima kerak",
+      "needTitle": "Loyiha boshlanishidan oldin",
+      "need": [
+        "Stansiya tomonidan masʼul shaxs",
+        "Kelishilgan maʼlumotlar manbalari va eksportlarga kirish",
+        "Suhbatlar uchun ekspluatatsiya, taʼmirlash va muhandislik xizmatlari vaqti",
+        "Joylashtirish modelini IT va boshqaruv tizimi xavfsizligi xizmatlari bilan kelishish"
+      ],
+      "ctaKicker": "Tekshiruvdan boshlaymiz",
+      "ctaTitle": "Stansiyangizni tekshirishni muhokama qilamiz"
+    },
+    "security": {
+      "metaTitle": "Xavfsizlik",
+      "hero": {
+        "kicker": "Xavfsizlik",
+        "title": "Muhim infratuzilma qoidalari asosida",
+        "lead": "Tizimlarimiz boshqaruv tizimlari va texnik xizmat maʼlumotlari yonida ishlaydi. Biz ularni birinchi kundan stansiyaning IT va boshqaruv tizimi xavfsizligi xizmatlari bilan birga loyihalaymiz."
+      },
+      "principlesKicker": "Tamoyillar",
+      "principlesTitle": "Loyihalash va xavfsizlik tamoyillari",
+      "principles": [
+        [
+          "Faqat oʻqish rejimidagi integratsiya",
+          "Konnektorlar maʼlumotlarni kelishilgan interfeyslar orqali oʻqiydi. Boshqaruv tizimiga buyruqlar, sozlamalar, himoyalar va texnik xizmat tizimlaridagi yozuvlarni oʻzgartirish istisno qilingan."
+        ],
+        [
+          "Buyurtmachi muhiti",
+          "Ishchi tizimlar buyurtmachining oʻz tarmogʻidagi serverlarida joylashadi. Maʼlumotlar, modellar va zaxira nusxalar oʻsha yerda qoladi."
+        ],
+        [
+          "Tashqi SI xizmatlarisiz",
+          "Til modellari mahalliy ishlaydi. Stansiya maʼlumotlarini bulutli SI provayderlariga uzatish istisno qilingan."
+        ],
+        [
+          "Segmentatsiya",
+          "Tahliliy qatlam boshqaruv tizimi tarmogʻidan ajratilgan. Maʼlumotlar kelishilgan bir yoʻnalishli yoʻllar va buferlar orqali oʻtadi."
+        ],
+        [
+          "Kirish va hisob yozuvlari",
+          "Shaxsiy hisob yozuvlari, rollar, yagona kirish va ikki bosqichli autentifikatsiya. Kirish huquqi koʻrib chiqiladi va xodim loyihadan ketganda bekor qilinadi."
+        ],
+        [
+          "Jurnal va zaxira nusxalar",
+          "Har bir harakat va javob yozib boriladi. Zaxira nusxalash va tiklash stansiya IT xizmati bilan kelishiladi."
+        ]
+      ],
+      "devKicker": "Ishlab chiqish",
+      "devTitle": "Ishlab chiqishda maʼlumotlar bilan qanday ishlaymiz",
+      "dev": [
+        [
+          "Avval shartli maʼlumotlar",
+          "Stansiya serverlari tayyorlanguncha ishlab chiqish shartli maʼlumotlarda olib boriladi. Haqiqiy eksportlar faqat buyurtmachining yozma ruxsati bilan ishlatiladi."
+        ],
+        [
+          "Minimal maʼlumotlar",
+          "Vazifa uchun zarur boʻlgan minimal maʼlumotlarni soʻraymiz va yetarli boʻlsa anonimlashtirilgan tanlanmalarni afzal koʻramiz."
+        ],
+        [
+          "Yopiq muhit",
+          "Ishlab chiqish shaxsiy hisob yozuvlari va kirish jurnaliga ega himoyalangan ofis muhitida olib boriladi."
+        ]
+      ],
+      "standardsTitle": "Standartlar va huquq",
+      "standardsText": "Sanoat tizimlari uchun IEC 62443 tamoyillariga, oʻz ishimizda ISO/IEC 27001 amaliyotlariga hamda Oʻzbekiston Respublikasining shaxsga doir maʼlumotlar toʻgʻrisidagi qonunchiligiga amal qilamiz. Yakuniy arxitektura buyurtmachining xavfsizlik xizmatlari bilan kelishiladi.",
+      "reportTitle": "Zaiflik haqida xabar berish",
+      "reportText": "Saytda yoki dasturiy taʼminotimizda zaiflik topsangiz, {security_email} manziliga yozing. Ikki ish kuni ichida qabul qilinganini tasdiqlaymiz va tuzatilguncha ish jarayoni haqida xabar berib boramiz.",
+      "ctaKicker": "Xavfsizlik masalalari",
+      "ctaTitle": "Joylashtirish modelini jamoamiz bilan muhokama qilamiz"
+    },
+    "company": {
+      "metaTitle": "Kompaniya",
+      "aboutKicker": "Biz haqimizda",
+      "aboutTitle": "Energetika va sanoat uchun dasturiy taʼminot kompaniyasi",
+      "aboutText": "Forge Meridian AI elektr stansiyalari uchun sanoat dasturiy taʼminoti va muhandislik SI yaratish maqsadida 2026-yilda Toshkentda tashkil etilgan. Jamoada elektr stansiyalarini ishga tushirish-sozlash, sanoat avtomatlashtirish, korporativ dasturiy taʼminot va SI infratuzilmasi boʻyicha Markaziy Osiyo, Yevropa, Yaqin Sharq va Lotin Amerikasidagi loyihalar tajribasiga ega mutaxassislar bor.",
+      "facts": [
+        [
+          "Tashkil etilgan",
+          "2026, Toshkent"
+        ],
+        [
+          "Yoʻnalish",
+          "Energetika va sanoat"
+        ],
+        [
+          "Model",
+          "Ishlab chiqish, integratsiya, kuzatib borish"
+        ],
+        [
+          "Bozorlar",
+          "Markaziy Osiyo va Yaqin Sharq"
+        ]
+      ],
+      "valuesKicker": "Tamoyillar",
+      "valuesTitle": "Qanday ishlaymiz",
+      "values": [
+        [
+          "Vaʼdadan oldin faktlar",
+          "Nima va qanday oʻlchanishini aytamiz. Maqsadli qiymatlar baza oʻlchangandan keyin kelishiladi, oldindan faqat muhokama qilinadi."
+        ],
+        [
+          "Stansiya hal qiladi",
+          "Dasturiy taʼminotimiz muhandislarga yordam beradi. Qarorlar va masʼuliyat stansiyada qoladi."
+        ],
+        [
+          "Stansiya uchun yaratilgan narsa stansiyada qoladi",
+          "Stansiya maʼlumotlari va obyekt uchun ishlab chiqilgan natijalar buyurtmachiga tegishli."
+        ]
+      ],
+      "group": {
+        "executive": "Kompaniya rahbariyati",
+        "executiveLead": "Boshqaruv, operatsiyalar va texnologiyalar",
+        "engineering": "Yoʻnalish rahbarlari",
+        "engineeringLead": "SI infratuzilmasi, energetika va sanoat injiniringi"
+      },
+      "teamKicker": "Jamoa",
+      "teamTitle": "Asosiy mutaxassislar",
+      "teamLead": "Kompaniya yadrosi: rahbariyat va asosiy yoʻnalishlar rahbarlari. Loyiha jamoalari obyekt vazifalariga koʻra shakllantiriladi.",
+      "legalKicker": "Rekvizitlar",
+      "compKicker": "Kompetensiyalar",
+      "compTitle": "Uchta yoʻnalish"
+    },
+    "careers": {
+      "metaTitle": "Karyera",
+      "hero": {
+        "kicker": "Karyera",
+        "title": "Elektr stansiyalari uchun dasturlar yarating",
+        "lead": "Toshkentda muhandislik jamoasini shakllantirmoqdamiz: dasturchilar, maʼlumotlar va SI mutaxassislari, integratsiya muhandislari hamda stansiyalar qanday ishlashini biladigan odamlar."
+      },
+      "whyKicker": "Nega biz",
+      "whyTitle": "Haqiqiy stansiyalar uchun dasturlar",
+      "why": [
+        [
+          "Haqiqiy sanoat loyihalari",
+          "Stansiya muhandislari foydalanadigan, haqiqiy maʼlumotlarda sinovdan oʻtgan va natijalar boʻyicha tekshirilgan dasturlar."
+        ],
+        [
+          "Toshkentdagi ofis",
+          "Himoyalangan ishlab chiqish muhiti, zamonaviy ish joylari va integratsiya hamda qabul qilish uchun obyektga safarlar."
+        ],
+        [
+          "Kuchli jamoa",
+          "Ishga tushirish-sozlash tajribasiga ega muhandislar DT arxitektorlari va SI mutaxassislari bilan yonma-yon."
+        ]
+      ],
+      "rolesKicker": "Yoʻnalishlar",
+      "rolesTitle": "Kimlarni izlaymiz",
+      "rolesLead": "Lavozimlar loyihalar boshlanishi bilan ochiladi. Rezyumeni oldindan yuboring, mos lavozim ochilganda siz bilan bogʻlanamiz.",
+      "roles": [
+        [
+          "Ishlab chiqish",
+          "Backend dasturchi",
+          "Asosiy servislar, API, maʼlumotlar bazalari, hodisalarni qayta ishlash."
+        ],
+        [
+          "Ishlab chiqish",
+          "Frontend va full-stack dasturchi",
+          "Muhandislik ish joylari, panellar, trendlar va mnemosxemalar."
+        ],
+        [
+          "Integratsiya",
+          "Sanoat integratsiyasi muhandisi",
+          "Maʼlumotlar arxivlari, texnik xizmat va taʼminot tizimlariga konnektorlar, maʼlumotlar almashinuvi va kirishni boshqarish."
+        ],
+        [
+          "SI va maʼlumotlar",
+          "SI va LLM muhandisi",
+          "Mahalliy til modellari, hujjatlar boʻyicha qidiruv, agentlar va javoblar sifati."
+        ],
+        [
+          "SI va maʼlumotlar",
+          "ML va maʼlumotlar muhandisi",
+          "Vaqt qatorlarini qayta ishlash, maʼlumotlar sifati, maʼlumotlar toʻplamlari va takrorlanadigan tajribalar."
+        ],
+        [
+          "Ekspluatatsiya",
+          "DevOps va MLOps muhandisi",
+          "Yopiq muhitlar, CI/CD, konteynerlar, model versiyalari, monitoring va zaxira nusxalar."
+        ],
+        [
+          "Sifat",
+          "QA va avtotestlar muhandisi",
+          "API, interfeys va integratsiya testlari, SI va hisob-kitob modullarining regressiyasi."
+        ],
+        [
+          "Predmet sohasi",
+          "Energetika va sanoat boʻyicha ekspert",
+          "Stansiya jarayonlari, hisob-kitob metodikalari, muhandislik xulosalarini tekshirish."
+        ],
+        [
+          "Boshqaruv",
+          "Loyiha rahbari",
+          "Muddatlar, xatarlar, stansiya xizmatlari bilan muvofiqlashtirish, sinovlar va topshirish."
+        ],
+        [
+          "Hujjatlar",
+          "Texnik hujjatlar va muvofiqlik boʻyicha mutaxassis",
+          "Texnik va ekspluatatsiya hujjatlari, talablarning kuzatilishi, sinov bayonnomalari."
+        ]
+      ],
+      "apply": "Rezyume yuborish",
+      "applyTitle": "Rezyumeni yuboring",
+      "applyText": "Xat mavzusida lavozimni koʻrsatib, {careers_email} manziliga yozing."
+    },
+    "experience": {
+      "metaTitle": "Tajriba",
+      "hero": {
+        "kicker": "Tajriba",
+        "title": "Mutaxassislarimizning loyiha tajribasi",
+        "lead": "Elektr stansiyalari, sanoat uskunalari va korporativ dasturiy taʼminot. Har bir holatda ijrochi tashkilot va mutaxassislarimizning roli koʻrsatilgan."
+      },
+      "note": "Forge Meridian AI 2026-yilda tashkil etilgan. Quyidagi loyihalar har bir holatda koʻrsatilgan tashkilotlar tomonidan bajarilgan. Mutaxassislarimiz ularda xodim, loyiha rahbari yoki tashqi ekspert sifatida ishtirok etgan."
+    }
+  },
+  "experience": {
+    "common": {
+      "open": "Holatni ochish",
+      "back": "Barcha tajriba",
+      "objective": "Vazifa",
+      "work": "Bajarilgan ishlar",
+      "result": "Natija va bosqich",
+      "people": "Mutaxassislarimiz",
+      "org": "Tashkilot",
+      "client": "Buyurtmachi",
+      "period": "Davr",
+      "stage": "Bosqich",
+      "attribution": "Loyiha yuqorida koʻrsatilgan tashkilot tomonidan bajarilgan. Forge Meridian AI mutaxassislari sanab oʻtilgan rollarda ishtirok etgan.",
+      "relevance": "Tajribaning foydasi",
+      "scheme": "Sxema",
+      "illustration": "Tasviriy rasm, loyiha obyekti emas"
+    },
+    "groups": [
+      [
+        "power",
+        "Energetika",
+        "Elektr stansiyalari, gaz turbinalari, qozonlar va quyosh generatsiyasi"
+      ],
+      [
+        "industry",
+        "Sanoat jarayonlari va SI",
+        "Sanoat qurilmasining texnologik maʼlumotlarida SI"
+      ],
+      [
+        "software",
+        "Maʼlumotlar va dasturiy platformalar",
+        "Korporativ tahlil, ishlab chiqarish tizimlari va integratsiya"
+      ],
+      [
+        "infra",
+        "SI infratuzilmasi",
+        "SI vazifalari uchun hisoblash quvvatlari"
+      ]
+    ],
+    "order": [
+      "captive-power-plant",
+      "gas-turbine-equipment",
+      "steam-boiler-automation",
+      "dispatch-control-system",
+      "solar-plant-10mw",
+      "gas-turbine-auxiliary-systems",
+      "lithium-process-ai",
+      "power-company-analytics",
+      "sap-analytics-layer",
+      "mes-production-system",
+      "integration-platform",
+      "gpu-infrastructure"
+    ],
+    "items": {
+      "captive-power-plant": {
+        "n": "03",
+        "group": "power",
+        "sector": "Generatsiya",
+        "title": "Xususiy generatsiya energomarkazi",
+        "summary": "Sanoat maydonchasi energomarkazining avtomatlashtirilishi va infratuzilmasi, texnik yechimlardan ishga tushirishgacha.",
+        "org": "“Sputnik” GP",
+        "client": "LUKOIL",
+        "period": "2014-2016",
+        "stage": "Ekspluatatsiyaga topshirilgan",
+        "objective": "Xususiy generatsiya energomarkazining avtomatlashtirilishi va infratuzilmasini yaratish va uni ishga tushirish.",
+        "work": [
+          "Buyurtmachi va loyiha institutlari bilan kelishilgan texnik yechimlar",
+          "Smetalar va jadvallar",
+          "Subpudratchilar va yetkazib berishlarni boshqarish",
+          "Maydonchadagi ishlar, ishga tushirish-sozlash va ishga tushirish"
+        ],
+        "result": "Energomarkaz ekspluatatsiyaga topshirildi.",
+        "people": [
+          [
+            "Dmitriy Chernenko",
+            "Loyihaga rahbarlik, texnik yechimlar, yetkazib berishlar va subpudratchilar"
+          ],
+          [
+            "Yevgeniy Lyamin",
+            "Maydonchada amalga oshirish, hajm va sifat nazorati, ishga tushirish-sozlash"
+          ],
+          [
+            "Danil Ivanov",
+            "Loyihani muvofiqlashtirish va buyurtmachi bilan ishlash"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "assets/images/industry-thermal.webp",
+          "icon": "bolt"
+        },
+        "scheme": {
+          "type": "chain",
+          "title": "Loyiha yoʻli",
+          "items": [
+            "Texnik yechimlar",
+            "Smetalar va jadvallar",
+            "Yetkazib berish va subpudrat",
+            "Maydonchadagi ishlar",
+            "Ishga tushirish-sozlash",
+            "Ekspluatatsiyaga topshirish"
+          ]
+        },
+        "relevance": "Generatsiya obyektining toʻliq sikli: jamoa elektr stansiyasi qanday quriladi, ishga tushiriladi va topshirilishini biladi."
+      },
+      "gas-turbine-equipment": {
+        "n": "05",
+        "group": "power",
+        "sector": "Gaz turbinalari",
+        "title": "GTES uchun uskunalar",
+        "summary": "Gaz turbinali elektr stansiyalari uchun uskunalar, reduktorlar, blok-modulli qurilmalar va boshqaruv tizimlarini yetkazib berish va integratsiya qilish.",
+        "org": "“Sputnik” GP",
+        "client": "ODK-Aviadvigatel",
+        "period": "2015-2017",
+        "stage": "Yetkazib berish va integratsiya",
+        "objective": "Gaz turbinali elektr stansiyalari uchun uskunalar va boshqaruv tizimlarini yetkazib berish va integratsiya qilish.",
+        "work": [
+          "Loyiha yechimlarini kelishish",
+          "Uskunalar, reduktorlar va blok-modulli qurilmalarni yetkazib berish",
+          "Boshqaruv tizimlarini integratsiya qilish",
+          "Yetkazib berish va maydonchadagi integratsiyani muvofiqlashtirish"
+        ],
+        "result": "Uskunalar yetkazib berildi va integratsiya qilindi.",
+        "people": [
+          [
+            "Dmitriy Chernenko",
+            "Loyihaga rahbarlik, loyiha yechimlari, yetkazib berish"
+          ],
+          [
+            "Yevgeniy Lyamin",
+            "Maydonchada amalga oshirish va integratsiya"
+          ],
+          [
+            "Danil Ivanov",
+            "Loyihani muvofiqlashtirish"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "assets/images/industry-gas-turbines.webp",
+          "icon": "turbine"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Yetkazib berish hajmi",
+          "in": [
+            "Loyiha yechimlari",
+            "Uskunalar va reduktorlar",
+            "Blok-modulli qurilmalar"
+          ],
+          "core": "Boshqaruv tizimlari integratsiyasi",
+          "out": [
+            "Gaz turbinali elektr stansiyalari"
+          ]
+        },
+        "relevance": "GTES uskunalari va boshqaruv tizimlari yetkazib beruvchi tomonidan."
+      },
+      "steam-boiler-automation": {
+        "n": "04",
+        "group": "power",
+        "sector": "Qozonlar",
+        "title": "Bugʻ qozonlarini avtomatlashtirish",
+        "summary": "Bugʻ qozonini avtomatlashtirish tizimini loyihalash, uskunalarni yetkazib berish, rejim-sozlash sinovlari va ishga tushirish-sozlash.",
+        "org": "“Sputnik” GP",
+        "client": "LUKOIL-Energoseti",
+        "period": "2017",
+        "stage": "Ishga tushirish-sozlash bajarilgan",
+        "objective": "Bugʻ qozonini avtomatlashtirish va uning rejim tavsiflarini tasdiqlash.",
+        "work": [
+          "Avtomatlashtirish tizimini loyihalash",
+          "Uskunalarni yetkazib berish",
+          "Qozonning rejim-sozlash sinovlari",
+          "Ishga tushirish-sozlash"
+        ],
+        "result": "Ishga tushirish-sozlash bajarildi.",
+        "people": [
+          [
+            "Dmitriy Chernenko",
+            "Loyihaga rahbarlik, loyihalash va yetkazib berish"
+          ],
+          [
+            "Yevgeniy Lyamin",
+            "Rejim sinovlari va ishga tushirish-sozlash"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "assets/images/industry-thermal.webp",
+          "icon": "gauge"
+        },
+        "scheme": {
+          "type": "chain",
+          "title": "Loyiha yoʻli",
+          "items": [
+            "Avtomatlashtirish loyihasi",
+            "Uskunalarni yetkazib berish",
+            "Rejim-sozlash sinovlari",
+            "Ishga tushirish-sozlash"
+          ]
+        },
+        "relevance": "Qozonni avtomatlashtirish va rejim sinovlari: rejimlarni hisoblash va tekshirish uchun asos."
+      },
+      "dispatch-control-system": {
+        "n": "06",
+        "group": "power",
+        "sector": "Operativ tizimlar",
+        "title": "“Polazna” MITX operativ dispetcherlik boshqaruv tizimi",
+        "summary": "Neft koni markaziy muhandislik-texnologik xizmati uchun avtomatlashtirilgan operativ dispetcherlik boshqaruv tizimini ishlab chiqish, yetkazib berish va joriy etish.",
+        "org": "“Sputnik” GP",
+        "client": "LUKOIL-Perm",
+        "period": "2016-2017",
+        "stage": "Joriy etilgan",
+        "objective": "Markaziy muhandislik-texnologik xizmatga yagona operativ dispetcherlik boshqaruv tizimini berish.",
+        "work": [
+          "Ekspluatatsiya bilan kelishilgan talablar",
+          "Ishlab chiqish va uskunalarni yetkazib berish",
+          "Tizimni joriy etish",
+          "Yangi tizimda xodimlarning ish tartibi"
+        ],
+        "result": "Tizim joriy etildi va dispetcherlik xizmati tomonidan foydalanilmoqda.",
+        "people": [
+          [
+            "Dmitriy Chernenko",
+            "Loyihaga rahbarlik, ishlab chiqish va yetkazib berish"
+          ],
+          [
+            "Danil Ivanov",
+            "Joriy etishni muvofiqlashtirish va operativ jarayonlarni kelishish"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "assets/images/industry-industrial-energy.webp",
+          "icon": "monitor"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Tizim qanday ishlaydi",
+          "in": [
+            "Kon obyektlari",
+            "Texnologik maʼlumotlar",
+            "Operativ hodisalar"
+          ],
+          "core": "Operativ dispetcherlik boshqaruv tizimi",
+          "out": [
+            "Markaziy dispetcherlik xizmati",
+            "Operativ qarorlar"
+          ]
+        },
+        "relevance": "Dispetcherlik xizmati har kuni ishlaydigan operativ tizim: talablar, joriy etish, xodimlarning ish tartibi."
+      },
+      "solar-plant-10mw": {
+        "n": "07",
+        "group": "power",
+        "sector": "Quyosh generatsiyasi",
+        "title": "Buribay quyosh elektr stansiyasi, 10 MVt",
+        "summary": "Quyosh elektr stansiyasi uchun uskunalarni yetkazib berish, yetkazib berish va montajni muvofiqlashtirish.",
+        "org": "“Sputnik” GP",
+        "client": "Avelar Solar Technology",
+        "period": "2015",
+        "stage": "Yetkazib berish va montaj",
+        "objective": "10 MVt quvvatli quyosh elektr stansiyasi uchun uskunalarni yetkazib berish va montaj qilish.",
+        "work": [
+          "Uskunalarni yetkazib berish",
+          "Yetkazib berishlarni muvofiqlashtirish",
+          "Maydonchada montajni muvofiqlashtirish"
+        ],
+        "result": "Uskunalar yetkazib berildi va montaj qilindi.",
+        "people": [
+          [
+            "Dmitriy Chernenko",
+            "Loyihaga rahbarlik"
+          ],
+          [
+            "Yevgeniy Lyamin",
+            "Maydonchada yetkazib berish va montajni muvofiqlashtirish"
+          ]
+        ],
+        "facts": [
+          [
+            "10 MVt",
+            "oʻrnatilgan quvvat"
+          ]
+        ],
+        "visual": {
+          "image": "assets/images/industry-solar.webp",
+          "icon": "sun"
+        },
+        "scheme": {
+          "type": "chain",
+          "title": "Loyiha yoʻli",
+          "items": [
+            "Uskunalarni yetkazib berish",
+            "Yetkazib berishni muvofiqlashtirish",
+            "Montaj",
+            "10 MVt QES"
+          ]
+        },
+        "relevance": "Sanoat miqyosidagi quyosh elektr stansiyasini amalga oshirish."
+      },
+      "gas-turbine-auxiliary-systems": {
+        "n": "02",
+        "group": "power",
+        "sector": "Gaz turbinalari",
+        "title": "GHA va GTES yordamchi tizimlari",
+        "summary": "10-110 MVt quvvatli gaz haydash agregatlari va gaz turbinali elektr stansiyalari uchun yordamchi tizimlarni ishlab chiqish.",
+        "org": "NOVUS-PROM",
+        "client": "Quvur transporti va energetika loyihalari",
+        "period": "",
+        "stage": "Ishlab chiqish va tayyorlash",
+        "objective": "GHA va GTES uchun yordamchi tizimlar va uskunalarni ishlab chiqish. Gaz turbinasining oʻzi ish hajmiga faqat bogʻlanish obyekti sifatida kirgan.",
+        "work": [
+          "Gaz turbinalari, transmissiyalar va generatorlarni sovutish tizimlari",
+          "Yoqilgʻi gazi tizimlari",
+          "Isitiladigan havo olish qurilmalari, chiqindi gaz tizimlari",
+          "Isitish, ventilyatsiya va konditsionerlashga ega boshpanalar, havo isitgichlar",
+          "Gʻiloflar, xizmat koʻrsatish maydonchalari, boshqaruv bloklari va yordamchi modullar"
+        ],
+        "result": "Tizimlar ishlab chiqildi va tayyorlandi, konstruktorlik va ekspluatatsiya hujjatlari topshirildi.",
+        "people": [
+          [
+            "Aleksandr Ponomarev",
+            "Tizimlar va uskunalarni ishlab chiqish, hujjatlar, tayyorlashni kuzatib borish"
+          ]
+        ],
+        "facts": [
+          [
+            "10-110 MVt",
+            "xizmat koʻrsatiladigan agregatlar quvvati"
+          ]
+        ],
+        "visual": {
+          "image": "assets/images/industry-gas-turbines.webp",
+          "icon": "gear"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Ishlab chiqilgan tizimlar",
+          "in": [
+            "Sovutish",
+            "Yoqilgʻi gazi",
+            "Havo olish va chiqindi gaz",
+            "Boshpanalar va ventilyatsiya"
+          ],
+          "core": "GHA va GTES, 10-110 MVt",
+          "out": [
+            "Konstruktorlik hujjatlari",
+            "Ekspluatatsiya hujjatlari"
+          ]
+        },
+        "relevance": "GTES yordamchi tizimlarini ishlab chiqish: sovutish, yoqilgʻi gazi, havo olish, boshpanalar."
+      },
+      "lithium-process-ai": {
+        "n": "01",
+        "group": "industry",
+        "sector": "Texnologik jarayonda SI",
+        "title": "Litiy ajratib olishni SI yordamida optimallashtirish",
+        "summary": "Yoʻldosh suvdan litiy ajratib olish qurilmasini ishga tushirish-sozlash bosqichida SI vositalari bilan texnologik va ekspluatatsion optimallashtirish.",
+        "org": "Saneg",
+        "client": "Shimoliy Oʻrtabuloq koni, Oʻzbekiston",
+        "period": "",
+        "stage": "Ishga tushirish-sozlash, loyiha toʻxtatilgan",
+        "objective": "Neft koni yoʻldosh suvidan litiy ajratib olish qurilmasi texnologiyasini ishga tushirish-sozlash bosqichida yaxshilash.",
+        "work": [
+          "Reagentlarni tanlash, dozalash va aralashtirish hisob-kitoblari tizimlashtirildi",
+          "Eluatni konsentratsiyalash va choʻktirish rejimlari optimallashtirildi",
+          "Ehtiyot qismlar baholandi, yetishmaganlari ekspluatatsiya boshlanishidan oldin xarid qilindi",
+          "Texnik xizmatni rejalashtirish yaxshilandi",
+          "Dozalash, konsentratsiyalash va choʻktirish boʻyicha ishga tushirish-sozlash maʼlumotlarini SI yordamida tahlil qilish"
+        ],
+        "result": "Optimallashtirish ishga tushirish-sozlash bosqichida SI vositalari bilan bajarildi. Soʻngra loyiha toʻxtatildi, shuning uchun ekspluatatsiyadagi uzoq muddatli samara baholanmagan.",
+        "people": [
+          [
+            "Aleksandr Ponomarev",
+            "Jarayon texnologiyasi, ishga tushirish-sozlashni kuzatib borish"
+          ],
+          [
+            "Dmitriy Chernenko",
+            "Loyihani muvofiqlashtirish, reagentlar va ehtiyot qismlarni yetkazib berish"
+          ],
+          [
+            "Danil Ivanov",
+            "Ishga tushirish-sozlash maʼlumotlarini tahlil qilish, rejimlarni optimallashtirish"
+          ],
+          [
+            "Pavel Vladimirov",
+            "Texnologik maʼlumotlarni yigʻish va qayta ishlash, texnik xizmat va ehtiyot qismlar hisobi"
+          ]
+        ],
+        "facts": [
+          [
+            "2 000 m³/sutka",
+            "dastlabki suv boʻyicha loyiha unumdorligi"
+          ]
+        ],
+        "visual": {
+          "image": "assets/images/industry-industrial-energy.webp",
+          "icon": "sliders"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "SI qayerda qoʻllanilgan",
+          "in": [
+            "Ishga tushirish-sozlash maʼlumotlari",
+            "Reagentlarni dozalash",
+            "Eluatni konsentratsiyalash"
+          ],
+          "core": "Rejimlarni SI yordamida tahlil qilish",
+          "out": [
+            "Choʻktirish rejimlari",
+            "Texnik xizmat rejasi",
+            "Ishga tushirishgacha ehtiyot qismlar"
+          ]
+        },
+        "relevance": "Ishga tushirish-sozlash bosqichidagi qurilmaning haqiqiy texnologik maʼlumotlarida SI, natijalarni muhandislar tekshirgan holda."
+      },
+      "power-company-analytics": {
+        "n": "17",
+        "group": "software",
+        "sector": "Energetika kompaniyasi",
+        "title": "Energetika kompaniyasi uchun tahlil",
+        "summary": "Salvadordagi energetika kompaniyasi uchun tahliliy platforma, mobil ilova va maʼlumotlar manbalariga konnektorlar.",
+        "org": "CIRO",
+        "client": "EIS Power Technologies, Salvador",
+        "period": "2025",
+        "stage": "Platformani joriy etish",
+        "objective": "Biznes maʼlumotlarini birlashtirish va rahbariyatga tahliliy koʻrsatkichlarga tezkor kirishni berish.",
+        "work": [
+          "Tahliliy platforma va mobil ilova",
+          "Buyurtmachi maʼlumotlar manbalariga konnektorlar",
+          "Boshqaruv koʻrsatkichlari modeli",
+          "Koʻrsatkichlar muvofiqligini tekshirish"
+        ],
+        "result": "Platforma joriy etildi, hamkorlik 2025-yil iyunida eʼlon qilindi.",
+        "people": [
+          [
+            "Dmitriy Chernenko",
+            "Loyihaga rahbarlik"
+          ],
+          [
+            "Danil Ivanov",
+            "Boshqaruv koʻrsatkichlari modeli"
+          ],
+          [
+            "Pavel Vladimirov",
+            "Konnektorlar arxitekturasi, muvofiqlik tekshiruvlari"
+          ],
+          [
+            "Aydar Sabirov",
+            "SI vazifalari uchun hisoblash infratuzilmasi"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "chart"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Yechim arxitekturasi",
+          "in": [
+            "Buyurtmachi maʼlumotlar manbalari",
+            "Konnektorlar"
+          ],
+          "core": "Tahliliy platforma",
+          "out": [
+            "Boshqaruv koʻrsatkichlari",
+            "Mobil ilova"
+          ]
+        },
+        "relevance": "Energetika kompaniyasi maʼlumotlarida tahlil: konnektorlar, koʻrsatkichlar modeli, muvofiqlik tekshiruvlari."
+      },
+      "sap-analytics-layer": {
+        "n": "16",
+        "group": "software",
+        "sector": "SAP maʼlumotlari",
+        "title": "SAP ustidagi tahliliy qatlam",
+        "summary": "Agroxolding SAP ERP maʼlumotlari va boʻlinmalar koʻrsatkichlari rahbariyat uchun yagona tahliliy qatlamda.",
+        "org": "CIRO",
+        "client": "Grupo Campestre, Salvador",
+        "period": "",
+        "stage": "Platformani joriy etish",
+        "objective": "SAP ERP maʼlumotlari va boʻlinmalarning operatsion koʻrsatkichlarini yuqori rahbariyat uchun yagona tahliliy qatlamga birlashtirish.",
+        "work": [
+          "SAP maʼlumotlarini olish va sinxronlashtirish",
+          "Guruh kompaniyalari boʻyicha maʼlumotnomalar va koʻrsatkichlarni kelishish",
+          "Birlashtirilgan tahliliy qatlam va kirishni cheklashni loyihalash"
+        ],
+        "result": "Tahliliy qatlam loyiha hajmida joriy etildi.",
+        "people": [
+          [
+            "Dmitriy Chernenko",
+            "Loyihaga rahbarlik"
+          ],
+          [
+            "Danil Ivanov",
+            "SAP integratsiyasi, maʼlumotlar modeli, prognozlash va anomaliyalarni aniqlash"
+          ],
+          [
+            "Pavel Vladimirov",
+            "Integratsiya va tahlil arxitekturasi, maʼlumotlarga kirish"
+          ],
+          [
+            "Aydar Sabirov",
+            "SI vazifalari uchun hisoblash infratuzilmasi"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "layers"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Yechim arxitekturasi",
+          "in": [
+            "SAP ERP",
+            "Boʻlinmalar koʻrsatkichlari",
+            "Maʼlumotnomalar"
+          ],
+          "core": "Birlashtirilgan tahliliy qatlam",
+          "out": [
+            "Yuqori rahbariyat",
+            "Prognozlar va anomaliyalar"
+          ]
+        },
+        "relevance": "SAP maʼlumotlari bilan ishlash - aksariyat yirik stansiyalarda texnik xizmat va taʼminot hisobining asosiy manbai."
+      },
+      "mes-production-system": {
+        "n": "20",
+        "group": "software",
+        "sector": "Ishlab chiqarish",
+        "title": "Ishlab chiqarishni boshqarish tizimi (MES)",
+        "summary": "Ishlab chiqarishni rejalashtirish, smena topshiriqlari va sexdagi sifat nazorati bitta tizimda.",
+        "org": "pavit.design",
+        "client": "Ishlab chiqarish kompaniyasi",
+        "period": "",
+        "stage": "Bajarilgan",
+        "objective": "Ishlab chiqarishni rejalashtirish, smena topshiriqlarini berish va sexda sifatni nazorat qilish tizimi.",
+        "work": [
+          "Smena topshiriqlari va ishlab chiqarish bosqichlari",
+          "Materiallar va operatsiyalar borishini hisobga olish",
+          "Mobil ish joylari, oʻlchovlar va fotohisobotlar",
+          "Sifat nazorati, brak va ogʻishlarni hisobga olish",
+          "Bildirishnomalar va hisobotlar"
+        ],
+        "result": "Rejalashtirish, bajarish, sifat nazorati va haqiqiy ishlab chiqarish umumiy maʼlumotlar modeliga ega bitta tizimda yuritiladi.",
+        "people": [
+          [
+            "Pavel Vladimirov",
+            "Arxitektura, stekni tanlash, asosiy modullar, joylashtirish"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "factory"
+        },
+        "scheme": {
+          "type": "chain",
+          "title": "Ishlab chiqarish sikli bitta tizimda",
+          "items": [
+            "Ishlab chiqarish rejasi",
+            "Smena topshiriqlari",
+            "Operatsiyalar va materiallar",
+            "Sifat nazorati",
+            "Haqiqiy ishlab chiqarish"
+          ]
+        },
+        "relevance": "Rejalashtirish, bajarish va sifat bitta maʼlumotlar modelidagi ishlab chiqarish tizimi."
+      },
+      "integration-platform": {
+        "n": "21",
+        "group": "software",
+        "sector": "Integratsiya",
+        "title": "Korporativ integratsiya platformasi",
+        "summary": "Korporativ tizimlar mavjud dasturiy taʼminotni almashtirmasdan maʼlumot almashadigan integratsiya qatlami.",
+        "org": "pavit.design",
+        "client": "Korporativ buyurtmachi",
+        "period": "",
+        "stage": "Bajarilgan",
+        "objective": "Ilgari alohida ishlagan korporativ ilovalar va maʼlumotlar manbalarini bogʻlash.",
+        "work": [
+          "Server arxitekturasi va yagona maʼlumotlar modellari",
+          "API, hodisaviy almashinuv, xabarlar navbatlari",
+          "Tizimlar oʻrtasida almashinuvning fon jarayonlari"
+        ],
+        "result": "Korporativ tizimlar yagona integratsiya qatlami orqali maʼlumot almashadi.",
+        "people": [
+          [
+            "Pavel Vladimirov",
+            "Yechim arxitektori va texnik rahbar"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "share"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Yechim arxitekturasi",
+          "in": [
+            "Korporativ ilovalar",
+            "Maʼlumotlar manbalari"
+          ],
+          "core": "Integratsiya qatlami: API, hodisalar, navbatlar",
+          "out": [
+            "Yagona maʼlumotlar modellari",
+            "DTni almashtirmasdan almashinuv"
+          ]
+        },
+        "relevance": "Mavjud tizimlarni almashtirmasdan integratsiya qilish."
+      },
+      "gpu-infrastructure": {
+        "n": "27",
+        "group": "infra",
+        "sector": "SI infratuzilmasi",
+        "title": "SI vazifalari uchun GPU infratuzilmasi",
+        "summary": "Jamoa loyihalarida foydalaniladigan SI vazifalari uchun hisoblash infratuzilmasi va quvvatlari.",
+        "org": "ASG Compute",
+        "client": "",
+        "period": "",
+        "stage": "Faol yoʻnalish",
+        "objective": "SI vazifalari uchun GPU quvvatlarini taqdim etish va kengaytirish.",
+        "work": [
+          "GPU quvvatlarini rejalashtirish va kengaytirish",
+          "Modellarni ishlatish va oʻqitish uchun infratuzilma",
+          "Texnologik hamkorliklar"
+        ],
+        "result": "ASG Compute ning faol yoʻnalishi, jamoa loyihalarida SI vazifalari uchun hisoblash.",
+        "people": [
+          [
+            "Aydar Sabirov",
+            "ASG Compute hammuassisi va CEO"
+          ],
+          [
+            "Dmitriy Chernenko",
+            "GPU infratuzilmasi va SI platformasi"
+          ]
+        ],
+        "facts": [],
+        "visual": {
+          "image": "",
+          "icon": "monitor"
+        },
+        "scheme": {
+          "type": "flow",
+          "title": "Infratuzilma",
+          "in": [
+            "NVIDIA H200, B200, B300",
+            "HGX, NVLink, InfiniBand"
+          ],
+          "core": "GPU infratuzilmasi",
+          "out": [
+            "Oʻqitish",
+            "Inferens",
+            "Yuklamalarni orkestratsiya qilish"
+          ]
+        },
+        "relevance": "Mahalliy SI modellari uchun yuklamaga moslab hisoblangan hisoblash quvvatlari."
+      }
+    }
+  },
+  "industry": {
+    "common": {
+      "back": "Barcha tarmoqlar",
+      "kicker": "Tarmoqlar",
+      "overviewKicker": "Ustuvorliklar",
+      "solutionsKicker": "Nima yaratamiz",
+      "solutionsTitle": "Obyekt ishi uchun dasturlar",
+      "solutionsLead": "Maʼlumotlar, qarorlar va ishlarni bitta jarayonda bogʻlaymiz va funksiyalarni obyekt vazifalariga moslab tanlaymiz.",
+      "deliveryKicker": "Joriy etish",
+      "deliveryTitle": "Obyekt qoidalari boʻyicha ishlaymiz",
+      "deliveryLead": "Kelishilgan maʼlumotlar manbalarini ulaymiz va kirish, infratuzilma, kuzatib borish hamda qabul qilish mezonlarini belgilaymiz.",
+      "step1": "Maʼlumotlar va jarayonlarni oʻrganamiz",
+      "step1Text": "Maʼlumotlar manbalari, rollar, cheklovlar va maqsadli ssenariyni aniqlaymiz.",
+      "step2": "Hajm va qabul qilishni kelishamiz",
+      "step2Text": "Maʼlumotlar sifatini tekshiramiz va muhandislar bilan hajm, ishlar tartibi va qabul qilish mezonlarini kelishamiz.",
+      "step3": "Bosqichma-bosqich ishlab chiqamiz va joriy etamiz",
+      "step3Text": "Natijani obyekt maʼlumotlarida tekshirib, funksiyama-funksiya ishlab chiqamiz, sinovdan oʻtkazamiz va topshiramiz.",
+      "ctaKicker": "Obyektingizni muhokama qilamiz"
+    },
+    "thermal": {
+      "title": "Issiqlik energetikasi va BGQ",
+      "lead": "Gaz turbinali, bugʻ-gaz va bugʻ-kuch elektr stansiyalari uchun dasturiy taʼminot va muhandislik SI: quvvat, solishtirma sarf, ishonchlilik va taʼmirlash.",
+      "overviewTitle": "Trenddagi ogʻishdan bajarilgan ishgacha",
+      "overviewText": "Muhandislar sabablarni tezroq topishi va stansiya ishlarni kamroq takrorlashi uchun boshqaruv tizimi maʼlumotlari, texnik xizmat tarixi va ishlab chiqaruvchi hujjatlarini bir joyga jamlaymiz.",
+      "cta": "Elektr stansiyangiz vazifasini muhokama qilamiz",
+      "o1": "Quvvat",
+      "o1Text": "Kutilgan va haqiqiy, ogʻishlar va sabablar",
+      "o2": "Solishtirma sarf",
+      "o2Text": "Rejimlar va uskunalar boʻyicha yoqilgʻi",
+      "o3": "Ishonchlilik",
+      "o3Text": "Takroriy nosozliklar va taʼmirlashga tayyorlik",
+      "s1": "Samaradorlik va yoqilgʻi",
+      "s1Text": "Ishlab chiqaruvchi egri chiziqlari boʻyicha kutilgan quvvat, keltirilgan solishtirma sarf, ogʻishlar tahlili.",
+      "s2": "Ishonchlilik va texnik xizmat",
+      "s2Text": "Pozitsiyalar boʻyicha takroriy ishlar, ishlar va diagnostika tarixi, sabablarni tahlil qilishda yordam.",
+      "s3": "Taʼmirlash va ehtiyot qismlar",
+      "s3Text": "Taʼmirlash rejasi va yetkazib berish muddatlari boʻyicha buyurtma muddatlari, taʼmirlash hajmining tayyorligi.",
+      "s4": "Hodisalarni tahlil qilish",
+      "s4Text": "Ekspluatatsiya, mexaniklar, elektriklar va boshqaruv tizimi xizmati uchun yagona hodisalar shkalasi."
+    },
+    "renewables": {
+      "title": "Quyosh, shamol va akkumulyatorlar",
+      "lead": "Quyosh va shamol stansiyalari hamda akkumulyatorlar uchun dasturiy taʼminot: kutilganga nisbatan ishlab chiqarish, tayyorlik, dala ishlari va batareyalar holati.",
+      "overviewTitle": "Yoʻqotilgan har bir megavatt-soatning sababi bor",
+      "overviewText": "Haqiqiy ishlab chiqarishni kutilgan bilan solishtiramiz, yoʻqotishlar yuz bergan uskunalar va davrlarni topamiz va xulosalarni dala ishlari bilan bogʻlaymiz.",
+      "cta": "Qayta tiklanuvchi energiya stansiyangiz vazifasini muhokama qilamiz",
+      "o1": "Ishlab chiqarish",
+      "o1Text": "Uchastkalar va davrlar boʻyicha haqiqiy va kutilgan",
+      "o2": "Tayyorlik",
+      "o2Text": "Invertorlar, trekerlar, turbinalar va ularni taʼmirlash",
+      "o3": "Akkumulyatorlar",
+      "o3Text": "Batareyalar holati va dispetcher buyruqlarining bajarilishi",
+      "s1": "Sabablar boʻyicha yoʻqotishlar",
+      "s1Text": "Yoʻqotishlarni ifloslanish, uskunalar, cheklovlar va maʼlumotlar boʻshliqlariga ajratish.",
+      "s2": "Dala ishlari ustuvorligi",
+      "s2Text": "Yoʻqotilgan energiya boʻyicha taʼmirlash va tozalash vazifalari, bajarilishi nazorati bilan.",
+      "s3": "Shamol qurilmalari samaradorligi",
+      "s3Text": "Quvvat egri chizigʻidan ogʻish va asosiy uzellarning takroriy nosozliklari.",
+      "s4": "Energiya akkumulyatorlari",
+      "s4Text": "Batareyalar holati, tayyorlik va dispetcher buyruqlarining bajarilishi."
+    },
+    "industrial": {
+      "title": "Sanoat energetikasi",
+      "lead": "Sanoat maydonchalarining xususiy generatsiyasi, qozonxonalari, siqilgan havosi, suvi va boshqa tizimlari uchun dasturiy taʼminot.",
+      "overviewTitle": "Maydoncha energetikasi ishlab chiqarish bilan bogʻliq holda",
+      "overviewText": "Energiya yoʻqotishlari va uskunalar muammolari oʻz vaqtida koʻrinishi uchun energotizimlar maʼlumotlarini ishlab chiqarish rejasi va texnik xizmat bilan bogʻlaymiz.",
+      "cta": "Maydonchangiz vazifasini muhokama qilamiz",
+      "o1": "Energiya",
+      "o1Text": "Bugʻ, elektr energiyasi va siqilgan havo balanslari",
+      "o2": "Uskunalar",
+      "o2Text": "Holat, takroriy ishlar va texnik xizmat",
+      "o3": "Jarayonlar",
+      "o3Text": "Ish rejimlari va texnologik maʼlumotlar",
+      "s1": "Energiya balanslari",
+      "s1Text": "Ishlab chiqarish rejasiga nisbatan bugʻ, elektr energiyasi, suv va siqilgan havo balanslari.",
+      "s2": "Uskunalar holati",
+      "s2Text": "Monitoring, degradatsiyaning dastlabki belgilari va texnik xizmatni muvofiqlashtirish.",
+      "s3": "Texnologik maʼlumotlar",
+      "s3Text": "Muhandislar va operatorlar uchun texnologik va laboratoriya maʼlumotlari bitta oynada.",
+      "s4": "Operativ hisobot",
+      "s4Text": "Qoʻlda koʻchirish oʻrniga maydoncha maʼlumotlaridan hisobotlar va sharhlar."
+    }
+  },
+  "images": {
+    "hero": {
+      "src": "assets/images/energy-region.webp",
+      "alt": "Issiqlik va gidro generatsiyasiga ega energetika hududi"
+    },
+    "proof": {
+      "src": "assets/images/contact-valley.webp",
+      "alt": "Togʻ vodiysidagi energetika infratuzilmasi"
+    },
+    "profile": {
+      "src": "assets/images/contact-valley.webp",
+      "alt": "Togʻ vodiysidagi energetika infratuzilmasi"
+    },
+    "logo": {
+      "src": "assets/brand/forge-meridian-ai-primary-horizontal-2048.png",
+      "alt": "Forge Meridian AI"
+    },
+    "logoDark": {
+      "src": "assets/brand/forge-meridian-ai-primary-horizontal-4096-on-dark.png",
+      "alt": "Forge Meridian AI"
+    },
+    "mark": {
+      "src": "assets/brand/forge-meridian-mark-64.png",
+      "alt": "Forge Meridian AI"
+    }
+  },
+  "companyShort": "Forge Meridian AI elektr stansiyalari va sanoat obyektlari uchun sanoat dasturiy taʼminoti va muhandislik sunʼiy intellektini ishlab chiqadi.",
+  "p3d": {
+    "s": [
+      "Signal",
+      "Podshipnik harorati oshmoqda",
+      "Qozon taʼminot nasosi trendida ogʻish bor. Tizim signalni qayd etadi va holat ochadi.",
+      "Kontekst",
+      "Butun blok maʼlumotlari",
+      "Trendlar, ishlar tarixi, hujjatlar va ish rejimi bitta vaqt shkalasida jamlanadi.",
+      "Tahlil",
+      "Sabab gipotezalari",
+      "Hisob-kitoblarni tekshirilgan kod bajaradi, SI maʼlumotlarni solishtiradi va oʻxshash holatlarni qidiradi.",
+      "Qaror",
+      "Qarorni muhandis qabul qiladi",
+      "Muhandis foydasiga va qarshi dalillarni koʻradi va ishni kelishadi. Naryad uskunaga yuboriladi, tizim kim va nima uchun qaror qilganini yozib qoʻyadi.",
+      "Natija",
+      "Samara maʼlumotlarda tekshirildi",
+      "Ishdan keyin nasos maʼlumotlari baza bilan solishtiriladi. Holat platformaga stansiya tajribasi sifatida qaytadi.",
+      "Aylantirish uchun barmoq bilan torting",
+      "-",
+      "Pauza",
+      "Ishga tushirish",
+      "Texnik xizmat va ishlar tarixi",
+      "Ombor va taʼminot",
+      "Laboratoriya va tahlillar",
+      "Hujjatlar va yoʻriqnomalar",
+      "Ishlab chiqaruvchi tavsiyalari",
+      "Gaz turbinasi",
+      "Generator",
+      "Utilizator qozon",
+      "Bugʻ turbinasi",
+      "Taʼminot nasosi",
+      "Platforma yadrosi",
+      "Muhandis qarori",
+      "Tekshirilgan natija",
+      "Stansiya tajribasi",
+      "Integratsiya",
+      "Hisob-kitoblar",
+      "SI",
+      "Texnik xizmat",
+      "Ombor",
+      "Laboratoriya",
+      "Hujjatlar",
+      "Ishlab chiqaruvchi",
+      "Quvvat",
+      "265 MVt",
+      "Chiqindi gaz",
+      "GT generatori",
+      "Yuklama",
+      "Chulgʻam",
+      "YuB bugʻ",
+      "124 bar, 565 °C",
+      "Chiqib ketuvchi gazlar",
+      "148 MVt",
+      "Vakuum",
+      "0,08 bar",
+      "BT generatori",
+      "Podshipnik",
+      "Tebranish",
+      "4,6 mm/s",
+      "Naryadlar",
+      "har bir pozitsiya boʻyicha",
+      "Diagnostika",
+      "hisobotlar va oʻlchovlar",
+      "Ehtiyot qismlar",
+      "qoldiq va muddatlar",
+      "Buyurtmalar",
+      "yetkazib berish holati",
+      "Yoʻriqnomalar",
+      "ekspluatatsiya",
+      "Jurnallar",
+      "operativ",
+      "Moy",
+      "namunalar tahlili",
+      "Suv va bugʻ",
+      "kimyoviy nazorat",
+      "Byulletenlar",
+      "servis",
+      "Egri chiziqlar",
+      "tavsiflar",
+      "<em>Shartli qiymatlar</em>",
+      "Naryad bajarildi",
+      "81 °C, oshmoqda",
+      "63 °C, meʼyorda"
+    ],
+    "hint": "Aylantirish uchun torting. Gʻildirak - masshtab.",
+    "note": "Bugʻ-gaz blokining shartli sxemasi, aniq stansiyaga bogʻlanmagan.",
+    "aria": "Bugʻ-gaz bloki va platformaning shartli 3D sxemasi",
+    "static": "Bugʻ-gaz bloki va muhandislik tahlili platformasining shartli sxemasi"
+  }
+}

@@ -1,0 +1,62 @@
+DirectoryIndex index.php index.html
+Options -Indexes -MultiViews
+
+# Чистые URL, SEO из конфига, единая 404
+
+ErrorDocument 404 /404.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # www -> основной домен. Ниже - переход на HTTPS, включить после установки сертификата
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+  RewriteRule ^api/lead\.php$ - [L]
+  RewriteRule ^api/ - [F,L]
+  RewriteRule ^data/ - [F,L]
+  RewriteRule ^partials/ - [F,L]
+  RewriteRule ^tools/ - [F,L]
+  RewriteRule ^(README|CHANGELOG)\.md$ - [F,L]
+
+  RewriteRule ^index\.php$ / [R=301,L,QSA]
+  RewriteRule ^favicon\.ico$ /assets/brand/forge-meridian-mark-64.png [L]
+
+  RewriteRule ^privacy/?$ privacy.php [L,QSA]
+  RewriteRule ^personal-data/?$ personal-data.php [L,QSA]
+  RewriteRule ^terms/?$ terms.php [L,QSA]
+  RewriteRule ^cookies/?$ cookies.php [L,QSA]
+  RewriteRule ^security/?$ security.php [L,QSA]
+  RewriteRule ^company/?$ company.php [L,QSA]
+  RewriteRule ^solutions/?$ solutions.php [L,QSA]
+  RewriteRule ^technology/?$ technology.php [L,QSA]
+  RewriteRule ^approach/?$ approach.php [L,QSA]
+  RewriteRule ^experience/?$ experience.php [L,QSA]
+  RewriteRule ^careers/?$ careers.php [L,QSA]
+  RewriteRule ^power-generation/?$ power-generation.php [L,QSA]
+  RewriteRule ^renewables/?$ renewables.php [L,QSA]
+  RewriteRule ^industrial/?$ industrial.php [L,QSA]
+  RewriteRule ^experience/([a-z0-9-]+)/?$ experience-case.php?id=$1 [L,QSA]
+  RewriteRule ^(gd|ceo|coo|cto|haide|hpo|ptel)/?$ person.php?role=$1 [L,QSA]
+  RewriteRule ^404/?$ 404.php [L,QSA]
+  
+  RewriteRule ^humans\.txt$ humans.php [L]
+  RewriteRule ^robots\.txt$ robots.php [L]
+  RewriteRule ^sitemap\.xml$ sitemap.php [L]
+  RewriteRule ^browserconfig\.xml$ browserconfig.php [L]
+  RewriteRule ^site\.webmanifest$ site.webmanifest.php [L]
+
+  RewriteCond %{DOCUMENT_ROOT}/data/people/$1.json -f
+  RewriteRule ^([a-z0-9-]+)/?$ person.php?id=$1 [L,QSA]
+
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ 404.php [L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json image/svg+xml
+</IfModule>

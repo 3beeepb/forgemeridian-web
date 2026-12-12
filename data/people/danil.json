@@ -1,0 +1,192 @@
+{
+  "id": "danil",
+  "name": "Danil Ivanov",
+  "givenName": "Danil",
+  "familyName": "Ivanov",
+  "initials": "DI",
+  "org": "Forge Meridian AI",
+  "email": "coo@forge-meridian.com",
+  "phone": "+998877465452",
+  "phoneLabel": "+998 87 746 54 52",
+  "website": "https://forge-meridian.com",
+  "websiteLabel": "forge-meridian.com",
+  "messageUrl": "https://wa.me/998877465452",
+  "telegram": "https://t.me/JustDanil",
+  "whatsapp": "https://wa.me/998877465452",
+  "linkedin": "https://www.linkedin.com/in/daniel-marketer",
+  "addressLocality": "Tashkent",
+  "addressCountry": "Uzbekistan",
+  "i18n": {
+    "en": {
+      "name": "Danil Ivanov",
+      "role": "Chief Operating Officer (COO)",
+      "available": "Project enquiries",
+      "quote": "Applied AI, product architecture, operations management",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Let’s discuss the task",
+      "contactIntro": "COO of Forge Meridian AI: operations, product strategy, the functional architecture of our solutions and how their delivery is organised.",
+      "region": "Central Asia / Europe",
+      "regionSmall": "Working internationally",
+      "hours": "Mon-Fri, Tashkent, UTC+5",
+      "hoursSmall": "Typical response within one business day",
+      "emailDetail": "Best for detailed enquiries",
+      "tags": [
+        {
+          "icon": "gear",
+          "label": "Operations",
+          "accent": true
+        },
+        {
+          "icon": "layers",
+          "label": "Product and AI architecture"
+        },
+        {
+          "icon": "chart",
+          "label": "Data and integrations"
+        }
+      ],
+      "bio": "More than 10 years in operations management, process redesign and the design of digital and AI systems in which the decision stays with a person. Founder and CEO of KAIVIX (since 2024), an enterprise AI platform and process automation company. Earlier: co-founder and COO of MFC (2018-2024), coordination and process work on power projects at Sputnik Group and Innovative Solutions (2013-2019), co-founder of NADO, digital products for B2B customers including power companies (2016-2019). At Forge Meridian AI he is responsible for operations, product strategy, the functional architecture of solutions and the organisation of their delivery.",
+      "highlights": [
+        {
+          "title": "KAIVIX Enterprise AI Operating System",
+          "meta": "KAIVIX, since 2024",
+          "text": "Author of the product: product concept, functional architecture, AI agent design, technical requirements and organisation of the development team."
+        },
+        {
+          "title": "AI-assisted optimisation of lithium extraction",
+          "meta": "Saneg, Uzbekistan",
+          "text": "Analysis of commissioning data, optimisation of dosing, eluate concentration and precipitation modes."
+        },
+        {
+          "title": "SAP integration and analytics",
+          "meta": "CIRO, El Salvador",
+          "text": "SAP integration, data models, forecasting and anomaly detection, management indicator models."
+        },
+        {
+          "title": "Power projects",
+          "meta": "Sputnik Group",
+          "text": "Project coordination on a captive power plant and gas turbine plant equipment, alignment of operational processes for a dispatch control system."
+        },
+        {
+          "title": "Agent infrastructure",
+          "meta": "ASG Compute",
+          "text": "MCP integrations, LLM inference API, agent budget management, SDK and documentation for agent systems."
+        }
+      ]
+    },
+    "ru": {
+      "name": "Данил Иванов",
+      "role": "Операционный директор (COO)",
+      "available": "Контакт по проектам",
+      "quote": "Прикладной ИИ, продуктовая архитектура, операционное управление",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Давайте обсудим задачу",
+      "contactIntro": "Операционный директор Forge Meridian AI: операционное управление, продуктовая стратегия, функциональная архитектура решений и организация их реализации.",
+      "region": "Центральная Азия / Европа",
+      "regionSmall": "Международные проекты",
+      "hours": "Пн-Пт, Ташкент, UTC+5",
+      "hoursSmall": "Обычно отвечаем в течение рабочего дня",
+      "emailDetail": "Для подробных запросов",
+      "tags": [
+        {
+          "icon": "gear",
+          "label": "Операционное управление",
+          "accent": true
+        },
+        {
+          "icon": "layers",
+          "label": "Продукт и архитектура ИИ"
+        },
+        {
+          "icon": "chart",
+          "label": "Данные и интеграции"
+        }
+      ],
+      "bio": "Более 10 лет в операционном управлении, перестройке процессов и проектировании цифровых и ИИ-систем, в которых решение остается за человеком. Основатель и CEO KAIVIX (с 2024 года) - корпоративная ИИ-платформа и автоматизация процессов. Ранее: сооснователь и операционный директор MFC (2018-2024), координация и процессная часть энергетических проектов в ГП «Спутник» и «Инновационных решениях» (2013-2019), сооснователь NADO - цифровые продукты для B2B-заказчиков, включая энергетику (2016-2019). В Forge Meridian AI отвечает за операционное управление, продуктовую стратегию, функциональную архитектуру решений и организацию их реализации.",
+      "highlights": [
+        {
+          "title": "KAIVIX Enterprise AI Operating System",
+          "meta": "KAIVIX, с 2024",
+          "text": "Автор продукта: продуктовая концепция, функциональная архитектура, проектирование ИИ-агентов, технические требования и организация команды разработки."
+        },
+        {
+          "title": "Оптимизация извлечения лития с помощью ИИ",
+          "meta": "Saneg, Узбекистан",
+          "text": "Анализ данных пусконаладки, оптимизация режимов дозирования, концентрирования элюата и осаждения."
+        },
+        {
+          "title": "Интеграция SAP и аналитика",
+          "meta": "CIRO, Сальвадор",
+          "text": "Интеграция SAP, модели данных, прогнозирование и поиск аномалий, модели управленческих показателей."
+        },
+        {
+          "title": "Энергетические проекты",
+          "meta": "ГП «Спутник»",
+          "text": "Координация проектов энергоцентра и оборудования ГТЭС, согласование эксплуатационных процессов для АСОДУ ЦИТС."
+        },
+        {
+          "title": "Инфраструктура для ИИ-агентов",
+          "meta": "ASG Compute",
+          "text": "MCP-интеграции, LLM Inference API, управление бюджетами агентов, SDK и документация для агентных систем."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Danil Ivanov",
+      "role": "Operatsion direktor (COO)",
+      "available": "Loyihalar boʻyicha aloqa",
+      "quote": "Amaliy SI, mahsulot arxitekturasi, operatsion boshqaruv",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Vazifani muhokama qilaylik",
+      "contactIntro": "Forge Meridian AI operatsion direktori: operatsion boshqaruv, mahsulot strategiyasi, yechimlarning funksional arxitekturasi va ularni amalga oshirishni tashkil etish.",
+      "region": "Markaziy Osiyo / Yevropa",
+      "regionSmall": "Xalqaro loyihalar",
+      "hours": "Du-Ju, Toshkent, UTC+5",
+      "hoursSmall": "Odatda bir ish kuni ichida javob beradi",
+      "emailDetail": "Batafsil soʻrovlar uchun",
+      "tags": [
+        {
+          "icon": "gear",
+          "label": "Operatsion boshqaruv",
+          "accent": true
+        },
+        {
+          "icon": "layers",
+          "label": "Mahsulot va SI arxitekturasi"
+        },
+        {
+          "icon": "chart",
+          "label": "Maʼlumotlar va integratsiyalar"
+        }
+      ],
+      "bio": "Operatsion boshqaruv, jarayonlarni qayta qurish va qaror inson ixtiyorida qoladigan raqamli va SI tizimlarini loyihalashda 10 yildan ortiq. KAIVIX asoschisi va CEO (2024-yildan) - korporativ SI platformasi va jarayonlarni avtomatlashtirish. Ilgari: MFC hammuassisi va operatsion direktori (2018-2024), “Sputnik” GP va “Innovatsion yechimlar” da energetika loyihalarini muvofiqlashtirish va jarayonlar qismi (2013-2019), NADO hammuassisi - B2B buyurtmachilar, jumladan energetika uchun raqamli mahsulotlar (2016-2019). Forge Meridian AI da operatsion boshqaruv, mahsulot strategiyasi, yechimlarning funksional arxitekturasi va ularni amalga oshirishni tashkil etish uchun masʼul.",
+      "highlights": [
+        {
+          "title": "KAIVIX Enterprise AI Operating System",
+          "meta": "KAIVIX, 2024-yildan",
+          "text": "Mahsulot muallifi: mahsulot konsepsiyasi, funksional arxitektura, SI agentlarini loyihalash, texnik talablar va ishlab chiqish jamoasini tashkil etish."
+        },
+        {
+          "title": "Litiy ajratib olishni SI yordamida optimallashtirish",
+          "meta": "Saneg, Oʻzbekiston",
+          "text": "Ishga tushirish-sozlash maʼlumotlarini tahlil qilish, dozalash, eluatni konsentratsiyalash va choʻktirish rejimlarini optimallashtirish."
+        },
+        {
+          "title": "SAP integratsiyasi va tahlil",
+          "meta": "CIRO, Salvador",
+          "text": "SAP integratsiyasi, maʼlumotlar modellari, prognozlash va anomaliyalarni aniqlash, boshqaruv koʻrsatkichlari modellari."
+        },
+        {
+          "title": "Energetika loyihalari",
+          "meta": "“Sputnik” GP",
+          "text": "Energomarkaz va GTES uskunalari loyihalarini muvofiqlashtirish, operativ dispetcherlik tizimi uchun ekspluatatsiya jarayonlarini kelishish."
+        },
+        {
+          "title": "SI agentlari uchun infratuzilma",
+          "meta": "ASG Compute",
+          "text": "MCP integratsiyalari, LLM Inference API, agentlar byudjetini boshqarish, agent tizimlari uchun SDK va hujjatlar."
+        }
+      ]
+    }
+  }
+}

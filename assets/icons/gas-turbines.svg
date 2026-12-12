@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <g stroke="#08675d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="24" r="18"/>
+    <circle cx="24" cy="24" r="6"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45" transform="rotate(36 24 24)"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45" transform="rotate(72 24 24)"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45" transform="rotate(108 24 24)"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45" transform="rotate(144 24 24)"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45" transform="rotate(180 24 24)"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45" transform="rotate(216 24 24)"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45" transform="rotate(252 24 24)"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45" transform="rotate(288 24 24)"/>
+    <path d="M22.15 18.3C19.8 14.4 19.3 10.2 20 6.45" transform="rotate(324 24 24)"/>
+  </g>
+</svg>

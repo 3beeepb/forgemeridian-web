@@ -1,0 +1,172 @@
+{
+  "id": "aidar",
+  "name": "Aidar Sabirov",
+  "givenName": "Aidar",
+  "familyName": "Sabirov",
+  "initials": "AS",
+  "org": "Forge Meridian AI",
+  "website": "https://forge-meridian.com",
+  "websiteLabel": "forge-meridian.com",
+  "linkedin": "https://www.linkedin.com/in/aidarsabirov/",
+  "addressLocality": "Tashkent",
+  "addressCountry": "Uzbekistan",
+  "i18n": {
+    "en": {
+      "name": "Aidar Sabirov",
+      "role": "Head of AI Infrastructure & Technology Partnerships",
+      "available": "Project enquiries",
+      "quote": "GPU computing, AI infrastructure, technology partnerships",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Let’s discuss the task",
+      "contactIntro": "At Forge Meridian AI he is responsible for the strategy of AI compute infrastructure, the choice of technology solutions and technology partnerships.",
+      "region": "Central Asia / Europe",
+      "regionSmall": "Working internationally",
+      "hours": "Mon-Fri, Tashkent, UTC+5",
+      "hoursSmall": "Typical response within one business day",
+      "emailDetail": "Best for detailed enquiries",
+      "tags": [
+        {
+          "icon": "layers",
+          "label": "GPU infrastructure",
+          "accent": true
+        },
+        {
+          "icon": "gauge",
+          "label": "High-performance computing"
+        },
+        {
+          "icon": "users",
+          "label": "Technology partnerships"
+        }
+      ],
+      "bio": "Specialist in high-performance compute infrastructure, AI product development and international technology partnerships. Co-founder and CEO of ASG Compute, member of NVIDIA VC Alliance. Earlier: Head of Venture Builder at WebWise Capital, co-founder and CEO of Antipad, EYWA / CrossCurve. Mentor and investor at XFounders Accelerator. Worked with the team on CIRO and ASG Compute projects.",
+      "highlights": [
+        {
+          "title": "ASG Infrastructure",
+          "meta": "ASG Compute",
+          "text": "GPU configurations on NVIDIA H200, B200 and B300 for training, inference and orchestration of AI workloads: HGX platforms, NVLink and InfiniBand, capacity planning, data localisation."
+        },
+        {
+          "title": "ASG Optify",
+          "meta": "ASG Compute, public tool",
+          "text": "GPU infrastructure planning for language models: VRAM requirements, performance and inference cost estimates."
+        },
+        {
+          "title": "Agent products",
+          "meta": "ASG Compute",
+          "text": "Product development, GPU infrastructure and partnerships for ASG Agent Cloud and ASG Card."
+        },
+        {
+          "title": "Compute for analytics projects",
+          "meta": "CIRO, El Salvador",
+          "text": "Compute infrastructure for AI workloads in analytics platform projects."
+        }
+      ]
+    },
+    "ru": {
+      "name": "Айдар Сабиров",
+      "role": "Руководитель ИИ-инфраструктуры и технологических партнерств",
+      "available": "Контакт по проектам",
+      "quote": "GPU-вычисления, ИИ-инфраструктура, технологические партнерства",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Давайте обсудим задачу",
+      "contactIntro": "В Forge Meridian AI отвечает за стратегию вычислительной ИИ-инфраструктуры, подбор технологических решений и развитие партнерств.",
+      "region": "Центральная Азия / Европа",
+      "regionSmall": "Международные проекты",
+      "hours": "Пн-Пт, Ташкент, UTC+5",
+      "hoursSmall": "Обычно отвечаем в течение рабочего дня",
+      "emailDetail": "Для подробных запросов",
+      "tags": [
+        {
+          "icon": "layers",
+          "label": "GPU-инфраструктура",
+          "accent": true
+        },
+        {
+          "icon": "gauge",
+          "label": "Высокопроизводительные вычисления"
+        },
+        {
+          "icon": "users",
+          "label": "Технологические партнерства"
+        }
+      ],
+      "bio": "Специалист по высокопроизводительной вычислительной инфраструктуре, развитию ИИ-продуктов и международным технологическим партнерствам. Сооснователь и CEO ASG Compute, участник NVIDIA VC Alliance. Ранее: Head of Venture Builder в WebWise Capital, сооснователь и CEO Antipad, EYWA / CrossCurve. Ментор и инвестор XFounders Accelerator. Вместе с командой работал в проектах CIRO и ASG Compute.",
+      "highlights": [
+        {
+          "title": "ASG Infrastructure",
+          "meta": "ASG Compute",
+          "text": "GPU-конфигурации на NVIDIA H200, B200 и B300 для обучения, инференса и оркестрации ИИ-нагрузок: платформы HGX, NVLink и InfiniBand, планирование мощностей, локализация данных."
+        },
+        {
+          "title": "ASG Optify",
+          "meta": "ASG Compute, публичный инструмент",
+          "text": "Планирование GPU-инфраструктуры под языковые модели: потребность в видеопамяти, производительность и стоимость инференса."
+        },
+        {
+          "title": "Агентные продукты",
+          "meta": "ASG Compute",
+          "text": "Развитие продукта, GPU-инфраструктура и партнерства для ASG Agent Cloud и ASG Card."
+        },
+        {
+          "title": "Вычисления для аналитических проектов",
+          "meta": "CIRO, Сальвадор",
+          "text": "Вычислительная инфраструктура для задач ИИ в проектах аналитических платформ."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Aydar Sabirov",
+      "role": "SI infratuzilmasi va texnologik hamkorliklar rahbari",
+      "available": "Loyihalar boʻyicha aloqa",
+      "quote": "GPU hisoblash, SI infratuzilmasi, texnologik hamkorliklar",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Vazifani muhokama qilaylik",
+      "contactIntro": "Forge Meridian AI da hisoblash SI infratuzilmasi strategiyasi, texnologik yechimlarni tanlash va hamkorliklarni rivojlantirish uchun masʼul.",
+      "region": "Markaziy Osiyo / Yevropa",
+      "regionSmall": "Xalqaro loyihalar",
+      "hours": "Du-Ju, Toshkent, UTC+5",
+      "hoursSmall": "Odatda bir ish kuni ichida javob beradi",
+      "emailDetail": "Batafsil soʻrovlar uchun",
+      "tags": [
+        {
+          "icon": "layers",
+          "label": "GPU infratuzilmasi",
+          "accent": true
+        },
+        {
+          "icon": "gauge",
+          "label": "Yuqori unumli hisoblash"
+        },
+        {
+          "icon": "users",
+          "label": "Texnologik hamkorliklar"
+        }
+      ],
+      "bio": "Yuqori unumli hisoblash infratuzilmasi, SI mahsulotlarini rivojlantirish va xalqaro texnologik hamkorliklar boʻyicha mutaxassis. ASG Compute hammuassisi va CEO, NVIDIA VC Alliance ishtirokchisi. Ilgari: WebWise Capital da Head of Venture Builder, Antipad hammuassisi va CEO, EYWA / CrossCurve. XFounders Accelerator mentori va investori. Jamoa bilan birga CIRO va ASG Compute loyihalarida ishlagan.",
+      "highlights": [
+        {
+          "title": "ASG Infrastructure",
+          "meta": "ASG Compute",
+          "text": "SI yuklamalarini oʻqitish, inferens va orkestratsiya qilish uchun NVIDIA H200, B200 va B300 asosidagi GPU konfiguratsiyalari: HGX platformalari, NVLink va InfiniBand, quvvatlarni rejalashtirish, maʼlumotlarni mahalliylashtirish."
+        },
+        {
+          "title": "ASG Optify",
+          "meta": "ASG Compute, ommaviy vosita",
+          "text": "Til modellari uchun GPU infratuzilmasini rejalashtirish: video xotira ehtiyoji, unumdorlik va inferens narxini baholash."
+        },
+        {
+          "title": "Agent mahsulotlari",
+          "meta": "ASG Compute",
+          "text": "ASG Agent Cloud va ASG Card uchun mahsulotni rivojlantirish, GPU infratuzilmasi va hamkorliklar."
+        },
+        {
+          "title": "Tahliliy loyihalar uchun hisoblash",
+          "meta": "CIRO, Salvador",
+          "text": "Tahliliy platformalar loyihalarida SI vazifalari uchun hisoblash infratuzilmasi."
+        }
+      ]
+    }
+  },
+  "email": "infrastructure@forge-meridian.com"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "alexander-ponomarev",
+  "name": "Alexander Ponomarev",
+  "givenName": "Alexander",
+  "familyName": "Ponomarev",
+  "initials": "AP",
+  "org": "Forge Meridian AI",
+  "website": "https://forge-meridian.com",
+  "websiteLabel": "forge-meridian.com",
+  "addressLocality": "Tashkent",
+  "addressCountry": "Uzbekistan",
+  "i18n": {
+    "en": {
+      "name": "Alexander Ponomarev",
+      "role": "Head of Industrial Engineering & Process Equipment",
+      "available": "Project enquiries",
+      "quote": "Industrial engineering, process equipment, equipment design",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Let’s discuss the task",
+      "contactIntro": "At Forge Meridian AI he covers process equipment and industrial engineering: how plant equipment, process modes and documentation are described and checked.",
+      "region": "Central Asia / Europe",
+      "regionSmall": "Working internationally",
+      "hours": "Mon-Fri, Tashkent, UTC+5",
+      "hoursSmall": "Typical response within one business day",
+      "emailDetail": "Best for detailed enquiries",
+      "tags": [
+        {
+          "icon": "gear",
+          "label": "Industrial engineering",
+          "accent": true
+        },
+        {
+          "icon": "factory",
+          "label": "Power and process equipment"
+        },
+        {
+          "icon": "document",
+          "label": "Design documentation"
+        }
+      ],
+      "bio": "More than 20 years designing equipment for the fuel and energy sector and chemical plants: design, operating and process documentation. Technical Director of NOVUS-PROM, Perm. Auxiliary systems for gas compressor units and gas turbine power plants of 10-110 MW, produced water treatment units, sorption complexes and modular equipment. Design documentation to ESKD, technical specifications, test programmes and methods.",
+      "highlights": [
+        {
+          "title": "Gas compressor and gas turbine plant auxiliary systems",
+          "meta": "NOVUS-PROM",
+          "text": "Cooling, fuel gas, air intake and exhaust systems, enclosures with HVAC, control and auxiliary modules for 10-110 MW units."
+        },
+        {
+          "title": "Produced water treatment",
+          "meta": "NOVUS-PROM, LUKOIL-Perm, LUKOIL-Komi",
+          "text": "Units with rotary coalescing separators: design and operating documentation, basic design for Yarega."
+        },
+        {
+          "title": "Sorption complexes and modular equipment",
+          "meta": "NOVUS-PROM",
+          "text": "Process solutions and design documentation for lithium and iodine sorption complexes and modular units."
+        },
+        {
+          "title": "Lithium extraction plant",
+          "meta": "Saneg, Uzbekistan",
+          "text": "Process technology and commissioning support for a plant extracting lithium from produced water."
+        }
+      ]
+    },
+    "ru": {
+      "name": "Александр Пономарев",
+      "role": "Руководитель промышленного инжиниринга и технологического оборудования",
+      "available": "Контакт по проектам",
+      "quote": "Промышленный инжиниринг, технологическое оборудование, разработка оборудования",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Давайте обсудим задачу",
+      "contactIntro": "В Forge Meridian AI отвечает за технологическое оборудование и промышленный инжиниринг: как описываются и проверяются оборудование, режимы и документация объекта.",
+      "region": "Центральная Азия / Европа",
+      "regionSmall": "Международные проекты",
+      "hours": "Пн-Пт, Ташкент, UTC+5",
+      "hoursSmall": "Обычно отвечаем в течение рабочего дня",
+      "emailDetail": "Для подробных запросов",
+      "tags": [
+        {
+          "icon": "gear",
+          "label": "Промышленный инжиниринг",
+          "accent": true
+        },
+        {
+          "icon": "factory",
+          "label": "Оборудование ТЭК"
+        },
+        {
+          "icon": "document",
+          "label": "Конструкторская документация"
+        }
+      ],
+      "bio": "Более 20 лет разработки оборудования для ТЭК и химических производств: конструкторская, эксплуатационная и технологическая документация. Технический директор ООО «НОВУС-ПРОМ», Пермь. Вспомогательные системы ГПА и ГТЭС мощностью 10-110 МВт, установки очистки подтоварной воды, сорбционные комплексы и модульное оборудование. КД по ЕСКД, технические условия, программы и методики испытаний.",
+      "highlights": [
+        {
+          "title": "Вспомогательные системы ГПА и ГТЭС",
+          "meta": "НОВУС-ПРОМ",
+          "text": "Системы охлаждения, топливного газа, воздухозаборные устройства и выхлоп, укрытия с ОВиК, блоки управления и вспомогательные модули для агрегатов 10-110 МВт."
+        },
+        {
+          "title": "Очистка подтоварной воды",
+          "meta": "НОВУС-ПРОМ, ЛУКОЙЛ-Пермь, ЛУКОЙЛ-Коми",
+          "text": "Установки на роторных коалесцирующих сепараторах: КД и ЭД, технический проект для Яреги."
+        },
+        {
+          "title": "Сорбционные комплексы и модульное оборудование",
+          "meta": "НОВУС-ПРОМ",
+          "text": "Проектные решения и КД для сорбционных комплексов лития и йода и модульных установок."
+        },
+        {
+          "title": "Установка извлечения лития",
+          "meta": "Saneg, Узбекистан",
+          "text": "Технология процесса и сопровождение пусконаладки установки извлечения лития из подтоварной воды."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Aleksandr Ponomaryov",
+      "role": "Sanoat injiniringi va texnologik uskunalar rahbari",
+      "available": "Loyihalar boʻyicha aloqa",
+      "quote": "Sanoat injiniringi, texnologik uskunalar, uskunalarni ishlab chiqish",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Vazifani muhokama qilaylik",
+      "contactIntro": "Forge Meridian AI da texnologik uskunalar va sanoat injiniringi uchun masʼul: obyekt uskunalari, rejimlari va hujjatlari qanday tavsiflanishi va tekshirilishi.",
+      "region": "Markaziy Osiyo / Yevropa",
+      "regionSmall": "Xalqaro loyihalar",
+      "hours": "Du-Ju, Toshkent, UTC+5",
+      "hoursSmall": "Odatda bir ish kuni ichida javob beradi",
+      "emailDetail": "Batafsil soʻrovlar uchun",
+      "tags": [
+        {
+          "icon": "gear",
+          "label": "Sanoat injiniringi",
+          "accent": true
+        },
+        {
+          "icon": "factory",
+          "label": "YoEK uskunalari"
+        },
+        {
+          "icon": "document",
+          "label": "Konstruktorlik hujjatlari"
+        }
+      ],
+      "bio": "Yoqilgʻi-energetika kompleksi va kimyo ishlab chiqarishlari uchun uskunalarni ishlab chiqishda 20 yildan ortiq: konstruktorlik, ekspluatatsiya va texnologik hujjatlar. “NOVUS-PROM” MChJ texnik direktori, Perm. 10-110 MVt quvvatli GHA va GTES yordamchi tizimlari, yoʻldosh suvni tozalash qurilmalari, sorbsion komplekslar va modulli uskunalar. YeSKD boʻyicha konstruktorlik hujjatlari, texnik shartlar, sinov dasturlari va metodikalari.",
+      "highlights": [
+        {
+          "title": "GHA va GTES yordamchi tizimlari",
+          "meta": "NOVUS-PROM",
+          "text": "10-110 MVt agregatlar uchun sovutish, yoqilgʻi gazi, havo olish va chiqindi gaz tizimlari, ventilyatsiyali boshpanalar, boshqaruv bloklari va yordamchi modullar."
+        },
+        {
+          "title": "Yoʻldosh suvni tozalash",
+          "meta": "NOVUS-PROM, LUKOIL-Perm, LUKOIL-Komi",
+          "text": "Rotorli koalessirlovchi separatorlardagi qurilmalar: konstruktorlik va ekspluatatsiya hujjatlari, Yarega uchun texnik loyiha."
+        },
+        {
+          "title": "Sorbsion komplekslar va modulli uskunalar",
+          "meta": "NOVUS-PROM",
+          "text": "Litiy va yod sorbsion komplekslari va modulli qurilmalar uchun loyiha yechimlari va konstruktorlik hujjatlari."
+        },
+        {
+          "title": "Litiy ajratib olish qurilmasi",
+          "meta": "Saneg, Oʻzbekiston",
+          "text": "Yoʻldosh suvdan litiy ajratib olish qurilmasining jarayon texnologiyasi va ishga tushirish-sozlashni kuzatib borish."
+        }
+      ]
+    }
+  },
+  "email": "industrial@forge-meridian.com"
+}
