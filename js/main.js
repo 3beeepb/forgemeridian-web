@@ -247,7 +247,10 @@
     }
     renderLegal();
     const pathName = location.pathname === "/" ? "/" : location.pathname.replace(/\/$/, "");
-    const canonicalHref = location.origin + pathName + "?lang=" + encodeURIComponent(current);
+    const homeSlug = pathName.replace(/^\//, "");
+    const homeSections = ["industries", "contacts", "how-we-work", "plant-rules", "cases"];
+    const canonicalPath = document.body.dataset.page === "home" && homeSections.indexOf(homeSlug) !== -1 ? "/" : pathName;
+    const canonicalHref = location.origin + canonicalPath;
     const canonicalLink = document.querySelector('link[rel="canonical"]');
     if (canonicalLink) canonicalLink.href = canonicalHref;
     const ogUrl = document.querySelector('meta[property="og:url"]');
@@ -267,14 +270,14 @@
     if (twDesc) twDesc.setAttribute("content", descText);
   }
 
-  // Страницы рендерятся на сервере, поэтому язык меняется перезагрузкой с ?lang=.
+  // Страницы рендерятся на сервере. Язык пишется в cookie и страница открывается заново без ?lang=.
   function setLanguage(lang) {
     if (!lang || lang === GM.lang) return;
     const cookieName = GM.langCookie || "forge-lang";
     const maxAge = (Number(GM.langCookieDays) || 365) * 24 * 3600;
     document.cookie = cookieName + "=2." + lang + ";path=/;max-age=" + maxAge + ";samesite=lax";
     const url = new URL(window.location.href);
-    url.searchParams.set("lang", lang);
+    url.searchParams.delete("lang");
     window.location.href = url.toString();
   }
 
@@ -332,6 +335,54 @@
       if (target) target.scrollIntoView({ behavior: "smooth" });
     });
   });
+
+  const homeSections = ["industries", "contacts", "how-we-work", "plant-rules", "cases"];
+  const legacyHomeSections = { approach: "how-we-work", security: "plant-rules" };
+  function homeSectionSlug(pathname) {
+    const slug = String(pathname || "/").replace(/\/$/, "").replace(/^\//, "");
+    return homeSections.indexOf(slug) === -1 ? "" : slug;
+  }
+  function scrollHomeSection(slug, smooth) {
+    const target = document.getElementById(slug);
+    if (!target) return;
+    target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+  }
+  function placeHomeSection(smooth) {
+    if (document.body.dataset.page !== "home") return "";
+    let slug = homeSectionSlug(location.pathname);
+    if (!slug && location.hash) {
+      const hash = location.hash.replace(/^#/, "");
+      slug = legacyHomeSections[hash] || (homeSections.indexOf(hash) === -1 ? "" : hash);
+      if (slug) history.replaceState({ homeSection: slug }, "", "/" + slug + location.search);
+    }
+    if (!slug) return "";
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    scrollHomeSection(slug, smooth);
+    return slug;
+  }
+  if (document.body.dataset.page === "home") {
+    placeHomeSection(false);
+    requestAnimationFrame(function () { placeHomeSection(false); });
+    window.addEventListener("load", function () { placeHomeSection(false); });
+    document.addEventListener("click", function (event) {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest("a[href]");
+      if (!link || link.target === "_blank" || link.origin !== location.origin) return;
+      const slug = homeSectionSlug(link.pathname);
+      if (!slug) return;
+      event.preventDefault();
+      closeMenu();
+      if (homeSectionSlug(location.pathname) !== slug) {
+        history.pushState({ homeSection: slug }, "", link.pathname + link.search);
+      }
+      scrollHomeSection(slug, true);
+    });
+    window.addEventListener("popstate", function () {
+      const slug = homeSectionSlug(location.pathname);
+      if (slug) scrollHomeSection(slug, true);
+      else window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
 
   const dialog = document.querySelector(".contact-dialog");
   document.querySelectorAll("[data-open-contact]").forEach(function (button) {

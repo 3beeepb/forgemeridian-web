@@ -76,6 +76,11 @@ if (preg_match('#^/([a-z0-9-]+)/?$#', $path, $match) && is_file($root . '/data/p
     return true;
 }
 
+if (preg_match('#^/(industries|contacts|how-we-work|plant-rules|cases)/?$#', $path)) {
+    require $root . '/index.php';
+    return true;
+}
+
 if ($path === '/') {
     require $root . '/index.php';
     return true;

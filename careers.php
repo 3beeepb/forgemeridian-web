@@ -23,8 +23,11 @@ $applyBtn = '<a class="button button-ghost" href="mailto:' . fm_e($mail) . '"><s
       </div>
     </div>
   </section>
-  <section class="cta-section section reveal">
-    <div><p class="eyebrow light"><span></span><b><?= fm_e(fm_t($fmP . '.applyTitle')) ?></b></p><h2><?= fm_e(fm_t($fmP . '.applyText')) ?></h2></div>
+  <section class="cta-section cta-apply section reveal">
+    <div>
+      <p class="eyebrow light"><span></span><b><?= fm_e(fm_t($fmP . '.applyTitle')) ?></b></p>
+      <p class="cta-apply-text"><?= str_replace(fm_e($mail), '<a class="cta-mail" href="mailto:' . fm_e($mail) . '">' . fm_e($mail) . '</a>', fm_e(fm_t($fmP . '.applyText'))) ?></p>
+    </div>
     <a class="button button-accent" href="mailto:<?= fm_e($mail) ?>"><span><?= fm_e(fm_t($fmP . '.apply')) ?></span><?= fm_arrow() ?></a>
   </section>
 </main>

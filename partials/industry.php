@@ -36,13 +36,15 @@ require __DIR__ . '/header.php';
   <section class="industry-detail-hero">
     <img class="industry-detail-image" src="<?= fm_e($industry['image']) ?>" alt="<?= fm_e(fm_t($field('title'))) ?>" data-i18n-alt="<?= fm_e($field('title')) ?>">
     <div class="industry-detail-overlay"></div>
-    <div class="industry-detail-copy reveal">
-      <a class="industry-back" href="/#industries"><svg viewBox="0 0 24 24"><use href="#arrow"/></svg><span data-i18n="industry.common.back"><?= fm_e(fm_t('industry.common.back')) ?></span></a>
-      <img class="industry-detail-icon" src="<?= fm_e($industry['icon']) ?>" alt="">
-      <p class="eyebrow light"><span></span><b data-i18n="industry.common.kicker"><?= fm_e(fm_t('industry.common.kicker')) ?></b></p>
-      <h1 data-i18n="<?= fm_e($field('title')) ?>"><?= fm_e(fm_t($field('title'))) ?></h1>
-      <p data-i18n="<?= fm_e($field('lead')) ?>"><?= fm_e(fm_t($field('lead'))) ?></p>
-      <button class="button button-accent" type="button" data-open-contact><span data-i18n="ui.discuss"><?= fm_e(fm_t('ui.discuss')) ?></span><svg class="dir-flip" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
+    <div class="section">
+      <div class="industry-detail-copy reveal">
+        <a class="industry-back" href="/industries"><svg viewBox="0 0 24 24"><use href="#arrow"/></svg><span data-i18n="industry.common.back"><?= fm_e(fm_t('industry.common.back')) ?></span></a>
+        <img class="industry-detail-icon" src="<?= fm_e($industry['icon']) ?>" alt="">
+        <p class="eyebrow light"><span></span><b data-i18n="industry.common.kicker"><?= fm_e(fm_t('industry.common.kicker')) ?></b></p>
+        <h1 data-i18n="<?= fm_e($field('title')) ?>"><?= fm_e(fm_t($field('title'))) ?></h1>
+        <p data-i18n="<?= fm_e($field('lead')) ?>"><?= fm_e(fm_t($field('lead'))) ?></p>
+        <button class="button button-accent" type="button" data-open-contact><span data-i18n="ui.discuss"><?= fm_e(fm_t('ui.discuss')) ?></span><svg class="dir-flip" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
+      </div>
     </div>
   </section>
   <section class="industry-overview section">

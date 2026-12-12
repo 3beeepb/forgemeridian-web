@@ -33,28 +33,14 @@ foreach (fm_people_ids() as $id) {
     $pages[] = ['path' => fm_person_public_path($id), 'changefreq' => 'monthly', 'priority' => '0.6'];
 }
 
-$langs = fm_languages();
-$defaultLang = (string)fm_cfg('default_lang', 'en');
-if (!isset($langs[$defaultLang])) {
-    $defaultLang = (string)array_key_first($langs);
-}
-
 echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">' . "\n";
+echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
 
 foreach ($pages as $page) {
     $path = $page['path'] === '/' ? '/' : $page['path'];
-    $base = $siteUrl . $path;
-    $loc = $base . '?lang=' . rawurlencode($defaultLang);
+    $loc = $siteUrl . $path;
     echo "  <url>\n";
     echo '    <loc>' . htmlspecialchars($loc, ENT_XML1 | ENT_QUOTES, 'UTF-8') . "</loc>\n";
-    foreach ($langs as $code => $meta) {
-        $href = $base . '?lang=' . rawurlencode($code);
-        $hl = (string)($meta['html'] ?? $code);
-        echo '    <xhtml:link rel="alternate" hreflang="' . htmlspecialchars($hl, ENT_XML1 | ENT_QUOTES, 'UTF-8') . '" href="' . htmlspecialchars($href, ENT_XML1 | ENT_QUOTES, 'UTF-8') . "\"/>\n";
-    }
-    $xdefault = $base . '?lang=' . rawurlencode($defaultLang);
-    echo '    <xhtml:link rel="alternate" hreflang="x-default" href="' . htmlspecialchars($xdefault, ENT_XML1 | ENT_QUOTES, 'UTF-8') . "\"/>\n";
     echo '    <lastmod>' . $today . "</lastmod>\n";
     echo '    <changefreq>' . $page['changefreq'] . "</changefreq>\n";
     echo '    <priority>' . $page['priority'] . "</priority>\n";

@@ -9,8 +9,9 @@ $fmDoc = $fmDoc ?? '';
 $fmIndustry = $fmIndustry ?? '';
 $fmCase = $fmCase ?? '';
 $lang = fm_lang();
+fm_redirect_without_lang_query();
 $canonicalBase = fm_url($fmCanonicalPath);
-$canonical = $canonicalBase . (str_contains($canonicalBase, '?') ? '&' : '?') . 'lang=' . rawurlencode($lang);
+$canonical = $canonicalBase;
 $ogLocales = ['en' => 'en_US', 'ru' => 'ru_RU', 'uz' => 'uz_UZ', 'ar' => 'ar_AR', 'zh' => 'zh_CN'];
 $ogImage = fm_url(fm_img('logo', 'src', 'assets/brand/forge-meridian-ai-primary-horizontal-2048.png'));
 $profileImage = fm_public(fm_img('profile', 'src', 'assets/images/contact-valley.webp'));
@@ -46,10 +47,7 @@ $jsonLd = [
   <meta name="description" content="<?= fm_e($fmDescription) ?>">
   <meta name="robots" content="<?= fm_e($fmRobots) ?>">
   <link rel="canonical" href="<?= fm_e($canonical) ?>">
-<?php foreach (fm_languages() as $code => $meta): ?>
-  <link rel="alternate" hreflang="<?= fm_e((string)$meta['html']) ?>" href="<?= fm_e($canonicalBase . '?lang=' . $code) ?>">
-<?php endforeach; ?>
-  <link rel="alternate" hreflang="x-default" href="<?= fm_e($canonicalBase . '?lang=' . (string)fm_cfg('default_lang')) ?>">
+  <link rel="alternate" hreflang="x-default" href="<?= fm_e($canonicalBase) ?>">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="<?= fm_e((string)fm_cfg('site_name')) ?>">
   <meta property="og:title" content="<?= fm_e($fmTitle) ?>">

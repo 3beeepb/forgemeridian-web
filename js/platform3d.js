@@ -32,7 +32,7 @@ const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
 const scene=new THREE.Scene();scene.fog=new THREE.Fog(0x022b28,44,90);
 const cam=new THREE.PerspectiveCamera(38,1,0.1,200);
-const ctl=new THREE.OrbitControls(cam,cv);ctl.enableDamping=true;ctl.dampingFactor=.06;ctl.target.set(0,6.6,0);ctl.minDistance=16;ctl.maxDistance=60;ctl.maxPolarAngle=Math.PI*.47;ctl.enablePan=false;ctl.autoRotate=false;ctl.autoRotateSpeed=.35;
+const ctl=new THREE.OrbitControls(cam,cv);ctl.enableDamping=true;ctl.dampingFactor=.06;ctl.target.set(0,6.6,0);ctl.minDistance=16;ctl.maxDistance=60;ctl.maxPolarAngle=Math.PI*.47;ctl.enablePan=false;ctl.enableZoom=false;ctl.autoRotate=false;ctl.autoRotateSpeed=.35;
 scene.add(new THREE.HemisphereLight(0xcff5ea,0x01201d,.9));const dl=new THREE.DirectionalLight(0xffffff,.75);dl.position.set(8,16,10);scene.add(dl);
 const grid=new THREE.GridHelper(44,44,C.grn,C.grn);grid.material.transparent=true;grid.material.opacity=.35;scene.add(grid);
 const floor=new THREE.Mesh(new THREE.CircleGeometry(22,64),new THREE.MeshBasicMaterial({color:0x01231f,transparent:true,opacity:.6}));floor.rotation.x=-Math.PI/2;floor.position.y=-.01;scene.add(floor);

@@ -100,7 +100,7 @@
     "incidentTime": "06:40",
     "opsLabel": "Shartli raqamlar bilan muhandislik sharhi",
     "chartLabel": "Blokning 24 soatlik kutilgan va haqiqiy quvvati",
-    "footerText": "Energetika va sanoat uchun muhandislik sunʼiy intellekti va dasturiy taʼminot.",
+    "footerText": "Energetika va sanoat uchun muhandislik sunʼiy intellekti va dasturiy taʼminot",
     "formTitle": "Stansiya yoki vazifa haqida yozing",
     "formLead": "Obyekt va vazifani tavsiflang. Bir ish kuni ichida javob beramiz va birinchi uchrashuvni taklif qilamiz.",
     "formMessage": "Qaysi stansiya, jarayon yoki muhandislik vazifasini muhokama qilamiz?",
@@ -1936,7 +1936,7 @@
       "81 °C, oshmoqda",
       "63 °C, meʼyorda"
     ],
-    "hint": "Aylantirish uchun torting. Gʻildirak - masshtab.",
+    "hint": "Aylantirish uchun torting.",
     "note": "Bugʻ-gaz blokining shartli sxemasi, aniq stansiyaga bogʻlanmagan.",
     "aria": "Bugʻ-gaz bloki va platformaning shartli 3D sxemasi",
     "static": "Bugʻ-gaz bloki va muhandislik tahlili platformasining shartli sxemasi"

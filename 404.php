@@ -23,7 +23,7 @@ require __DIR__ . '/partials/header.php';
   <p class="error-text" data-i18n="error.text"><?= fm_e(fm_t('error.text')) ?></p>
   <div class="error-actions">
     <a class="button button-accent" href="/"><span data-i18n="error.home"><?= fm_e(fm_t('error.home')) ?></span></a>
-    <a class="button button-ghost" href="/#contacts"><span data-i18n="error.contact"><?= fm_e(fm_t('error.contact')) ?></span></a>
+    <a class="button button-ghost" href="/contacts"><span data-i18n="error.contact"><?= fm_e(fm_t('error.contact')) ?></span></a>
   </div>
   <div class="error-links">
     <a href="/privacy" data-i18n="ui.privacy"><?= fm_e(fm_t('ui.privacy')) ?></a>
@@ -35,4 +35,5 @@ require __DIR__ . '/partials/header.php';
 </main>
 <?php require __DIR__ . '/partials/footer.php'; ?>
 <?php require __DIR__ . '/partials/menu.php'; ?>
+<?php require __DIR__ . '/partials/contact-dialog.php'; ?>
 <?php require __DIR__ . '/partials/end.php'; ?>

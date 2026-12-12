@@ -100,7 +100,7 @@
     "incidentTime": "06:40",
     "opsLabel": "Engineering overview with synthetic figures",
     "chartLabel": "Expected and actual unit output over 24 hours",
-    "footerText": "Engineering AI and software for power generation and industry.",
+    "footerText": "Engineering AI and software for power generation and industry",
     "formTitle": "Tell us about your plant or task",
     "formLead": "Describe the site and the task. We will reply within one business day and suggest a first conversation.",
     "formMessage": "Which plant, process or engineering task should we discuss?",
@@ -1936,7 +1936,7 @@
       "81 °C, rising",
       "63 °C, normal"
     ],
-    "hint": "Drag to rotate. Scroll to zoom.",
+    "hint": "Drag to rotate.",
     "note": "Generic diagram of a combined-cycle unit, not a specific plant.",
     "aria": "Generic 3D diagram of a combined-cycle unit and the platform",
     "static": "Generic diagram of a combined-cycle unit and the engineering intelligence platform"

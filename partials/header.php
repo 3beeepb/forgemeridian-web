@@ -1,9 +1,6 @@
 <?php
 declare(strict_types=1);
 
-$homePrefix = $fmPage === 'home' ? '' : '/';
-$contactsHref = ($fmPage === 'home' ? '' : '/') . '#contacts';
-$casesHref = ($fmPage === 'home' ? '' : '/') . '#cases';
 $logoSrc = fm_v(fm_img('logo', 'src'));
 $logoAlt = fm_t('images.logo.alt', (string)fm_cfg('site_name'));
 $lang = fm_lang();
@@ -14,12 +11,12 @@ $langMeta = fm_languages()[$lang] ?? ['short' => strtoupper($lang)];
     <img src="<?= fm_e($logoSrc) ?>" alt="<?= fm_e($logoAlt) ?>" data-i18n-img="images.logo">
   </a>
   <nav class="desktop-nav" aria-label="<?= fm_e(fm_t('ui.navAria')) ?>" data-i18n-aria="ui.navAria">
-    <a href="/solutions" data-i18n="ui.navSolutions"><?= fm_e(fm_t('ui.navSolutions')) ?></a>
-    <a href="<?= fm_e($homePrefix) ?>#industries" data-i18n="ui.navIndustries"><?= fm_e(fm_t('ui.navIndustries')) ?></a>
-    <a href="/technology" data-i18n="ui.navTechnology"><?= fm_e(fm_t('ui.navTechnology')) ?></a>
-    <a href="/experience" data-i18n="ui.navExperience"><?= fm_e(fm_t('ui.navExperience')) ?></a>
-    <a href="/company" data-i18n="ui.navCompany"><?= fm_e(fm_t('ui.navCompany')) ?></a>
-    <a href="<?= fm_e($homePrefix) ?>#contacts" data-i18n="ui.navContact"><?= fm_e(fm_t('ui.navContact')) ?></a>
+    <a href="/solutions"<?= fm_nav_on('solutions') ?> data-i18n="ui.navSolutions"><?= fm_e(fm_t('ui.navSolutions')) ?></a>
+    <a href="/industries"<?= fm_nav_on('industry') ?> data-i18n="ui.navIndustries"><?= fm_e(fm_t('ui.navIndustries')) ?></a>
+    <a href="/technology"<?= fm_nav_on('technology') ?> data-i18n="ui.navTechnology"><?= fm_e(fm_t('ui.navTechnology')) ?></a>
+    <a href="/experience"<?= fm_nav_on('experience', 'experience-case') ?> data-i18n="ui.navExperience"><?= fm_e(fm_t('ui.navExperience')) ?></a>
+    <a href="/company"<?= fm_nav_on('company') ?> data-i18n="ui.navCompany"><?= fm_e(fm_t('ui.navCompany')) ?></a>
+    <a href="/contacts" data-i18n="ui.navContact"><?= fm_e(fm_t('ui.navContact')) ?></a>
   </nav>
   <div class="header-actions">
     <div class="language-picker">
@@ -45,7 +42,7 @@ $langMeta = fm_languages()[$lang] ?? ['short' => strtoupper($lang)];
       <svg class="dir-flip"><use href="#arrow"/></svg>
     </a>
 <?php else: ?>
-    <a class="button button-primary desktop-cta" href="/#contacts">
+    <a class="button button-primary desktop-cta" href="/contacts">
       <span data-i18n="ui.getInTouch"><?= fm_e(fm_t('ui.getInTouch')) ?></span>
       <svg class="dir-flip"><use href="#arrow"/></svg>
     </a>

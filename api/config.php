@@ -15,7 +15,7 @@ return array_merge([
     'theme_color' => '#064e47',
 
     // Cache-bust для CSS/JS (?v=…). Инкрементировать при любом изменении styles/*.css или js/*.js
-    'asset_v' => 7,
+    'asset_v' => 12,
 
     'default_lang' => 'en',
     'lang_cookie' => 'forge-lang',

@@ -36,6 +36,7 @@ ErrorDocument 404 /404.php
   RewriteRule ^approach/?$ approach.php [L,QSA]
   RewriteRule ^experience/?$ experience.php [L,QSA]
   RewriteRule ^careers/?$ careers.php [L,QSA]
+  RewriteRule ^(industries|contacts|how-we-work|plant-rules|cases)/?$ index.php [L,QSA]
   RewriteRule ^power-generation/?$ power-generation.php [L,QSA]
   RewriteRule ^renewables/?$ renewables.php [L,QSA]
   RewriteRule ^industrial/?$ industrial.php [L,QSA]

@@ -189,7 +189,7 @@ if (!$stored && !$notifyMail && !$notifyTg) {
 $replyLang = in_array($langLabel, fm_lang_codes(), true) ? $langLabel : (string)fm_cfg('default_lang', 'en');
 $GLOBALS['fm_lang'] = $replyLang;
 $policyVersion = fm_t('legal.updated');
-$privacyUrl = $siteUrl . '/privacy?lang=' . rawurlencode($replyLang);
+$privacyUrl = $siteUrl . '/privacy';
 $replySubject = fm_t('ui.autoreplySubject', 'Forge Meridian AI: enquiry received');
 $replyBody = fm_t('ui.autoreplyBody', '', ['{privacy_url}' => $privacyUrl]);
 $from = trim((string)fm_cfg('legal_email'));

@@ -76,7 +76,7 @@ require __DIR__ . '/partials/header.php';
       <p class="hero-lead" data-i18n="ui.heroLead"><?= fm_e(fm_t('ui.heroLead')) ?></p>
       <div class="hero-buttons">
         <button class="button button-accent" type="button" data-open-contact><span data-i18n="ui.discuss"><?= fm_e(fm_t('ui.discuss')) ?></span><svg class="dir-flip" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
-        <button class="button button-ghost" type="button" data-scroll="#approach"><svg><use href="#play"/></svg><span data-i18n="ui.seeHow"><?= fm_e(fm_t('ui.seeHow')) ?></span></button>
+        <a class="button button-ghost" href="/how-we-work"><svg><use href="#play"/></svg><span data-i18n="ui.seeHow"><?= fm_e(fm_t('ui.seeHow')) ?></span></a>
       </div>
       <div class="value-strip">
         <div><svg><use href="#chart"/></svg><span data-i18n="ui.value1"><?= fm_e(fm_t('ui.value1')) ?></span></div>
@@ -199,7 +199,7 @@ require __DIR__ . '/partials/header.php';
     </div>
   </section>
 
-  <section class="fm-soft fm-pad" id="approach">
+  <section class="fm-soft fm-pad" id="how-we-work">
     <div class="section">
 <?= fm_head_block(fm_t('home.approachKicker'), fm_t('home.approachTitle'), fm_t('home.approachLead')) ?>
       <ol class="fm-route">
@@ -211,7 +211,7 @@ require __DIR__ . '/partials/header.php';
     </div>
   </section>
 
-  <section class="section fm-pad" id="security">
+  <section class="section fm-pad" id="plant-rules">
 <?= fm_head_block(fm_t('home.securityKicker'), fm_t('home.securityTitle'), fm_t('home.securityLead')) ?>
 <?= fm_cards(fm_arr('home.security'), 'plain', ['monitor', 'factory', 'lock', 'users'], 4) ?>
     <div class="fm-more reveal"><?= fm_link_button('/security', fm_t('home.securityMore')) ?></div>
@@ -286,9 +286,9 @@ require __DIR__ . '/partials/header.php';
         <a class="map-balloon-mail" href="mailto:<?= fm_e($email) ?>"><?= fm_e($email) ?></a>
 <?php endif; ?>
       </div>
-      <button type="button" class="map-balloon-show" id="map-balloon-show" hidden>
+      <button type="button" class="map-balloon-show" id="map-balloon-show" hidden aria-label="<?= fm_e(fm_t('ui.showAddress')) ?>" data-i18n-aria="ui.showAddress">
         <svg><use href="#location"/></svg>
-        <span data-i18n="ui.showAddress"><?= fm_e(fm_t('ui.showAddress')) ?></span>
+        <span class="visually-hidden" data-i18n="ui.showAddress"><?= fm_e(fm_t('ui.showAddress')) ?></span>
       </button>
     </div>
 <?php endif; ?>

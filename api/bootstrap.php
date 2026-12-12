@@ -116,6 +116,19 @@ function fm_boot_lang(): string
     return $chosen;
 }
 
+function fm_redirect_without_lang_query(): void
+{
+    if (!isset($_GET['lang']) || headers_sent()) {
+        return;
+    }
+    $query = $_GET;
+    unset($query['lang']);
+    $path = parse_url((string)($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH) ?: '/';
+    $target = $path . ($query === [] ? '' : '?' . http_build_query($query));
+    header('Location: ' . $target, true, 302);
+    exit;
+}
+
 function fm_lang(): string
 {
     return fm_boot_lang();
@@ -216,6 +229,15 @@ function fm_t(string $key, string $default = '', array $extra = []): string
 function fm_html(string $key, string $default = '', array $extra = []): string
 {
     return nl2br(fm_e(fm_t($key, $default, $extra)), false);
+}
+
+function fm_nav_on(string ...$pages): string
+{
+    $current = (string)($GLOBALS['fmPage'] ?? '');
+    if (!in_array($current, $pages, true)) {
+        return '';
+    }
+    return ' class="is-current" aria-current="page"';
 }
 
 function fm_public(string $path): string
