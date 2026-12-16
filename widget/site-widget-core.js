@@ -579,6 +579,11 @@
     var tokens = config.theme.tokens;
     var style = el("style");
     style.textContent = buildStyle(tokens, config.theme.font);
+    if (config.id === "forge-meridian") {
+      style.textContent += ".sw-launcher{border:2px solid #DA8000;box-shadow:0 0 0 1px rgba(255,255,255,.25),0 6px 20px rgba(0,0,0,.24);animation-name:fm-amber-pulse}" +
+        "@keyframes fm-amber-pulse{0%{box-shadow:0 0 0 0 rgba(218,128,0,.46),0 0 0 0 rgba(218,128,0,.22),0 6px 20px rgba(0,0,0,.24)}70%{box-shadow:0 0 0 12px rgba(218,128,0,0),0 0 0 22px rgba(218,128,0,0),0 6px 20px rgba(0,0,0,.24)}100%{box-shadow:0 0 0 0 rgba(218,128,0,0),0 0 0 0 rgba(218,128,0,0),0 6px 20px rgba(0,0,0,.24)}}" +
+        "@media(prefers-reduced-motion:reduce){.sw-launcher{animation:none;box-shadow:0 0 0 5px rgba(218,128,0,.18),0 6px 20px rgba(0,0,0,.24)}}";
+    }
     shadow.appendChild(style);
 
     // The official brand mark, one image used by the launcher and the header.
@@ -898,8 +903,34 @@
     // link has no handler, target or tracking: the visitor's own tap lets the device
     // open its mail app.
     function fillAssistantBubble(bubble, text) {
+      var pattern = /https?:\/\/[^\s<>"']+|\/(?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_-]+(?:\?[^\s<>"']*)?/g;
+      var cursor = 0;
+      var match;
+      while ((match = pattern.exec(text)) !== null) {
+        var start = match.index;
+        if (start > 0 && !/[\s(\[]/.test(text.charAt(start - 1))) continue;
+        var value = match[0].replace(/[.,;:!?\)\]\}]+$/, "");
+        var href;
+        try {
+          var url = new URL(value, "https://forge-meridian.com");
+          if (!/^https?:$/.test(url.protocol) || url.username || url.password) continue;
+          href = url.href;
+        } catch (_invalidLink) { continue; }
+        fillAssistantMailText(bubble, text.slice(cursor, start));
+        var link = el("a", "sw-mail");
+        link.setAttribute("href", href);
+        link.setAttribute("target", "_blank");
+        link.setAttribute("rel", "noopener noreferrer");
+        link.appendChild(document.createTextNode(value));
+        bubble.appendChild(link);
+        cursor = start + value.length;
+      }
+      fillAssistantMailText(bubble, text.slice(cursor));
+    }
+
+    function fillAssistantMailText(bubble, text) {
       if (officialEmailPattern === null || text === "") {
-        bubble.textContent = text;
+        bubble.appendChild(document.createTextNode(text));
         return;
       }
       var parts = [];
@@ -915,7 +946,7 @@
         cursor = end;
       }
       if (parts.length === 0) {
-        bubble.textContent = text;
+        bubble.appendChild(document.createTextNode(text));
         return;
       }
       if (cursor < text.length) parts.push({ link: false, value: text.slice(cursor) });

@@ -30,7 +30,7 @@
   // session cookie is sent without relaxing cookie isolation.
   var PUBLIC_API_ORIGINS = ["https://intake.forge-meridian.com"];
 
-  var RELEASE_VERSION = "forge-meridian-public-v1";
+  var RELEASE_VERSION = "fm-v3-amber-links";
 
   var currentScript = document.currentScript;
   var scriptUrl = currentScript && currentScript.src ? String(currentScript.src) : "";
