@@ -17,7 +17,7 @@ alwaysApply: true
 
 ## Структура
 
-- `index.php` — главная. Блоки без решётки: `/industries`, `/contacts`, `/cases`, `/how-we-work`, `/plant-rules` (та же главная, прокрутка к секции)
+- `index.php` — главная. Блоки без решетки: `/industries`, `/contacts`, `/cases`, `/how-we-work`, `/plant-rules` (та же главная, прокрутка к секции)
 - `solutions.php`, `technology.php`, `approach.php`, `security.php`, `careers.php`, `company.php`, `experience.php`
 - `power-generation.php`, `renewables.php`, `industrial.php` — отрасли, шаблон `partials/industry.php`
 - `experience-case.php` — кейс `/experience/{id}`
