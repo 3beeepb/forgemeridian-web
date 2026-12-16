@@ -48,8 +48,14 @@ $routes = [
     '#^/sitemap\.xml$#' => '/sitemap.php',
     '#^/browserconfig\.xml$#' => '/browserconfig.php',
     '#^/site\.webmanifest$#' => '/site.webmanifest.php',
-    '#^/favicon\.ico$#' => '/assets/brand/forge-meridian-mark-64.png',
 ];
+
+if ($path === '/favicon.ico') {
+    header('Content-Type: image/x-icon');
+    header('Content-Length: ' . (string)filesize($root . '/assets/brand/favicon.ico'));
+    readfile($root . '/assets/brand/favicon.ico');
+    return true;
+}
 
 foreach ($routes as $pattern => $target) {
     if (preg_match($pattern, $path)) {
@@ -64,7 +70,7 @@ if (preg_match('#^/experience/([a-z0-9-]+)/?$#', $path, $match)) {
     return true;
 }
 
-if (preg_match('#^/(gd|ceo|coo|cto|haide|hpo|ptel)/?$#', $path, $match)) {
+if (preg_match('#^/(gd|ceo|coo|cto|haide|hai|hpo|ptel)/?$#', $path, $match)) {
     $_GET['role'] = $match[1];
     require $root . '/person.php';
     return true;

@@ -15,13 +15,13 @@ return array_merge([
     'theme_color' => '#064e47',
 
     // Cache-bust для CSS/JS (?v=…). Инкрементировать при любом изменении styles/*.css или js/*.js
-    'asset_v' => 14,
+    'asset_v' => 23,
 
     'default_lang' => 'en',
     'lang_cookie' => 'forge-lang',
     'lang_cookie_days' => 365,
-    'team' => ['davron', 'dmitriy', 'danil', 'pavel', 'aidar', 'evgeny', 'alexander-ponomarev'],
-    'team_groups' => ['executive' => ['davron', 'dmitriy', 'danil', 'pavel'], 'engineering' => ['aidar', 'evgeny', 'alexander-ponomarev']],
+    'team' => ['davron', 'dmitriy', 'danil', 'pavel', 'aidar', 'evgeny-amindzhanov', 'evgeny', 'alexander-ponomarev'],
+    'team_groups' => ['executive' => ['davron', 'dmitriy', 'danil', 'pavel'], 'engineering' => ['aidar', 'evgeny-amindzhanov', 'evgeny', 'alexander-ponomarev']],
 
     'languages' => [
         'en' => ['label' => 'English', 'short' => 'EN', 'dir' => 'ltr', 'html' => 'en'],

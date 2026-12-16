@@ -11,7 +11,7 @@ echo '<?xml version="1.0" encoding="utf-8"?>' . "\n";
 echo "<browserconfig>\n";
 echo "  <msapplication>\n";
 echo "    <tile>\n";
-echo '      <square150x150logo src="/assets/brand/forge-meridian-mark-app-512.png"/>' . "\n";
+echo '      <square150x150logo src="/assets/brand/icon-192.png"/>' . "\n";
 echo '      <TileColor>' . htmlspecialchars($color, ENT_XML1 | ENT_QUOTES, 'UTF-8') . "</TileColor>\n";
 echo "    </tile>\n";
 echo "  </msapplication>\n";

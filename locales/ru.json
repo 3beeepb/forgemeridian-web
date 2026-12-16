@@ -659,23 +659,7 @@
       "statusKicker": "В разработке",
       "statusTitle": "Что объединяет платформа",
       "statusText": "Платформа разрабатывается как общая технологическая основа наших проектов. Каждый проект будет добавлять к ней настройки, модели и правила конкретной станции. Права на использование платформы и на результаты, созданные для станции, определяются договором.",
-      "diagram": {
-        "aria": "Концептуальная схема платформы",
-        "inputs": [
-          "Технологические данные",
-          "Активы и история работ",
-          "Документы и знания"
-        ],
-        "coreKicker": "Платформа",
-        "core": "Инженерная аналитика",
-        "coreItems": "Интеграция, расчеты, ИИ, контекст",
-        "outputs": [
-          "Анализ",
-          "Решение инженера",
-          "Проверенный результат"
-        ],
-        "note": "Общая концепция, без привязки к архитектуре конкретного проекта."
-      },
+
       "principlesKicker": "Принципы",
       "principlesTitle": "Требования к платформе",
       "principles": [
@@ -1839,15 +1823,15 @@
       "alt": "Энергетическая инфраструктура в горной долине"
     },
     "logo": {
-      "src": "assets/brand/forge-meridian-ai-primary-horizontal-2048.png",
+      "src": "assets/brand/fm-horizontal-on-light.svg",
       "alt": "Forge Meridian AI"
     },
     "logoDark": {
-      "src": "assets/brand/forge-meridian-ai-primary-horizontal-4096-on-dark.png",
+      "src": "assets/brand/fm-horizontal-on-dark.svg",
       "alt": "Forge Meridian AI"
     },
     "mark": {
-      "src": "assets/brand/forge-meridian-mark-64.png",
+      "src": "assets/brand/favicon.svg",
       "alt": "Forge Meridian AI"
     }
   },

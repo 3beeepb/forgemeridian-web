@@ -1,0 +1,75 @@
+---
+description: Контекст проекта Forge Meridian AI — стек, структура, workflow агента
+alwaysApply: true
+---
+
+# Проект Forge Meridian AI Web
+
+Сайт компании. Без сборщиков и фреймворков. Контакты — из PHP-конфига.
+
+## Стек
+
+- PHP 8 + HTML + CSS + vanilla JS
+- Деплой: PHP-хостинг (Apache, `mod_rewrite`). Локально: `php -S 127.0.0.1:8080 router.php`
+- Иконки: локальный `assets/icons.svg`
+- Шрифты: локальные Noto Sans и Noto Sans Arabic
+- 3D-блок: `js/platform3d.js`, Three.js в `assets/vendor/`. Тексты — `p3d` в локалях
+
+## Структура
+
+- `index.php` — главная. Блоки без решётки: `/industries`, `/contacts`, `/cases`, `/how-we-work`, `/plant-rules` (та же главная, прокрутка к секции)
+- `solutions.php`, `technology.php`, `approach.php`, `security.php`, `careers.php`, `company.php`, `experience.php`
+- `power-generation.php`, `renewables.php`, `industrial.php` — отрасли, шаблон `partials/industry.php`
+- `experience-case.php` — кейс `/experience/{id}`
+- `person.php` — профили `/gd`, `/ceo`, `/coo`, `/cto`, `/haide`, `/hai`, `/hpo`, `/ptel`
+- `privacy.php`, `personal-data.php`, `terms.php`, `cookies.php` — правовые (`partials/legal.php`)
+- `404.php` — единая «не найдено» (HTTP 404)
+- `humans.php`, `robots.php`, `sitemap.php`, `site.webmanifest.php`, `browserconfig.php` — SEO из конфига
+- `api/config.php` — контакты, домен, языки, команда, `asset_v`. Секреты не в репозиторий: env или `api/config.local.php`
+- `api/bootstrap.php` — конфиг, язык, `fm_v()`
+- `js/settings.js` — тайминги. `js/main.js` — UI. `styles/main.css` и `styles/forge.css`
+- `locales/` — тексты. `data/people/` — карточки. `assets/` — фото, лого, фавиконки, шрифты
+- `widget/` — ИИ-консультант. Подключение одно, в `partials/end.php`
+
+Не возвращать CSS/JS внутрь страниц, если явно не просят.
+Контакты, почту, `site_url`, `site_name` и список языков править только в `api/config.php`.
+Тексты — только в `locales/*.json`. Данные человека — только в `data/people/{id}.json`.
+Язык — cookie `forge-lang`. В адрес `?lang=` не добавлять. Старый `?lang=` снимается редиректом.
+
+## Чистые URL (без .php)
+
+Правовые: `/privacy`, `/personal-data`, `/terms`, `/cookies`. Разделы: `/solutions`, `/technology`, `/approach`, `/security`, `/careers`, `/company`, `/experience`. Отрасли: `/power-generation`, `/renewables`, `/industrial`. Кейс: `/experience/{id}`. 404: `/404`.
+
+`/approach` и `/security` — отдельные страницы. Якоря главной с теми же именами не заводить.
+
+В [`.htaccess`](.htaccess) — **внутренний** rewrite (без `R=301` на слэш). То же повторяет `router.php` для `php -S`.
+
+Не делать внешний редирект на `/privacy/` — хостинг режет trailing slash и получается петля.
+
+- В ссылках, canonical, og:url, sitemap — чистый путь без `?lang=` и без слэша в конце
+- Языковые секции главной в canonical остаются `/`
+- Ассеты от корня: `/styles/…`, `/js/…`, `/assets/…`, `/widget/…`
+- `api/`, `data/`, `partials/` снаружи закрыты. Исключение: `api/lead.php`
+- `Options -MultiViews` обязательно
+- Новая правовая страница: файл `имя.php`, строка в `legal_docs`, RewriteRule и `router.php`, текст в каждой локали
+- `404.php` всегда отдает `http_response_code(404)` и `noindex`. В sitemap не добавлять
+
+## Cache-bust CSS/JS (обязательно)
+
+Версия ассетов: ключ `asset_v` в `api/config.php` (в шаблонах — `fm_v()`).
+
+Подключается как `styles/….css?v=…`, `js/….js?v=…`, `widget/….js?v=…`.
+
+**При любом изменении** файлов в `styles/`, `js/` или `widget/` — сразу инкрементировать `asset_v` (например 23 → 24). Не забывать, даже при мелкой правке.
+
+Виджет: только `fm_v('widget/forge-meridian-widget.js')`. Не ставить в HTML `?v=forge-meridian-public-v*` из пакета — глобальный индекс один, `asset_v`.
+
+Фавиконки с `?v=` трогать только если менялись сами иконки.
+
+## Workflow
+
+- Сначала найти затронутые файлы (search/read).
+- Не рефакторить чужой код «заодно».
+- Не коммитить без явной просьбы.
+- Не трогать несвязанные git-изменения.
+- В ответе: что изменилось, зачем, что проверено.

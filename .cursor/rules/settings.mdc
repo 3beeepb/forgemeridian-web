@@ -1,0 +1,29 @@
+---
+description: Настройки сайта — контакты в config.php, поведение в settings.js
+globs: api/config.php,js/settings.js,js/main.js
+alwaysApply: false
+---
+
+# Настройки
+
+## Где править
+
+Сайт — только в `api/config.php`:
+
+- `site_name`, `site_url`, `theme_color`, `asset_v`
+- `email`, `careers_email`, `privacy_email`, `legal_email`, `security_email`, `leads_email`
+- `phone_display`, `phone_tel`, `city`, адрес, `map_lat`, `map_lng`, `map_zoom`
+- `legal_name`, `legal_stir`, `legal_reg`
+- `default_lang`, `languages`, `lang_cookie`, `lang_cookie_days`
+- `team`, `team_groups`, `legal_docs`
+
+Секреты (`FORGE_TELEGRAM_TOKEN`, `FORGE_TELEGRAM_CHAT_ID`, `FORGE_FORM_SECRET`) — только окружение или `api/config.local.php`. В репозиторий не класть.
+
+Интерфейс — только в `js/settings.js`:
+
+- `toastMs` — длительность тоста
+- `printDelayMs` — пауза перед печатью
+
+`js/main.js` только читает `window.FORGE_SETTINGS` и `window.GM`. Не хардкодить почту, домен и тайминги в HTML.
+
+Тексты в настройки не класть: они в `locales/*.json`.

@@ -23,7 +23,7 @@ ErrorDocument 404 /404.php
   RewriteRule ^(README|CHANGELOG)\.md$ - [F,L]
 
   RewriteRule ^index\.php$ / [R=301,L,QSA]
-  RewriteRule ^favicon\.ico$ /assets/brand/forge-meridian-mark-64.png [L]
+  RewriteRule ^favicon\.ico$ /assets/brand/favicon.ico [L]
 
   RewriteRule ^privacy/?$ privacy.php [L,QSA]
   RewriteRule ^personal-data/?$ personal-data.php [L,QSA]
@@ -41,7 +41,7 @@ ErrorDocument 404 /404.php
   RewriteRule ^renewables/?$ renewables.php [L,QSA]
   RewriteRule ^industrial/?$ industrial.php [L,QSA]
   RewriteRule ^experience/([a-z0-9-]+)/?$ experience-case.php?id=$1 [L,QSA]
-  RewriteRule ^(gd|ceo|coo|cto|haide|hpo|ptel)/?$ person.php?role=$1 [L,QSA]
+  RewriteRule ^(gd|ceo|coo|cto|haide|hai|hpo|ptel)/?$ person.php?role=$1 [L,QSA]
   RewriteRule ^404/?$ 404.php [L,QSA]
   
   RewriteRule ^humans\.txt$ humans.php [L]

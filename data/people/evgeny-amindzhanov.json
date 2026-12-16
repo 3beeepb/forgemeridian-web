@@ -1,0 +1,187 @@
+{
+  "id": "evgeny-amindzhanov",
+  "name": "Evgeny Amindzhanov",
+  "givenName": "Evgeny",
+  "familyName": "Amindzhanov",
+  "initials": "EA",
+  "org": "Forge Meridian AI",
+  "email": "ai@forge-meridian.com",
+  "website": "https://forge-meridian.com",
+  "websiteLabel": "forge-meridian.com",
+  "addressLocality": "Tashkent",
+  "addressCountry": "Uzbekistan",
+  "linkedin": "",
+  "i18n": {
+    "en": {
+      "name": "Evgeny Amindzhanov",
+      "role": "Head of Applied AI & LLM",
+      "available": "Project enquiries",
+      "quote": "Language models, AI agents, machine learning on enterprise data",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Let’s discuss the task",
+      "contactIntro": "At Forge Meridian AI he leads AI models and agents: from model selection and work with customer data to quality evaluation and deployment inside the customer’s closed environment.",
+      "region": "Central Asia / Europe",
+      "regionSmall": "Working internationally",
+      "hours": "Mon-Fri, Tashkent, UTC+5",
+      "hoursSmall": "Typical response within one business day",
+      "emailDetail": "Best for detailed enquiries",
+      "tags": [
+        {
+          "icon": "message",
+          "label": "Language models",
+          "accent": true
+        },
+        {
+          "icon": "sliders",
+          "label": "AI agents"
+        },
+        {
+          "icon": "chart",
+          "label": "Machine learning"
+        }
+      ],
+      "bio": "Applied AI specialist: language models, AI agents and machine learning built into enterprise systems. Worked on CIRO analytics platform projects in El Salvador: SAP integration, forecasting, anomaly detection and AI triage of round-the-clock operational email. In the KAIVIX team he worked on an enterprise AI platform with an agent layer and on digital twin concepts. At Forge Meridian AI he is responsible for model selection and fine-tuning, preparation of plant data, quality evaluation and acceptance of models, and running them on the customer’s own servers.",
+      "highlights": [
+        {
+          "title": "AI triage of operational email",
+          "meta": "REMAR, CIRO, El Salvador",
+          "text": "AI classification of emails by urgency, Microsoft Teams alerts, draft replies confirmed by staff. Validation on a reference set of 200+ real emails. Winner of the InnoMatch 2026 competition."
+        },
+        {
+          "title": "Analytics layer over SAP",
+          "meta": "Grupo Campestre, CIRO, El Salvador",
+          "text": "Forecasting and anomaly detection on consolidated SAP ERP data of an agri-food holding."
+        },
+        {
+          "title": "Management analytics platform",
+          "meta": "EIS Power Technologies, Emma Donuts, CIRO",
+          "text": "Management indicator models, comparison of business units and retail outlets, connectors to customer data sources."
+        },
+        {
+          "title": "KAIVIX Enterprise AI Operating System",
+          "meta": "KAIVIX",
+          "text": "Agent layer of the enterprise AI platform: request intake, work with unstructured documents, AI agents in CRM and operations."
+        },
+        {
+          "title": "Digital twin concepts",
+          "meta": "BInvest, KAIVIX",
+          "text": "Models for a shopping mall and a thermal spa complex: visitor flow forecasts, equipment modes and resource consumption."
+        }
+      ]
+    },
+    "ru": {
+      "name": "Евгений Аминджанов",
+      "role": "Руководитель прикладного ИИ и языковых моделей",
+      "available": "Контакт по проектам",
+      "quote": "Языковые модели, ИИ-агенты, машинное обучение на данных предприятия",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Давайте обсудим задачу",
+      "contactIntro": "В Forge Meridian AI руководит направлением ИИ-моделей и агентов: от выбора модели и работы с данными заказчика до оценки качества и запуска в закрытом контуре.",
+      "region": "Центральная Азия / Европа",
+      "regionSmall": "Международные проекты",
+      "hours": "Пн-Пт, Ташкент, UTC+5",
+      "hoursSmall": "Обычно отвечаем в течение рабочего дня",
+      "emailDetail": "Для подробных запросов",
+      "tags": [
+        {
+          "icon": "message",
+          "label": "Языковые модели",
+          "accent": true
+        },
+        {
+          "icon": "sliders",
+          "label": "ИИ-агенты"
+        },
+        {
+          "icon": "chart",
+          "label": "Машинное обучение"
+        }
+      ],
+      "bio": "Специалист по прикладному ИИ: языковые модели, ИИ-агенты и машинное обучение в корпоративных системах. Работал в проектах аналитической платформы CIRO в Сальвадоре: интеграция с SAP, прогнозы, выявление аномалий, ИИ-приоритизация круглосуточной операционной почты. В команде KAIVIX участвовал в разработке корпоративной ИИ-платформы с агентным слоем и в концепциях цифровых двойников. В Forge Meridian AI отвечает за выбор и дообучение моделей, подготовку данных станции, оценку качества и приемку моделей, их работу на собственных серверах заказчика.",
+      "highlights": [
+        {
+          "title": "ИИ-приоритизация операционной почты",
+          "meta": "REMAR, CIRO, Сальвадор",
+          "text": "ИИ-классификация писем по срочности, уведомления в Microsoft Teams, черновики ответов с подтверждением сотрудником. Проверка на эталонной выборке из 200+ реальных писем. Победитель конкурса InnoMatch 2026."
+        },
+        {
+          "title": "Аналитический слой над SAP",
+          "meta": "Grupo Campestre, CIRO, Сальвадор",
+          "text": "Прогнозы и выявление аномалий на консолидированных данных SAP ERP агропромышленного холдинга."
+        },
+        {
+          "title": "Управленческая аналитика",
+          "meta": "EIS Power Technologies, Emma Donuts, CIRO",
+          "text": "Модели управленческих показателей, сравнение подразделений и точек сети, коннекторы к источникам данных заказчиков."
+        },
+        {
+          "title": "KAIVIX Enterprise AI Operating System",
+          "meta": "KAIVIX",
+          "text": "Агентный слой корпоративной ИИ-платформы: прием обращений, работа с неструктурированными документами, ИИ-агенты в CRM и операциях."
+        },
+        {
+          "title": "Концепции цифровых двойников",
+          "meta": "BInvest, KAIVIX",
+          "text": "Модели для торгового центра и термального комплекса: прогноз посещаемости, режимов оборудования и расхода ресурсов."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Yevgeniy Amindjanov",
+      "role": "Amaliy SI va til modellari rahbari",
+      "available": "Loyihalar boʻyicha aloqa",
+      "quote": "Til modellari, SI-agentlar, korxona maʼlumotlarida mashinali oʻqitish",
+      "profileFoot": "Forge Meridian AI",
+      "contactHero": "Vazifani muhokama qilaylik",
+      "contactIntro": "Forge Meridian AI da SI-modellar va agentlar yoʻnalishiga rahbarlik qiladi: model tanlash va buyurtmachi maʼlumotlari bilan ishlashdan sifatni baholash va yopiq konturda ishga tushirishgacha.",
+      "region": "Markaziy Osiyo / Yevropa",
+      "regionSmall": "Xalqaro loyihalar",
+      "hours": "Du-Ju, Toshkent, UTC+5",
+      "hoursSmall": "Odatda bir ish kuni ichida javob beradi",
+      "emailDetail": "Batafsil soʻrovlar uchun",
+      "tags": [
+        {
+          "icon": "message",
+          "label": "Til modellari",
+          "accent": true
+        },
+        {
+          "icon": "sliders",
+          "label": "SI-agentlar"
+        },
+        {
+          "icon": "chart",
+          "label": "Mashinali oʻqitish"
+        }
+      ],
+      "bio": "Amaliy sunʼiy intellekt boʻyicha mutaxassis: korporativ tizimlarda til modellari, SI-agentlar va mashinali oʻqitish. Salvadordagi CIRO analitik platformasi loyihalarida ishlagan: SAP bilan integratsiya, prognozlar, anomaliyalarni aniqlash, kecha-kunduz ishlaydigan operatsion pochtani SI yordamida saralash. KAIVIX jamoasida agent qatlamiga ega korporativ SI-platforma va raqamli egizak konsepsiyalari ustida ishlagan. Forge Meridian AI da modellarni tanlash va qayta oʻqitish, stansiya maʼlumotlarini tayyorlash, modellar sifatini baholash va qabul qilish hamda ularning buyurtmachining oʻz serverlarida ishlashi uchun masʼul.",
+      "highlights": [
+        {
+          "title": "Operatsion pochtani SI yordamida saralash",
+          "meta": "REMAR, CIRO, Salvador",
+          "text": "Xatlarni shoshilinchligi boʻyicha SI-tasniflash, Microsoft Teams da xabarnomalar, xodim tasdiqlaydigan javob qoralamalari. 200+ haqiqiy xatdan iborat namunaviy toʻplamda tekshirish. InnoMatch 2026 tanlovi gʻolibi."
+        },
+        {
+          "title": "SAP ustidan analitik qatlam",
+          "meta": "Grupo Campestre, CIRO, Salvador",
+          "text": "Agrosanoat xoldingining birlashtirilgan SAP ERP maʼlumotlarida prognozlar va anomaliyalarni aniqlash."
+        },
+        {
+          "title": "Boshqaruv analitikasi",
+          "meta": "EIS Power Technologies, Emma Donuts, CIRO",
+          "text": "Boshqaruv koʻrsatkichlari modellari, boʻlinmalar va savdo nuqtalarini taqqoslash, buyurtmachilar maʼlumot manbalariga konnektorlar."
+        },
+        {
+          "title": "KAIVIX Enterprise AI Operating System",
+          "meta": "KAIVIX",
+          "text": "Korporativ SI-platformaning agent qatlami: murojaatlarni qabul qilish, tuzilmagan hujjatlar bilan ishlash, CRM va operatsiyalarda SI-agentlar."
+        },
+        {
+          "title": "Raqamli egizak konsepsiyalari",
+          "meta": "BInvest, KAIVIX",
+          "text": "Savdo markazi va termal majmua uchun modellar: tashrif buyuruvchilar oqimi, uskunalar rejimlari va resurslar sarfi prognozi."
+        }
+      ]
+    }
+  }
+}

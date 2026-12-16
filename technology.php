@@ -7,16 +7,10 @@ require __DIR__ . '/partials/page-start.php';
 ?>
 <main>
 <?= fm_page_hero(fm_arr($fmP . '.hero'), 'assets/images/contact-valley.webp') ?>
-  <section class="fm-band fm-pad">
-    <div class="section fm-split">
-      <div class="reveal">
-        <span class="fm-status"><i></i><?= fm_e(fm_t($fmP . '.statusKicker')) ?></span>
-        <h2><?= fm_e(fm_t($fmP . '.statusTitle')) ?></h2>
-        <p><?= fm_e(fm_t($fmP . '.statusText')) ?></p>
-      </div>
-      <div><?= fm_platform_diagram(fm_arr($fmP . '.diagram')) ?></div>
-    </div>
-  </section>
+<?php
+$p3dCopy = ['status' => fm_t($fmP . '.statusKicker'), 'title' => fm_t($fmP . '.statusTitle'), 'text' => fm_t($fmP . '.statusText')];
+require __DIR__ . '/partials/platform3d.php';
+?>
   <section class="section fm-pad">
 <?= fm_head_block(fm_t($fmP . '.principlesKicker'), fm_t($fmP . '.principlesTitle')) ?>
 <?= fm_cards(fm_arr($fmP . '.principles'), 'light', ['sliders', 'document', 'users', 'lock', 'layers', 'shield'], 3) ?>

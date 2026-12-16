@@ -39,7 +39,7 @@ php -S 127.0.0.1:8080 router.php
 - Сцена: `js/platform3d.js`, тексты - раздел `p3d` в `locales/*.json`. Схема условная, без привязки к реальной станции.
 - Библиотека Three.js r128 (MIT) лежит локально: `assets/vendor/three.min.js`, `OrbitControls.js`, лицензия `three-LICENSE.txt`. Внешние CDN не нужны.
 - Скрипты загружаются только когда блок появляется на экране. `three.min.js` весит около 600 КБ, после gzip около 150 КБ, поэтому на сервере включить сжатие (Apache mod_deflate или `gzip on` в nginx для js).
-- Живая сцена работает на экранах от 900 px с мышью и WebGL. Модель крутится перетаскиванием, колесо прокручивает страницу. На телефонах, планшетах, при «уменьшении движения» и без WebGL показывается кадр `assets/images/platform-3d-{ru,en,uz}.webp`, шаги переключают текст.
+- Живая сцена работает на компьютерах, планшетах и телефонах. На сенсорных экранах: свайп вбок крутит сцену, вертикальный свайп листает страницу, щипок - масштаб, тап по оборудованию - данные. Кадр `assets/images/platform-3d-{ru,en,uz}.webp` показывается без WebGL, при «уменьшении движения», в режиме экономии трафика и на телефонах с памятью до 2 ГБ.
 - После правок сцены кадры обновляются скриптом `tools/p3d_static.py` (описание внутри), затем увеличить `asset_v`.
 
 ## Требования к серверу
@@ -94,11 +94,11 @@ IP-адрес в заявке не сохраняется. Для огранич
 
 ## Команда
 
-Состав и порядок: `api/config.php` -> `team` и `team_groups`. Профили: `data/people/{id}.json` (EN, RU, UZ). Адреса профилей: `/gd`, `/ceo`, `/coo`, `/cto`, `/haide`, `/hpo`, `/ptel`.
+Состав и порядок: `api/config.php` -> `team` и `team_groups`. Профили: `data/people/{id}.json` (EN, RU, UZ). Адреса профилей: `/gd`, `/ceo`, `/coo`, `/cto`, `/haide`, `/hai`, `/hpo`, `/ptel`.
 
 ## Почтовые адреса
 
-hello@, careers@, security@, privacy@, legal@, director@, ceo@, coo@, cto@, infrastructure@, engineering@, industrial@ на forge-meridian.com. Часть можно сделать алиасами.
+hello@, careers@, security@, privacy@, legal@, director@, ceo@, coo@, cto@, infrastructure@, ai@, engineering@, industrial@ на forge-meridian.com. Часть можно сделать алиасами.
 
 ## Фотографии
 

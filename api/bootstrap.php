@@ -275,6 +275,7 @@ function fm_role_map(): array
         'cto' => 'pavel',
         'gd' => 'davron',
         'haide' => 'aidar',
+        'hai' => 'evgeny-amindzhanov',
         'hpo' => 'evgeny',
         'ptel' => 'alexander-ponomarev',
     ];

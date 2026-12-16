@@ -1,0 +1,29 @@
+---
+description: SEO и служебные файлы — meta, JSON-LD, robots, sitemap, favicons
+globs: index.php,person.php,privacy.php,personal-data.php,terms.php,cookies.php,security.php,404.php,solutions.php,technology.php,approach.php,careers.php,company.php,experience.php,experience-case.php,power-generation.php,renewables.php,industrial.php,robots.php,sitemap.php,site.webmanifest.php,humans.php,browserconfig.php,partials/head.php
+alwaysApply: false
+---
+
+# SEO
+
+## Обязательно сохранять
+
+- `<title>`, description, canonical
+- Open Graph / Twitter
+- Только `hreflang="x-default"` на чистый canonical. Отдельных `?lang=` alternate нет: язык в cookie
+- JSON-LD `Organization` где он уже выводится
+- `robots.php` → `/robots.txt`, `sitemap.php` → `/sitemap.xml`
+- фавиконки + `site.webmanifest.php` → `/site.webmanifest`
+- контакты и домен — только из `api/config.php`
+
+## Контент
+
+- Языки страницы: `en`, `ru`, `uz`. Адрес при смене языка не меняется
+- Без клише «лидеры рынка» / «лучшие в отрасли»
+- Домен: ключ `site_url` в конфиге
+- Canonical секций главной (`/industries`, `/contacts`, `/cases`, `/how-we-work`, `/plant-rules`) — `/`
+
+## Футер
+
+Держать ссылки на правовые страницы и строку копирайта из локали.
+404 в sitemap не добавлять.

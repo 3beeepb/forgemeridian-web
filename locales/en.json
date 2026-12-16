@@ -659,23 +659,7 @@
       "statusKicker": "In development",
       "statusTitle": "What the platform brings together",
       "statusText": "The platform is being developed as the common technology base for our projects. Each project will add the plant's own configurations, models and rules on top of it. Rights to use the platform and to results created for the plant are set out in the contract.",
-      "diagram": {
-        "aria": "Concept diagram of the platform",
-        "inputs": [
-          "Process data",
-          "Assets and work history",
-          "Documents and knowledge"
-        ],
-        "coreKicker": "Platform",
-        "core": "Engineering intelligence",
-        "coreItems": "Integration, calculations, AI, context",
-        "outputs": [
-          "Analysis",
-          "Engineer decision",
-          "Verified result"
-        ],
-        "note": "General concept, not the architecture of a specific project."
-      },
+
       "principlesKicker": "Principles",
       "principlesTitle": "Platform requirements",
       "principles": [
@@ -1839,15 +1823,15 @@
       "alt": "Energy infrastructure in a mountain valley at dusk"
     },
     "logo": {
-      "src": "assets/brand/forge-meridian-ai-primary-horizontal-2048.png",
+      "src": "assets/brand/fm-horizontal-on-light.svg",
       "alt": "Forge Meridian AI"
     },
     "logoDark": {
-      "src": "assets/brand/forge-meridian-ai-primary-horizontal-4096-on-dark.png",
+      "src": "assets/brand/fm-horizontal-on-dark.svg",
       "alt": "Forge Meridian AI"
     },
     "mark": {
-      "src": "assets/brand/forge-meridian-mark-64.png",
+      "src": "assets/brand/favicon.svg",
       "alt": "Forge Meridian AI"
     }
   },

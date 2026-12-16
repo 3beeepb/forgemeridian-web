@@ -12,6 +12,7 @@ const lowEnd=!!((navigator.deviceMemory&&navigator.deviceMemory<=2)||(navigator.
 const touch=matchMedia('(pointer:coarse)').matches;
 const want3d=webgl()&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!lowEnd;
 function run(){
+if(run.done)return;run.done=1;
 
 const STEPS=[
  {k:T.s[0],t:T.s[1],p:T.s[2]},
@@ -22,13 +23,14 @@ const STEPS=[
 ];
 const box=document.getElementById('p3d-box'),cv=document.getElementById('p3d-c'),tagsEl=document.getElementById('p3d-tags');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let ok=true;try{if(!window.THREE)throw 0;const t=document.createElement('canvas');if(!(t.getContext('webgl')||t.getContext('experimental-webgl')))throw 0}catch(e){ok=false}
+let ok=true;try{if(!window.THREE||!THREE.OrbitControls)throw 0;const t=document.createElement('canvas');if(!(t.getContext('webgl')||t.getContext('experimental-webgl')))throw 0}catch(e){ok=false}
 const stepsEl=document.getElementById('p3d-steps');
 if(touch)document.getElementById('p3d-hint').textContent=T.s[15];
 stepsEl.innerHTML='<button class="play" id="p3d-play" aria-label="'+T.s[17]+'">❚❚</button>'+STEPS.map((s,i)=>`<button data-i="${i}">${s.k}<span class="bar"></span></button>`).join('');
 let cur=0,playing=!reduce,tStep=0,activeBar=null;const DUR=4.2;
+const pb=document.getElementById('p3d-play');function setPlay(v){playing=v;pb.textContent=v?'❚❚':'▶';pb.setAttribute('aria-label',v?T.s[17]:T.s[18])}setPlay(playing);
 function setStep(i){cur=i;tStep=0;const s=STEPS[i];document.getElementById('p3d-nowK').textContent=s.k;document.getElementById('p3d-nowT').textContent=s.t;document.getElementById('p3d-nowP').textContent=s.p;stepsEl.querySelectorAll('button[data-i]').forEach(b=>{b.classList.toggle('on',+b.dataset.i===i);const r=b.querySelector('.bar');if(r)r.style.width='0%'});activeBar=stepsEl.querySelector('button.on .bar')}
-stepsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='p3d-play'){playing=!playing;b.textContent=playing?'❚❚':'▶';b.setAttribute('aria-label',playing?T.s[17]:T.s[18]);return}playing=false;document.getElementById('p3d-play').textContent='▶';setStep(+b.dataset.i)});
+stepsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='p3d-play'){setPlay(!playing);return}setPlay(false);setStep(+b.dataset.i)});
 setStep(0);
 if(!ok){root.classList.add('is-static')}else{
 {const st=document.createElement('style');st.textContent='#p3d-c{touch-action:pan-y}.p3d-tag,.p3d-chip,.p3d-trend{left:0;top:0;will-change:transform}@media(max-width:1100px){.p3d.is-live .p3d-steps .play{display:block}.p3d.is-live .p3d-hint{bottom:10px}.p3d.is-live .p3d-box{overflow:hidden}}@media(max-width:600px){.p3d.is-live .p3d-box{aspect-ratio:1/1}}';document.head.appendChild(st)}
@@ -204,7 +206,7 @@ function frame(now){requestAnimationFrame(frame);if(!visible||document.hidden){l
 requestAnimationFrame(frame);
 }
 
-if(window.THREE)root.classList.add('is-live');
+if(ok)root.classList.add('is-live');
 }
 if(!want3d){root.classList.add('is-static');run();return}
 function load(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)})}

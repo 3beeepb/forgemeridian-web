@@ -659,23 +659,7 @@
       "statusKicker": "Ishlab chiqilmoqda",
       "statusTitle": "Platforma nimalarni birlashtiradi",
       "statusText": "Platforma loyihalarimizning umumiy texnologik asosi sifatida ishlab chiqilmoqda. Har bir loyiha unga aniq stansiyaning sozlamalari, modellari va qoidalarini qoʻshib boradi. Platformadan foydalanish huquqlari va stansiya uchun yaratilgan natijalarga huquqlar shartnoma bilan belgilanadi.",
-      "diagram": {
-        "aria": "Platformaning konseptual sxemasi",
-        "inputs": [
-          "Texnologik maʼlumotlar",
-          "Aktivlar va ishlar tarixi",
-          "Hujjatlar va bilimlar"
-        ],
-        "coreKicker": "Platforma",
-        "core": "Muhandislik tahlili",
-        "coreItems": "Integratsiya, hisob-kitoblar, SI, kontekst",
-        "outputs": [
-          "Tahlil",
-          "Muhandis qarori",
-          "Tekshirilgan natija"
-        ],
-        "note": "Umumiy konsepsiya, aniq loyiha arxitekturasiga bogʻlanmagan."
-      },
+
       "principlesKicker": "Tamoyillar",
       "principlesTitle": "Platformaga qoʻyiladigan talablar",
       "principles": [
@@ -1839,15 +1823,15 @@
       "alt": "Togʻ vodiysidagi energetika infratuzilmasi"
     },
     "logo": {
-      "src": "assets/brand/forge-meridian-ai-primary-horizontal-2048.png",
+      "src": "assets/brand/fm-horizontal-on-light.svg",
       "alt": "Forge Meridian AI"
     },
     "logoDark": {
-      "src": "assets/brand/forge-meridian-ai-primary-horizontal-4096-on-dark.png",
+      "src": "assets/brand/fm-horizontal-on-dark.svg",
       "alt": "Forge Meridian AI"
     },
     "mark": {
-      "src": "assets/brand/forge-meridian-mark-64.png",
+      "src": "assets/brand/favicon.svg",
       "alt": "Forge Meridian AI"
     }
   },

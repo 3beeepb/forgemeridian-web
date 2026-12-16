@@ -13,10 +13,9 @@ fm_redirect_without_lang_query();
 $canonicalBase = fm_url($fmCanonicalPath);
 $canonical = $canonicalBase;
 $ogLocales = ['en' => 'en_US', 'ru' => 'ru_RU', 'uz' => 'uz_UZ', 'ar' => 'ar_AR', 'zh' => 'zh_CN'];
-$ogImage = fm_url(fm_img('logo', 'src', 'assets/brand/forge-meridian-ai-primary-horizontal-2048.png'));
+$ogImage = fm_url('assets/brand/fm-horizontal-on-light-2048.png');
 $profileImage = fm_public(fm_img('profile', 'src', 'assets/images/contact-valley.webp'));
-$mark = fm_v(fm_img('mark', 'src', 'assets/brand/forge-meridian-mark-64.png'));
-$logo = fm_url(fm_img('logo', 'src', 'assets/brand/forge-meridian-ai-primary-horizontal-2048.png'));
+$logo = $ogImage;
 
 $jsonLd = [
     '@context' => 'https://schema.org',
@@ -59,8 +58,9 @@ $jsonLd = [
   <meta name="twitter:title" content="<?= fm_e($fmTitle) ?>">
   <meta name="twitter:description" content="<?= fm_e($fmDescription) ?>">
   <meta name="twitter:image" content="<?= fm_e($ogImage) ?>">
-  <link rel="icon" href="<?= fm_e($mark) ?>">
-  <link rel="apple-touch-icon" href="<?= fm_e(fm_v('assets/brand/forge-meridian-mark-app-512.png')) ?>">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="<?= fm_e(fm_v('assets/brand/favicon.svg')) ?>" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="<?= fm_e(fm_v('assets/brand/apple-touch-icon.png')) ?>">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="msapplication-config" content="/browserconfig.xml">
   <link rel="author" href="/humans.txt">

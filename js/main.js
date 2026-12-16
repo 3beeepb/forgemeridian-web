@@ -119,50 +119,6 @@
     } catch (error) {}
   }
 
-  function caseRows(item, key) {
-    const list = item && item[key];
-    return Array.isArray(list) ? list : [];
-  }
-
-  function caseNum(index) {
-    return String(index).padStart(2, "0");
-  }
-
-  function applyCase() {
-    const id = document.body.dataset.case;
-    if (!id || !locale || !locale.cases || !locale.cases.items) return;
-    const item = locale.cases.items[id];
-    if (!item) return;
-    const render = function (nodeId, html) {
-      const el = document.getElementById(nodeId);
-      if (el) el.innerHTML = html;
-    };
-    render("case-facts", caseRows(item, "facts").map(function (row) {
-      return "<article><small>" + esc(row[0]) + "</small><strong>" + esc(row[1]) + "</strong></article>";
-    }).join(""));
-    render("case-challenges", caseRows(item, "challenges").map(function (row, index) {
-      return "<article><span>" + caseNum(index + 1) + "</span><div><h3>" + esc(row[0]) + "</h3><p>" + esc(row[1]) + "</p></div></article>";
-    }).join(""));
-    render("case-modules", caseRows(item, "modules").map(function (row, index) {
-      return "<article class=\"case-module\"><b>" + caseNum(index + 1) + "</b><h3>" + esc(row[0]) + "</h3><p>" + esc(row[1]) + "</p></article>";
-    }).join(""));
-    render("case-flow", caseRows(item, "flow").map(function (row, index) {
-      return "<li><span>" + caseNum(index + 1) + "</span><div><b>" + esc(row[0]) + "</b><p>" + esc(row[1]) + "</p></div></li>";
-    }).join(""));
-    render("case-architecture", caseRows(item, "architecture").map(function (row, index) {
-      return "<article><small>" + caseNum(index + 1) + "</small><h3>" + esc(row[0]) + "</h3><p>" + esc(row[1]) + "</p></article>";
-    }).join(""));
-    render("case-roles", caseRows(item, "roles").map(function (row) {
-      return "<article class=\"case-role-row\"><h3>" + esc(row[0]) + "</h3><p>" + esc(row[1]) + "</p></article>";
-    }).join(""));
-    render("case-results", caseRows(item, "results").map(function (row) {
-      return "<article class=\"case-result\"><h3>" + esc(row[0]) + "</h3><p>" + esc(row[1]) + "</p></article>";
-    }).join(""));
-    render("case-stages", caseRows(item, "stages").map(function (row, index) {
-      return "<article><span>" + caseNum(index + 1) + "</span><h3>" + esc(row[0]) + "</h3><p>" + esc(row[1]) + "</p></article>";
-    }).join(""));
-  }
-
   function applyLocale() {
     primeTokens();
     const localizedAddress = path(locale, "ui.legalAddress");
@@ -223,9 +179,6 @@
     if (document.body.dataset.page === "home" && locale.meta) {
       if (locale.meta.homeTitle) document.title = locale.meta.homeTitle;
       if (meta && locale.meta.homeDescription) meta.setAttribute("content", locale.meta.homeDescription);
-    } else if (document.body.dataset.page === "platform" && locale.meta) {
-      if (locale.meta.platformTitle) document.title = locale.meta.platformTitle;
-      if (meta && locale.meta.platformDescription) meta.setAttribute("content", locale.meta.platformDescription);
     } else if (document.body.dataset.page === "error" && locale.error) {
       document.title = locale.error.title + (site ? " — " + site : "");
       if (meta) meta.setAttribute("content", locale.error.text || "");
@@ -238,12 +191,6 @@
       const lead = text("industry." + (document.body.dataset.industry || "") + ".lead");
       if (title) document.title = title + (site ? " — " + site : "");
       if (meta && lead) meta.setAttribute("content", lead);
-    } else if (document.body.dataset.page === "case") {
-      const title = text("cases.items." + (document.body.dataset.case || "") + ".title");
-      const lead = text("cases.items." + (document.body.dataset.case || "") + ".lead");
-      if (title) document.title = title + (site ? " — " + site : "");
-      if (meta && lead) meta.setAttribute("content", lead);
-      applyCase();
     }
     renderLegal();
     const pathName = location.pathname === "/" ? "/" : location.pathname.replace(/\/$/, "");

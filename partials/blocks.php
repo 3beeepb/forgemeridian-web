@@ -127,27 +127,6 @@ function fm_checks(array $items, bool $light = false): string
     return $out . '</ul>';
 }
 
-/** Схема платформы: источники, слой инженерной аналитики, результат. */
-function fm_platform_diagram(array $d): string
-{
-    $col = static function (array $items, string $class): string {
-        $o = '<div class="fm-diagram-col ' . $class . '">';
-        foreach ($items as $it) {
-            $o .= '<span>' . fm_s($it) . '</span>';
-        }
-        return $o . '</div>';
-    };
-    $out = '<div class="fm-diagram reveal" role="img" aria-label="' . fm_s($d['aria'] ?? '') . '">';
-    $out .= $col((array)($d['inputs'] ?? []), 'fm-diagram-in');
-    $out .= '<div class="fm-diagram-core"><small>' . fm_s($d['coreKicker'] ?? '') . '</small><b>' . fm_s($d['core'] ?? '') . '</b><em>' . fm_s($d['coreItems'] ?? '') . '</em></div>';
-    $out .= $col((array)($d['outputs'] ?? []), 'fm-diagram-out');
-    $out .= '</div>';
-    if (!empty($d['note'])) {
-        $out .= '<p class="fm-diagram-note">' . fm_s($d['note']) . '</p>';
-    }
-    return $out;
-}
-
 /** Каталог кейсов: порядок, группы. */
 function fm_cases(): array
 {
