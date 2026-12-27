@@ -19,6 +19,7 @@ $fmPage = 'legal';
 $fmDoc = $doc;
 $fmBodyClass = 'subpage';
 $docTitle = (string)($block['title'] ?? '');
+$updatedKey = isset($block['updated']) ? 'legal.docs.' . $doc . '.updated' : 'legal.updated';
 $fmTitle = $docTitle . ' | ' . (string)fm_cfg('site_name');
 $fmDescription = (string)($block['intro'] ?? $docTitle);
 $fmCanonicalPath = '/' . $doc;
@@ -57,7 +58,7 @@ require __DIR__ . '/header.php';
       <div>
         <p class="eyebrow"><span></span><b data-i18n="ui.legal"><?= fm_e(fm_t('ui.legal')) ?></b></p>
         <h1 id="legal-title"><?= fm_e($docTitle) ?></h1>
-        <p id="legal-updated" data-i18n="legal.updated"><?= fm_e(fm_t('legal.updated')) ?></p>
+        <p id="legal-updated" data-i18n="<?= fm_e($updatedKey) ?>"><?= fm_e(fm_t($updatedKey)) ?></p>
       </div>
       <div class="legal-actions">
         <button type="button" data-print><svg><use href="#print"/></svg><span data-i18n="ui.print"><?= fm_e(fm_t('ui.print')) ?></span></button>

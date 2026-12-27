@@ -34,6 +34,12 @@
     "privacyPolicy": "Maxfiylik siyosati",
     "termsUse": "Foydalanish shartlari",
     "cookiePolicy": "Cookie siyosati",
+    "cookieConsent": {
+      "label": "Cookie sozlamalari",
+      "text": "Til va cookie boʻyicha tanlovingizni eslab qolish hamda AI maslahatchisini ochganingizda chat seansini saqlash uchun zarur cookieʼlardan foydalanamiz.",
+      "accept": "Qabul qilish",
+      "essential": "Faqat zarurlari"
+    },
     "print": "Chop etish",
     "savePdf": "PDF saqlash",
     "bookDemo": "Loyihani muhokama qilish",
@@ -296,15 +302,16 @@
       },
       "cookies": {
         "title": "Cookie siyosati",
+        "updated": "2026-yil 27-dekabrda yangilangan",
         "intro": "Ushbu siyosat bu sayt brauzeringizda nimani saqlashini, nega va qanday oʻchirishni sanab oʻtadi. Roʻyxatni umumiy emas, aniq tutamiz, toki siz uni brauzeringizda haqiqatan bor narsalar bilan solishtira olasiz. Hujjat bir necha tilda mavjud. Oʻzbekiston Respublikasi qonunchiligining majburiy talablari har qanday holatda qoʻllaniladi.",
         "sections": [
           {
             "title": "Biz nimani saqlaymiz",
-            "body": "Bitta cookie: forge-lang. U siz tanlagan interfeys tilini yozib qoʻyadi, shunda sayt keyingi safar oʻsha tilda ochiladi. U oʻrnatilganidan keyin oʻn ikki oyda muddati tugaydi, Secure va SameSite=Lax belgilari bilan keladi va til kodidan boshqa hech narsa saqlamaydi."
+            "body": "forge-lang cookieʼsi siz tanlagan tilni oʻn ikki oy saqlaydi. forge-cookie-consent cookieʼsi cookie xabarnomasidagi tanlovingizni oʻn ikki oy saqlaydi. AI maslahatchisini ochganingizda, suhbatni davom ettirishingiz uchun intake.forge-meridian.com saytidagi chat seans cookieʼsidan foydalanadi."
           },
           {
-            "title": "Nega u zarur",
-            "body": "Usiz sayt tashriflar orasida tilingizni eslab qola olmaydi va har safar sukut boʻyicha tilda ochilaveradi. U faqat siz tilni tanlaganingizdan keyin oʻrnatiladi. U sizni tanib olish, saytlar boʻylab kuzatish yoki profil tuzish uchun ishlatilmaydi."
+            "title": "Cookie tanlovi",
+            "body": "Xabarnomada cookieʼlarni qabul qilishingiz yoki faqat zarur cookieʼlarni tanlashingiz mumkin. Hozir sayt tilni, xabarnomadagi tanlovingizni va siz ochgan chat seansini saqlash uchun zarur cookieʼlardan foydalanadi."
           },
           {
             "title": "Analitika",
@@ -312,15 +319,15 @@
           },
           {
             "title": "Biz nima qilmaymiz",
-            "body": "Biz reklama cookieʼlaridan, saytlararo kuzatuvchilardan, brauzer izini olishdan va ijtimoiy tarmoq piksellaridan foydalanmaymiz. Koʻrish maʼlumotlarini sotmaymiz va uchinchi tomonlarga ularning maqsadlari uchun bermaymiz. Cookie boʻyicha rozilik oynasi yoʻq, chunki yagona cookie - bu til cookieʼsi, va u siz tilni tanlaganingizda oʻrnatiladi."
+            "body": "Biz reklama cookieʼlaridan, saytlararo kuzatuvchilardan, brauzer izini olishdan va ijtimoiy tarmoq piksellaridan foydalanmaymiz. Koʻrish maʼlumotlarini sotmaymiz va uchinchi tomonlarga ularning maqsadlari uchun bermaymiz."
           },
           {
             "title": "Server jurnallari",
             "body": "Cookieʼlardan alohida, serverimiz IP-manzil, vaqt, soʻralgan sahifa va brauzer identifikatorini oʻz ichiga olgan standart soʻrov jurnallarini yuritadi. Bular cookie emas va ularni brauzerdan oʻchirib boʻlmaydi. Ular Maxfiylik siyosatida qamrab olingan."
           },
           {
-            "title": "Qanday oʻchirish yoki bloklash",
-            "body": "Har qanday brauzer bitta sayt uchun cookieʼlarni oʻchirishi va yangilarini bloklashi mumkin, odatda maxfiylik yoki sayt sozlamalarida. Til cookieʼsini bloklash saytni buzmaydi: u shunchaki har safar sukut boʻyicha tilda ochiladi."
+            "title": "Cookieʼlarni qanday oʻchirish yoki bloklash mumkin",
+            "body": "Cookieʼlarni brauzerning maxfiylik yoki sayt sozlamalarida oʻchirish yoki bloklash mumkin. Tanlovingizni saqlovchi cookieʼni oʻchirsangiz, keyingi tashrifingizda xabarnoma yana chiqadi. Til cookieʼsini oʻchirsangiz, sayt ingliz tilida ochiladi."
           },
           {
             "title": "Oʻzgarishlar",

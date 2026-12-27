@@ -9,7 +9,26 @@ $fmDoc = $fmDoc ?? '';
 $fmIndustry = $fmIndustry ?? '';
 $fmCase = $fmCase ?? '';
 $lang = fm_lang();
+header('Vary: Cookie', false);
 fm_redirect_without_lang_query();
+$fmCookieConsentName = (string)fm_cfg('cookie_consent_name');
+$fmCookieConsentChoices = ['accepted', 'essential'];
+$fmCookieConsentSaved = in_array($_COOKIE[$fmCookieConsentName] ?? null, $fmCookieConsentChoices, true);
+$fmCookieConsentChoice = $_POST['cookie_consent'] ?? null;
+if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && in_array($fmCookieConsentChoice, $fmCookieConsentChoices, true)) {
+    setcookie($fmCookieConsentName, $fmCookieConsentChoice, [
+        'expires' => time() + (int)fm_cfg('cookie_consent_days') * 86400,
+        'path' => '/',
+        'secure' => !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off',
+        'httponly' => true,
+        'samesite' => 'Lax',
+    ]);
+    $fmReturnUrl = parse_url($_SERVER['REQUEST_URI'] ?? '/');
+    $fmReturnPath = '/' . ltrim($fmReturnUrl['path'] ?? '', '/\\');
+    $fmReturnQuery = isset($fmReturnUrl['query']) ? '?' . $fmReturnUrl['query'] : '';
+    header('Location: ' . $fmReturnPath . $fmReturnQuery, true, 303);
+    exit;
+}
 $canonicalBase = fm_url($fmCanonicalPath);
 $canonical = $canonicalBase;
 $ogLocales = ['en' => 'en_US', 'ru' => 'ru_RU', 'uz' => 'uz_UZ', 'ar' => 'ar_AR', 'zh' => 'zh_CN'];

@@ -217,12 +217,17 @@
     if (twDesc) twDesc.setAttribute("content", descText);
   }
 
+  function saveCookie(name, value, maxAge) {
+    const secure = location.protocol === "https:" ? ";secure" : "";
+    document.cookie = name + "=" + value + ";path=/;max-age=" + maxAge + ";samesite=lax" + secure;
+  }
+
   // Страницы рендерятся на сервере. Язык пишется в cookie и страница открывается заново без ?lang=.
   function setLanguage(lang) {
     if (!lang || lang === GM.lang) return;
     const cookieName = GM.langCookie || "forge-lang";
     const maxAge = (Number(GM.langCookieDays) || 365) * 24 * 3600;
-    document.cookie = cookieName + "=2." + lang + ";path=/;max-age=" + maxAge + ";samesite=lax";
+    saveCookie(cookieName, "2." + lang, maxAge);
     const url = new URL(window.location.href);
     url.searchParams.delete("lang");
     window.location.href = url.toString();

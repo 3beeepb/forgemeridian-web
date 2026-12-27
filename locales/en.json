@@ -34,6 +34,12 @@
     "privacyPolicy": "Privacy Policy",
     "termsUse": "Terms of Use",
     "cookiePolicy": "Cookie Policy",
+    "cookieConsent": {
+      "label": "Cookie preferences",
+      "text": "We use essential cookies to remember your language and cookie choice, and to keep your chat session when you open the AI consultant.",
+      "accept": "Accept",
+      "essential": "Essential only"
+    },
     "print": "Print",
     "savePdf": "Save PDF",
     "bookDemo": "Discuss a project",
@@ -296,15 +302,16 @@
       },
       "cookies": {
         "title": "Cookie Policy",
+        "updated": "Updated 27 December 2026",
         "intro": "This policy lists what this site stores in your browser, why, and how to remove it. We keep the list specific rather than general, so that you can check it against what your browser actually holds. This document is available in several languages. Mandatory requirements of the law of the Republic of Uzbekistan apply in all cases.",
         "sections": [
           {
             "title": "What we store",
-            "body": "One cookie: forge-lang. It records the interface language you selected, so the site opens in that language next time. It expires twelve months after it is set, is marked Secure and SameSite=Lax, and contains nothing but a language code."
+            "body": "The forge-lang cookie remembers the language you select for twelve months. The forge-cookie-consent cookie stores your choice in the cookie banner for twelve months. When you open the AI consultant, the chat service at intake.forge-meridian.com uses a session cookie to let you resume your conversation."
           },
           {
-            "title": "Why it is essential",
-            "body": "Without it the site cannot remember your language between visits and would open in the default language every time. It is set only after you choose a language. It is not used to identify you, to track you across sites, or to build a profile."
+            "title": "Your cookie choices",
+            "body": "The banner lets you accept cookies or choose essential cookies only. The site currently uses essential cookies for your language preference, your cookie choice and the chat you open."
           },
           {
             "title": "Analytics",
@@ -312,15 +319,15 @@
           },
           {
             "title": "What we do not do",
-            "body": "We do not use advertising cookies, cross-site trackers, fingerprinting, or social network pixels. We do not sell browsing data or share it with third parties for their own purposes. There is no consent banner because the only cookie is the language cookie, which is set when you choose a language."
+            "body": "We do not use advertising cookies, cross-site trackers, fingerprinting, or social network pixels. We do not sell browsing data or share it with third parties for their own purposes."
           },
           {
             "title": "Server logs",
             "body": "Separately from cookies, our server keeps standard request logs containing IP address, time, requested page and browser identification. These are not cookies and cannot be removed from your browser. They are covered by the Privacy Policy."
           },
           {
-            "title": "How to remove or block it",
-            "body": "Any browser can delete cookies for a single site and block new ones, usually under privacy or site settings. Blocking the language cookie does not break the site: it will simply open in the default language each time."
+            "title": "How to remove or block cookies",
+            "body": "You can delete or block cookies in your browser’s privacy or site settings. Deleting the cookie that stores your choice brings back the banner on your next visit. Deleting the language cookie resets the site to English."
           },
           {
             "title": "Changes",
